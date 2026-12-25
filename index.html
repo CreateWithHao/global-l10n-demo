@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Global L10n Intelligence DB · Public Experience Demo</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #5b6472;
+      --border: #e2e8f0;
+      --accent: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --pos: #047857;
+      --pos-bg: #ecfdf5;
+      --neg: #b91c1c;
+      --neg-bg: #fef2f2;
+      --neu: #475569;
+      --neu-bg: #f1f5f9;
+      --warn: #b45309;
+      --warn-bg: #fffbeb;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Inter", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.58; }
+    header { background: #0f172a; color: #f8fafc; padding: 26px 24px 22px; border-bottom: 1px solid #1e293b; }
+    .wrap { max-width: 1240px; margin: 0 auto; }
+    .top-bar { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
+    h1 { margin: 0; font-size: 22px; font-weight: 700; letter-spacing: -0.01em; }
+    .sub { color: #94a3b8; font-size: 13.5px; margin-top: 6px; max-width: 780px; }
+    .tag-demo { background: #1e293b; border: 1px solid #334155; color: #93c5fd; padding: 6px 12px; border-radius: 7px; font-size: 12px; font-weight: 600; white-space: nowrap; }
+
+    .tabs { display: flex; gap: 8px; margin-top: 18px; flex-wrap: wrap; }
+    .tab-btn { background: transparent; color: #cbd5e1; border: 1px solid #334155; padding: 7px 14px; border-radius: 7px; font-size: 13px; font-weight: 600; cursor: pointer; }
+    .tab-btn.active { background: #ffffff; color: #0f172a; border-color: #ffffff; }
+
+    main { max-width: 1240px; margin: 22px auto 60px; padding: 0 24px; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap: 12px; margin-bottom: 18px; }
+    .kpi { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
+    .kpi .k { font-size: 12px; color: var(--muted); }
+    .kpi .v { font-size: 22px; font-weight: 700; margin-top: 2px; }
+    .kpi .s { font-size: 11.5px; color: var(--muted); margin-top: 2px; }
+
+    .filter-bar { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 16px; }
+    .filter-bar input, .filter-bar select { height: 36px; border: 1px solid var(--border); border-radius: 7px; padding: 0 11px; font-size: 13px; background: #fff; color: var(--ink); }
+    .filter-bar input { flex: 1 1 260px; }
+
+    .grid-split { display: grid; grid-template-columns: 0.95fr 1.15fr; gap: 18px; align-items: start; }
+    @media (max-width: 920px) { .grid-split { grid-template-columns: 1fr; } }
+    .card-panel { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+    .panel-title { padding: 12px 16px; border-bottom: 1px solid var(--border); background: #f8fafc; font-size: 13px; font-weight: 650; display: flex; justify-content: space-between; }
+
+    .item-list { max-height: 760px; overflow-y: auto; }
+    .item-row { padding: 14px 16px; border-bottom: 1px solid var(--border); cursor: pointer; }
+    .item-row:hover { background: #f8fafc; }
+    .item-row.active { background: var(--accent-soft); border-left: 3px solid var(--accent); }
+    .meta-line { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 6px; }
+    .pill { font-size: 11px; font-weight: 600; padding: 2px 7px; border-radius: 99px; background: #f1f5f9; color: #334155; }
+    .pill.score { background: #dbeafe; color: #1e40af; }
+    .pill.pos { background: var(--pos-bg); color: var(--pos); }
+    .pill.neg { background: var(--neg-bg); color: var(--neg); }
+
+    .detail-box { padding: 18px 20px; max-height: 760px; overflow-y: auto; }
+    .seed-summary { background: #f8fafc; border: 1px solid var(--border); border-radius: 8px; padding: 14px; font-size: 14px; }
+    .sec-title { font-size: 14.5px; font-weight: 700; margin: 18px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+
+    .case-box { border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; margin-bottom: 10px; }
+    .case-box.positive { border-left: 4px solid var(--pos); }
+    .case-box.negative { border-left: 4px solid var(--neg); }
+    .case-box.neutral { border-left: 4px solid var(--neu); }
+    .case-title { font-weight: 650; font-size: 14px; margin: 4px 0 6px; }
+    .kv { font-size: 13px; color: #334155; margin: 4px 0; }
+    .kv b { color: var(--ink); }
+
+    .rule-box { background: var(--warn-bg); border: 1px solid #fde68a; border-radius: 8px; padding: 13px 14px; font-size: 13px; margin-bottom: 10px; }
+    .section-view { display: none; }
+    .section-view.active { display: block; }
+
+    table { width: 100%; border-collapse: collapse; background: #fff; font-size: 13px; }
+    th, td { border: 1px solid var(--border); padding: 10px 12px; text-align: left; vertical-align: top; }
+    th { background: #f8fafc; font-weight: 650; }
+    .arch-box { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 20px 24px; margin-bottom: 16px; }
+    .arch-box h2 { margin: 0 0 12px; font-size: 16px; }
+    .arch-box pre { background: #0f172a; color: #e2e8f0; padding: 14px 16px; border-radius: 8px; overflow-x: auto; font-size: 12.5px; line-height: 1.5; }
+    footer { text-align: center; font-size: 12px; color: var(--muted); padding: 20px; border-top: 1px solid var(--border); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="top-bar">
+        <div>
+          <h1>Global L10n Intelligence DB · 公开体验样板</h1>
+          <div class="sub">面向全球化产品的深层本地化知识图谱：以跨文化碰撞知识点为引子，关联正负四象限真实商业/法律案例，编译为可执行的产品审查与 AI 评测规则。</div>
+        </div>
+        <div class="tag-demo" id="exposureTag">Public Demo · &lt;0.5% 精选切片</div>
+      </div>
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="explorer">四象限案例与规则浏览器</button>
+        <button class="tab-btn" data-tab="rules">可执行本地化规则总表</button>
+        <button class="tab-btn" data-tab="scale">数据库架构与全库规模评估</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="kpi-grid" id="kpiGrid"></div>
+
+    <!-- Tab 1: Explorer -->
+    <div class="section-view active" id="tab-explorer">
+      <div class="filter-bar">
+        <input id="qBox" type="text" placeholder="搜索案例、品牌、国家或本地化雷区（如：Temu / 必胜客 / 沃尔玛 / Pix / 阿拉伯语 / 德国 / 印度）" />
+        <select id="vSel"><option value="">全部 12 大商业场景</option></select>
+        <select id="lSel"><option value="">全部 6 层本地化规则</option></select>
+        <select id="pSel">
+          <option value="">全部案例极性</option>
+          <option value="positive">含正向产品/营销成功</option>
+          <option value="negative">含负向法律判例/公关/受挫</option>
+        </select>
+      </div>
+
+      <div class="grid-split">
+        <div class="card-panel">
+          <div class="panel-title"><span>标杆知识点引子</span><span id="matchCount" style="color:var(--muted);font-weight:500;">-</span></div>
+          <div class="item-list" id="itemList"></div>
+        </div>
+        <div class="card-panel">
+          <div class="panel-title"><span>引子 → 四象限实证案例 → 可执行检查规则</span><span id="activeKpId" style="color:var(--muted);font-weight:500;">-</span></div>
+          <div class="detail-box" id="detailBox"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tab 2: Rules Matrix -->
+    <div class="section-view" id="tab-rules">
+      <div class="arch-box">
+        <h2 id="rulesHeading">标杆可执行本地化规则（覆盖 12 大商业场景与 L1.5 方言、L2 交互/支付、L3 合规/定位/AI 行为）</h2>
+        <div style="overflow-x:auto;">
+          <table>
+            <thead>
+              <tr>
+                <th style="width:14%;">规则层级</th>
+                <th style="width:12%;">商业场景 / 市场</th>
+                <th style="width:20%;">触发时机</th>
+                <th style="width:26%;">可执行检查步骤</th>
+                <th style="width:18%;">验收标准</th>
+                <th style="width:10%;">默认分流</th>
+              </tr>
+            </thead>
+            <tbody id="rulesTbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tab 3: Architecture & Scale -->
+    <div class="section-view" id="tab-scale">
+      <div class="arch-box">
+        <h2>三轨协同架构：飞书引子源头 + 本地全量库 + GitHub 公开切片</h2>
+        <pre>[飞书多维表格: 跨文化知识点引子层 (万级跨文化冲突引子，持续双向增量同步)]
+        │  双向增量同步 (本地质检清洗 ↔ 飞书多维表格)
+        ▼
+[本地 SQLite 主库: l10n_kb.sqlite (SQLite WAL + FTS5，毫秒级检索)]
+  ├── Layer 1: knowledge_points  (万级高商值引子 · 223 地域 · 62 语种含中文)
+  ├── Layer 2: real_cases        (十万级至百万级纯商业四象限实证：正向产品/营销 + 负向判例/公关/受挫)
+  └── Layer 3: l10n_rules        (万级可执行本地化审查规则与五类成本分流建议)
+        │                                     │
+        ▼                                     ▼
+[本地完整运行工作台 (全库交付与审查)]      [GitHub 静态体验 Demo (&lt;0.5% 精选切片，零后端)]</pre>
+      </div>
+      <div class="arch-box">
+        <h2>知识库规模与演进路径</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>资产层级</th>
+              <th>当前实测基线</th>
+              <th>下一阶段（高商值引子扩充）</th>
+              <th>成熟期稳态（持续活水）</th>
+              <th>核心说明</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><b>知识点（引子层）</b></td>
+              <td>12,630 条（100% 覆盖）</td>
+              <td>22,000 – 25,000 条</td>
+              <td>30,000+ 条</td>
+              <td>覆盖全球 223 地域与 62 规范语种（含中文），持续补充高商值垂类与新兴市场</td>
+            </tr>
+            <tr>
+              <td><b>纯商业真实案例（实证层）</b></td>
+              <td>139,036 条（覆盖 79,856 实体）</td>
+              <td>250,000 – 320,000 条</td>
+              <td>500,000 – 1,000,000+ 条</td>
+              <td>均厚 10 条/引子，严格执行纯商业相关性与一手权威实链核验，覆盖正负四象限</td>
+            </tr>
+            <tr>
+              <td><b>可执行本地化规则</b></td>
+              <td>21,441 条</td>
+              <td>33,000+ 条</td>
+              <td>40,000+ 条</td>
+              <td>直接用于跨国产品体验审计、AI 客服多语评测与过度本地化五类成本分流</td>
+            </tr>
+            <tr>
+              <td><b>本地数据库体量</b></td>
+              <td>~582 MB</td>
+              <td>~1.1 – 1.5 GB</td>
+              <td>~2 – 4 GB</td>
+              <td>SQLite WAL + FTS5 全文索引，普通笔记本毫秒级全量检索与交付</td>
+            </tr>
+            <tr>
+              <td><b>GitHub 公开 Demo</b></td>
+              <td>36 引子 / 216 案例 / 36 规则</td>
+              <td>36 – 50 引子（&lt;0.3% 切片）</td>
+              <td>严格 &lt;0.5% 精选切片</td>
+              <td>覆盖全部 12 大商业出海场景，保护底层数据壁垒，专注对外演示与客户沟通</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    CreateWithHao · Global L10n Intelligence DB · 本页面仅展示全量本地知识库的精选体验切片（&lt;0.5%）。完整检索、批量合规审计与企业级交付请联系 CreateWithHao@outlook.com
+  </footer>
+
+  <script src="./data/demo_data.js"></script>
+  <script>
+    let DEMO = null;
+    let activeId = null;
+
+    async function init() {
+      if (window.__DEMO_DATA__) {
+        DEMO = window.__DEMO_DATA__;
+      } else {
+        const res = await fetch('./data/demo_data.json');
+        DEMO = await res.json();
+      }
+      renderHeaderAndKpis();
+      populateFilters();
+      renderExplorer();
+      renderRulesTable();
+    }
+
+    function renderHeaderAndKpis() {
+      const m = DEMO.meta.master_db_stats;
+      const d = DEMO.meta.demo_slice;
+      document.getElementById('exposureTag').textContent = `Public Demo · ${d.flagship_kps}/${m.total_knowledge_points.toLocaleString()} 引子 (${d.exposure_ratio_pct}%)`;
+      const rh = document.getElementById('rulesHeading');
+      if (rh) rh.textContent = `${d.flagship_rules} 条标杆可执行本地化规则（覆盖 12 大商业场景与 L1.5 方言、L2 交互/支付、L3 合规/定位/AI 行为）`;
+      document.getElementById('kpiGrid').innerHTML = `
+        <div class="kpi"><div class="k">全库知识点引子</div><div class="v">${m.total_knowledge_points.toLocaleString()}</div><div class="s">覆盖 ${m.canonical_regions} 地域 · ${m.canonical_languages_incl_zh} 语种（含中文）</div></div>
+        <div class="kpi"><div class="k">全库活跃纯商业案例</div><div class="v">${m.total_cases_in_local_db.toLocaleString()}</div><div class="s">覆盖 ${(m.unique_commercial_brands || 0).toLocaleString()} 独立实体 · 演进目标 ${m.mature_target_cases}</div></div>
+        <div class="kpi"><div class="k">全库可执行规则</div><div class="v">${m.total_executable_rules.toLocaleString()}</div><div class="s">覆盖全部 12 大商业出海场景</div></div>
+        <div class="kpi"><div class="k">本页公开体验切片</div><div class="v">${d.flagship_kps} 引子 / ${d.flagship_cases} 案例</div><div class="s">含 ${d.flagship_rules} 条规则（仅占主库 ${d.case_exposure_ratio_pct || d.exposure_ratio_pct}%）</div></div>
+      `;
+    }
+
+    function populateFilters() {
+      const verticals = new Set();
+      const layers = new Set();
+      DEMO.items.forEach(it => {
+        (it.biz_scenes || []).forEach(v => verticals.add(v));
+        (it.rules || []).forEach(r => layers.add(r.rule_layer));
+      });
+      const vSel = document.getElementById('vSel');
+      [...verticals].sort().forEach(v => { const o = document.createElement('option'); o.value = v; o.textContent = v; vSel.appendChild(o); });
+      const lSel = document.getElementById('lSel');
+      [...layers].sort().forEach(l => { const o = document.createElement('option'); o.value = l; o.textContent = l; lSel.appendChild(o); });
+    }
+
+    function getFiltered() {
+      const q = document.getElementById('qBox').value.trim().toLowerCase();
+      const v = document.getElementById('vSel').value;
+      const l = document.getElementById('lSel').value;
+      const p = document.getElementById('pSel').value;
+      return DEMO.items.filter(it => {
+        if (v && !(it.biz_scenes || []).includes(v)) return false;
+        if (l && !(it.rules || []).some(r => r.rule_layer === l)) return false;
+        if (p && !(it.cases || []).some(c => c.polarity === p)) return false;
+        if (q) {
+          const blob = JSON.stringify(it).toLowerCase();
+          if (!blob.includes(q)) return false;
+        }
+        return true;
+      });
+    }
+
+    function renderExplorer() {
+      const rows = getFiltered();
+      document.getElementById('matchCount').textContent = `展示 ${rows.length} / ${DEMO.items.length} 条标杆`;
+      const list = document.getElementById('itemList');
+      if (!rows.length) {
+        list.innerHTML = '<div style="padding:32px;text-align:center;color:var(--muted);">无匹配样板条目。</div>';
+        document.getElementById('detailBox').innerHTML = '';
+        return;
+      }
+      if (!activeId || !rows.some(r => r.kp_id === activeId)) activeId = rows[0].kp_id;
+      list.innerHTML = rows.map(it => {
+        const posN = it.cases.filter(c => c.polarity === 'positive').length;
+        const negN = it.cases.filter(c => c.polarity === 'negative').length;
+        return `
+          <div class="item-row ${it.kp_id === activeId ? 'active' : ''}" data-id="${it.kp_id}">
+            <div class="meta-line">
+              <span class="pill score">${it.impact_score}分</span>
+              ${posN ? `<span class="pill pos">正向 ${posN}</span>` : ''}
+              ${negN ? `<span class="pill neg">负向 ${negN}</span>` : ''}
+              ${it.regions.slice(0, 3).map(r => `<span class="pill">${r}</span>`).join('')}
+            </div>
+            <div style="font-size:13.5px;">${esc(it.summary)}</div>
+          </div>
+        `;
+      }).join('');
+      list.querySelectorAll('.item-row').forEach(el => {
+        el.addEventListener('click', () => { activeId = el.dataset.id; renderExplorer(); });
+      });
+      renderDetail(rows.find(r => r.kp_id === activeId));
+    }
+
+    function renderDetail(it) {
+      document.getElementById('activeKpId').textContent = it.kp_id;
+      const casesHtml = it.cases.map(c => `
+        <div class="case-box ${c.polarity}">
+          <div class="meta-line" style="justify-content:space-between;">
+            <span class="pill ${c.polarity === 'positive' ? 'pos' : (c.polarity === 'negative' ? 'neg' : '')}">${esc(c.case_category)}</span>
+            <span style="font-size:12px;color:var(--muted);">${esc(c.brand_or_entity || '')} ${c.event_year ? '· ' + esc(c.event_year) : ''} ${c.is_primary_seed ? '· 主引子来源' : '· 扩展实证'}</span>
+          </div>
+          <div class="case-title">${esc(c.case_title)}</div>
+          <div class="kv"><b>真实经过：</b>${esc(c.what_happened)}</div>
+          ${c.business_impact ? `<div class="kv"><b>商业/法律结果：</b>${esc(c.business_impact)}</div>` : ''}
+          ${c.localization_lesson ? `<div class="kv"><b>本地化启示：</b>${esc(c.localization_lesson)}</div>` : ''}
+          <div class="kv" style="font-size:12px;color:var(--muted);">信源：<a href="${c.source_url}" target="_blank" rel="noopener">${esc(c.source_url)}</a></div>
+        </div>
+      `).join('');
+
+      const rulesHtml = it.rules.map(r => `
+        <div class="rule-box">
+          <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
+            <b>[${esc(r.rule_layer)}] ${esc(r.applicable_vertical)} · ${esc(r.target_markets)}</b>
+            <span style="color:var(--warn);font-weight:700;">五类分流建议：${esc(r.triage_default)} (${esc(r.severity)})</span>
+          </div>
+          <div class="kv"><b>触发时机：</b>${esc(r.check_trigger)}</div>
+          <div class="kv"><b>执行检查步骤：</b>${esc(r.test_step)}</div>
+          <div class="kv"><b>验收标准：</b>${esc(r.acceptance_criteria)}</div>
+        </div>
+      `).join('');
+
+      document.getElementById('detailBox').innerHTML = `
+        <div class="seed-summary">
+          <div class="meta-line">
+            <span class="pill score">${it.impact_score}分 · ${esc(it.tier)}</span>
+            <span class="pill">${esc(it.theme)}</span>
+            ${it.biz_scenes.map(s => `<span class="pill">${esc(s)}</span>`).join('')}
+          </div>
+          <div style="margin-top:6px;">${esc(it.summary)}</div>
+          <div style="margin-top:8px;font-size:12px;color:var(--muted);">
+            涉及地域：${esc(it.regions.join(' / '))} ｜ 原始语种：${esc(it.source_lang)} ｜ 碰撞机制：${esc(it.mechanisms.join(' / '))}
+          </div>
+        </div>
+        <div class="sec-title">四象限真实案例（${it.cases.length} 条）</div>
+        ${casesHtml}
+        <div class="sec-title">编译后的可执行本地化规则（${it.rules.length} 条）</div>
+        ${rulesHtml}
+      `;
+    }
+
+    function renderRulesTable() {
+      const tbody = document.getElementById('rulesTbody');
+      const rows = [];
+      DEMO.items.forEach(it => (it.rules || []).forEach(r => rows.push(r)));
+      tbody.innerHTML = rows.map(r => `
+        <tr>
+          <td><b>${esc(r.rule_layer)}</b><div style="font-size:11px;color:var(--muted);">${esc(r.severity)}</div></td>
+          <td>${esc(r.applicable_vertical)}<div style="font-size:11px;color:var(--muted);">${esc(r.target_markets)}</div></td>
+          <td>${esc(r.check_trigger)}</td>
+          <td>${esc(r.test_step)}</td>
+          <td>${esc(r.acceptance_criteria)}</td>
+          <td><b>${esc(r.triage_default)}</b></td>
+        </tr>
+      `).join('');
+    }
+
+    function esc(s) {
+      return String(s || '').replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+    }
+
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.section-view').forEach(v => v.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+      });
+    });
+
+    ['qBox', 'vSel', 'lSel', 'pSel'].forEach(id => {
+      document.getElementById(id).addEventListener(id === 'qBox' ? 'input' : 'change', renderExplorer);
+    });
+
+    init();
+  </script>
+</body>
+</html>
