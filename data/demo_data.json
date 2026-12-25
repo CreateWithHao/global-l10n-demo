@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generated_at": "2026-12-25 20:30 UTC",
+    "generated_at": "2026-12-25 21:07 UTC",
     "brand": "CreateWithHao · Global Business Expansion Pre-Flight & Strategy Engine",
     "master_db_stats": {
-      "total_knowledge_points": 15195,
-      "s_tier_knowledge_points": 10034,
-      "total_cases_in_local_db": 160136,
-      "crawled_4quad_cases_in_local_db": 144941,
-      "unique_commercial_brands": 90595,
-      "unique_authoritative_domains": 35114,
-      "total_executable_rules": 24004,
+      "total_knowledge_points": 15305,
+      "s_tier_knowledge_points": 10144,
+      "total_cases_in_local_db": 161075,
+      "crawled_4quad_cases_in_local_db": 145770,
+      "unique_commercial_brands": 91045,
+      "unique_authoritative_domains": 35274,
+      "total_executable_rules": 24116,
       "canonical_regions": 223,
       "canonical_languages_incl_zh": 62,
       "commercial_verticals": 12
@@ -19,7 +19,7 @@
       "flagship_kps": 54,
       "flagship_cases": 324,
       "flagship_rules": 101,
-      "exposure_ratio_pct": 0.36,
+      "exposure_ratio_pct": 0.35,
       "case_exposure_ratio_pct": 0.2
     }
   },
@@ -712,8 +712,8 @@
         ]
       },
       "scope_telemetry": {
-        "master_matched_kps": 1256,
-        "master_matched_cases": 11721,
+        "master_matched_kps": 1266,
+        "master_matched_cases": 11795,
         "active_work_orders": 13
       },
       "verdict": {
@@ -2601,8 +2601,8 @@
         ]
       },
       "scope_telemetry": {
-        "master_matched_kps": 5549,
-        "master_matched_cases": 54678,
+        "master_matched_kps": 5561,
+        "master_matched_cases": 54766,
         "active_work_orders": 13
       },
       "verdict": {
@@ -4498,7 +4498,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 1789,
-        "master_matched_cases": 17181,
+        "master_matched_cases": 17185,
         "active_work_orders": 13
       },
       "verdict": {
@@ -6384,8 +6384,8 @@
         ]
       },
       "scope_telemetry": {
-        "master_matched_kps": 3857,
-        "master_matched_cases": 38118,
+        "master_matched_kps": 3867,
+        "master_matched_cases": 38195,
         "active_work_orders": 13
       },
       "verdict": {
@@ -8278,8 +8278,8 @@
         ]
       },
       "scope_telemetry": {
-        "master_matched_kps": 2213,
-        "master_matched_cases": 21210,
+        "master_matched_kps": 2214,
+        "master_matched_cases": 21216,
         "active_work_orders": 13
       },
       "verdict": {
@@ -10159,16 +10159,16 @@
       "cases": 3365
     },
     "澳大利亚": {
-      "kps": 540,
-      "cases": 5634
+      "kps": 551,
+      "cases": 5722
     },
     "中国": {
       "kps": 2163,
       "cases": 22930
     },
     "美国": {
-      "kps": 6148,
-      "cases": 66719
+      "kps": 6156,
+      "cases": 66788
     },
     "法国": {
       "kps": 1346,
@@ -10176,11 +10176,11 @@
     },
     "德国": {
       "kps": 1648,
-      "cases": 17447
+      "cases": 17456
     },
     "印度尼西亚": {
-      "kps": 317,
-      "cases": 3300
+      "kps": 325,
+      "cases": 3369
     },
     "埃及": {
       "kps": 129,
@@ -10211,12 +10211,12 @@
       "cases": 23978
     },
     "尼日利亚": {
-      "kps": 89,
-      "cases": 930
+      "kps": 92,
+      "cases": 956
     },
     "英国": {
-      "kps": 2400,
-      "cases": 25664
+      "kps": 2408,
+      "cases": 25729
     },
     "俄罗斯": {
       "kps": 159,
@@ -10227,8 +10227,8 @@
       "cases": 232
     },
     "新西兰": {
-      "kps": 143,
-      "cases": 1563
+      "kps": 147,
+      "cases": 1598
     },
     "丹麦": {
       "kps": 150,
@@ -10263,20 +10263,20 @@
       "cases": 14
     },
     "以色列": {
-      "kps": 107,
-      "cases": 1180
+      "kps": 112,
+      "cases": 1222
     },
     "巴勒斯坦": {
       "kps": 15,
       "cases": 168
     },
     "韩国": {
-      "kps": 896,
-      "cases": 9592
+      "kps": 901,
+      "cases": 9637
     },
     "南非": {
-      "kps": 101,
-      "cases": 1093
+      "kps": 106,
+      "cases": 1135
     },
     "芬兰": {
       "kps": 94,
@@ -10287,16 +10287,16 @@
       "cases": 1531
     },
     "葡萄牙": {
-      "kps": 104,
-      "cases": 1048
+      "kps": 107,
+      "cases": 1075
     },
     "北爱尔兰": {
       "kps": 6,
       "cases": 61
     },
     "印度": {
-      "kps": 656,
-      "cases": 6950
+      "kps": 670,
+      "cases": 7071
     },
     "巴基斯坦": {
       "kps": 64,
@@ -10307,8 +10307,8 @@
       "cases": 4103
     },
     "约旦": {
-      "kps": 33,
-      "cases": 348
+      "kps": 36,
+      "cases": 369
     },
     "黎巴嫩": {
       "kps": 31,
@@ -10339,8 +10339,8 @@
       "cases": 60
     },
     "土耳其": {
-      "kps": 135,
-      "cases": 1417
+      "kps": 141,
+      "cases": 1467
     },
     "泰国": {
       "kps": 221,
@@ -10367,20 +10367,20 @@
       "cases": 834
     },
     "摩洛哥": {
-      "kps": 78,
-      "cases": 853
+      "kps": 80,
+      "cases": 871
     },
     "东帝汶": {
       "kps": 2,
       "cases": 18
     },
     "意大利": {
-      "kps": 499,
-      "cases": 5414
+      "kps": 508,
+      "cases": 5495
     },
     "西班牙": {
-      "kps": 501,
-      "cases": 5456
+      "kps": 508,
+      "cases": 5514
     },
     "缅甸": {
       "kps": 22,
@@ -10403,20 +10403,20 @@
       "cases": 2807
     },
     "中国台湾": {
-      "kps": 92,
-      "cases": 933
+      "kps": 96,
+      "cases": 969
     },
     "阿联酋": {
       "kps": 367,
       "cases": 3653
     },
     "爱尔兰": {
-      "kps": 133,
-      "cases": 1456
+      "kps": 138,
+      "cases": 1500
     },
     "肯尼亚": {
-      "kps": 68,
-      "cases": 693
+      "kps": 72,
+      "cases": 729
     },
     "奥地利": {
       "kps": 123,
@@ -10503,8 +10503,8 @@
       "cases": 705
     },
     "欧盟": {
-      "kps": 506,
-      "cases": 4388
+      "kps": 510,
+      "cases": 4423
     },
     "文莱": {
       "kps": 7,
@@ -10547,8 +10547,8 @@
       "cases": 84
     },
     "中国香港": {
-      "kps": 80,
-      "cases": 852
+      "kps": 85,
+      "cases": 886
     },
     "英格兰": {
       "kps": 26,
@@ -10571,8 +10571,8 @@
       "cases": 654
     },
     "越南": {
-      "kps": 158,
-      "cases": 1583
+      "kps": 165,
+      "cases": 1641
     },
     "百慕大": {
       "kps": 1,
