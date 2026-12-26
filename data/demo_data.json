@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generated_at": "2026-12-26 08:12 UTC",
+    "generated_at": "2026-12-26 10:33 UTC",
     "brand": "CreateWithHao · Global Business Expansion Pre-Flight & Strategy Engine",
     "master_db_stats": {
       "total_knowledge_points": 17122,
       "s_tier_knowledge_points": 11960,
-      "total_cases_in_local_db": 169137,
-      "crawled_4quad_cases_in_local_db": 152015,
-      "unique_commercial_brands": 94753,
-      "unique_authoritative_domains": 36796,
-      "total_executable_rules": 24996,
+      "total_cases_in_local_db": 174592,
+      "crawled_4quad_cases_in_local_db": 157470,
+      "unique_commercial_brands": 97465,
+      "unique_authoritative_domains": 37547,
+      "total_executable_rules": 25881,
       "canonical_regions": 224,
       "canonical_languages_incl_zh": 63,
       "commercial_verticals": 12
@@ -713,7 +713,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 1438,
-        "master_matched_cases": 12341,
+        "master_matched_cases": 12934,
         "active_work_orders": 13
       },
       "verdict": {
@@ -2602,7 +2602,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 6198,
-        "master_matched_cases": 56908,
+        "master_matched_cases": 58905,
         "active_work_orders": 13
       },
       "verdict": {
@@ -4498,7 +4498,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 1978,
-        "master_matched_cases": 17895,
+        "master_matched_cases": 18444,
         "active_work_orders": 13
       },
       "verdict": {
@@ -6385,7 +6385,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 4434,
-        "master_matched_cases": 39960,
+        "master_matched_cases": 41800,
         "active_work_orders": 13
       },
       "verdict": {
@@ -8279,7 +8279,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 2460,
-        "master_matched_cases": 22488,
+        "master_matched_cases": 22863,
         "active_work_orders": 13
       },
       "verdict": {
@@ -10148,47 +10148,47 @@
   "region_vertical_counts": {
     "马来西亚": {
       "kps": 233,
-      "cases": 2237
+      "cases": 2353
     },
     "沙特阿拉伯": {
       "kps": 478,
-      "cases": 4458
+      "cases": 4703
     },
     "瑞典": {
       "kps": 329,
-      "cases": 3419
+      "cases": 3498
     },
     "澳大利亚": {
       "kps": 604,
-      "cases": 5978
+      "cases": 6144
     },
     "中国": {
       "kps": 2253,
-      "cases": 23240
+      "cases": 23588
     },
     "美国": {
       "kps": 6893,
-      "cases": 69983
+      "cases": 72279
     },
     "法国": {
       "kps": 1433,
-      "cases": 15054
+      "cases": 15387
     },
     "德国": {
       "kps": 1790,
-      "cases": 18205
+      "cases": 18539
     },
     "印度尼西亚": {
       "kps": 366,
-      "cases": 3474
+      "cases": 3665
     },
     "埃及": {
       "kps": 140,
-      "cases": 1351
+      "cases": 1411
     },
     "利比亚": {
       "kps": 3,
-      "cases": 28
+      "cases": 34
     },
     "尼泊尔": {
       "kps": 36,
@@ -10208,19 +10208,19 @@
     },
     "日本": {
       "kps": 2548,
-      "cases": 25189
+      "cases": 26342
     },
     "尼日利亚": {
       "kps": 99,
-      "cases": 963
+      "cases": 1005
     },
     "英国": {
       "kps": 2591,
-      "cases": 26579
+      "cases": 27137
     },
     "俄罗斯": {
       "kps": 160,
-      "cases": 1713
+      "cases": 1721
     },
     "萨摩亚": {
       "kps": 21,
@@ -10228,11 +10228,11 @@
     },
     "新西兰": {
       "kps": 151,
-      "cases": 1602
+      "cases": 1627
     },
     "丹麦": {
       "kps": 155,
-      "cases": 1629
+      "cases": 1651
     },
     "巴拿马": {
       "kps": 13,
@@ -10252,7 +10252,7 @@
     },
     "瑞士": {
       "kps": 288,
-      "cases": 3022
+      "cases": 3043
     },
     "俄罗斯帝国": {
       "kps": 1,
@@ -10264,7 +10264,7 @@
     },
     "以色列": {
       "kps": 124,
-      "cases": 1239
+      "cases": 1306
     },
     "巴勒斯坦": {
       "kps": 15,
@@ -10272,7 +10272,7 @@
     },
     "韩国": {
       "kps": 962,
-      "cases": 9792
+      "cases": 10088
     },
     "南非": {
       "kps": 106,
@@ -10280,15 +10280,15 @@
     },
     "芬兰": {
       "kps": 100,
-      "cases": 1007
+      "cases": 1041
     },
     "挪威": {
       "kps": 148,
-      "cases": 1544
+      "cases": 1566
     },
     "葡萄牙": {
       "kps": 114,
-      "cases": 1116
+      "cases": 1127
     },
     "北爱尔兰": {
       "kps": 6,
@@ -10296,7 +10296,7 @@
     },
     "印度": {
       "kps": 751,
-      "cases": 7363
+      "cases": 7702
     },
     "巴基斯坦": {
       "kps": 64,
@@ -10304,15 +10304,15 @@
     },
     "墨西哥": {
       "kps": 399,
-      "cases": 4148
+      "cases": 4191
     },
     "约旦": {
       "kps": 37,
-      "cases": 370
+      "cases": 374
     },
     "黎巴嫩": {
       "kps": 32,
-      "cases": 339
+      "cases": 345
     },
     "叙利亚": {
       "kps": 23,
@@ -10324,11 +10324,11 @@
     },
     "孟加拉国": {
       "kps": 55,
-      "cases": 561
+      "cases": 572
     },
     "加拿大": {
       "kps": 376,
-      "cases": 3866
+      "cases": 3952
     },
     "格陵兰": {
       "kps": 6,
@@ -10340,19 +10340,19 @@
     },
     "土耳其": {
       "kps": 145,
-      "cases": 1492
+      "cases": 1499
     },
     "泰国": {
       "kps": 243,
-      "cases": 2315
+      "cases": 2400
     },
     "菲律宾": {
       "kps": 112,
-      "cases": 1139
+      "cases": 1165
     },
     "比利时": {
       "kps": 157,
-      "cases": 1608
+      "cases": 1628
     },
     "阿尔及利亚": {
       "kps": 23,
@@ -10376,11 +10376,11 @@
     },
     "意大利": {
       "kps": 529,
-      "cases": 5588
+      "cases": 5650
     },
     "西班牙": {
       "kps": 526,
-      "cases": 5593
+      "cases": 5661
     },
     "缅甸": {
       "kps": 22,
@@ -10400,15 +10400,15 @@
     },
     "新加坡": {
       "kps": 295,
-      "cases": 2900
+      "cases": 3007
     },
     "中国台湾": {
       "kps": 104,
-      "cases": 1012
+      "cases": 1025
     },
     "阿联酋": {
       "kps": 447,
-      "cases": 3847
+      "cases": 4221
     },
     "爱尔兰": {
       "kps": 147,
@@ -10420,15 +10420,15 @@
     },
     "奥地利": {
       "kps": 124,
-      "cases": 1303
+      "cases": 1309
     },
     "波兰": {
       "kps": 118,
-      "cases": 1226
+      "cases": 1241
     },
     "荷兰": {
       "kps": 365,
-      "cases": 3777
+      "cases": 3820
     },
     "立陶宛": {
       "kps": 16,
@@ -10500,11 +10500,11 @@
     },
     "希腊": {
       "kps": 65,
-      "cases": 706
+      "cases": 714
     },
     "欧盟": {
       "kps": 841,
-      "cases": 6233
+      "cases": 6918
     },
     "文莱": {
       "kps": 7,
@@ -10512,7 +10512,7 @@
     },
     "科威特": {
       "kps": 38,
-      "cases": 352
+      "cases": 378
     },
     "阿曼": {
       "kps": 18,
@@ -10536,7 +10536,7 @@
     },
     "巴西": {
       "kps": 469,
-      "cases": 4498
+      "cases": 4658
     },
     "贝宁": {
       "kps": 9,
@@ -10548,7 +10548,7 @@
     },
     "中国香港": {
       "kps": 103,
-      "cases": 927
+      "cases": 1024
     },
     "英格兰": {
       "kps": 26,
@@ -10568,11 +10568,11 @@
     },
     "卡塔尔": {
       "kps": 66,
-      "cases": 656
+      "cases": 669
     },
     "越南": {
       "kps": 169,
-      "cases": 1667
+      "cases": 1673
     },
     "百慕大": {
       "kps": 1,
@@ -10628,7 +10628,7 @@
     },
     "柬埔寨": {
       "kps": 19,
-      "cases": 170
+      "cases": 176
     },
     "美属萨摩亚": {
       "kps": 1,
@@ -10644,7 +10644,7 @@
     },
     "智利": {
       "kps": 71,
-      "cases": 641
+      "cases": 667
     },
     "秘鲁": {
       "kps": 51,
@@ -10656,11 +10656,11 @@
     },
     "全球": {
       "kps": 706,
-      "cases": 7588
+      "cases": 7612
     },
     "危地马拉": {
       "kps": 12,
-      "cases": 116
+      "cases": 124
     },
     "布基纳法索": {
       "kps": 5,
@@ -10708,7 +10708,7 @@
     },
     "中国澳门": {
       "kps": 4,
-      "cases": 43
+      "cases": 48
     },
     "加蓬": {
       "kps": 4,
@@ -11020,7 +11020,7 @@
     },
     "帕劳": {
       "kps": 3,
-      "cases": 21
+      "cases": 28
     },
     "摩纳哥": {
       "kps": 1,
@@ -11040,7 +11040,7 @@
     },
     "拉美": {
       "kps": 4,
-      "cases": 4
+      "cases": 32
     }
   },
   "items": [
