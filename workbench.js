@@ -125,9 +125,15 @@
       return runStaticDiagnosis(payload);
     },
 
-    async searchExplorer(q, vertical, polarity) {
+    async searchExplorer(q, vertical, polarity, designTag) {
       if (state.isLocalApi) {
-        const qs = new URLSearchParams({ q: q || "", vertical: vertical || "", polarity: polarity || "", limit: "40" });
+        const qs = new URLSearchParams({
+          q: q || "",
+          vertical: vertical || "",
+          polarity: polarity || "",
+          design_tag: designTag || "",
+          limit: "40",
+        });
         const res = await fetch("/api/search?" + qs.toString(), { cache: "no-store" });
         if (res.ok) return await res.json();
       }
@@ -146,6 +152,7 @@
         );
       }
       if (vertical) items = items.filter((it) => (it.biz_scenes || []).includes(vertical));
+      if (designTag) items = items.filter((it) => (it.tags || []).includes(designTag) || (it.types || []).includes(designTag));
       if (polarity) items = items.filter((it) => (it.cases || []).some((c) => c.polarity === polarity));
       return { total: items.length, items };
     },
@@ -835,6 +842,22 @@
       "餐饮与文旅", "职场与跨国管理", "教育与医疗大健康", "日常跨文化通识"
     ];
     vSel.innerHTML = `<option value="">全部 12 大商业场景</option>` + verticals.map((v) => `<option value="${esc(v)}">${esc(v)}</option>`).join("");
+
+    const dSel = document.getElementById("expDesignTag");
+    const designTags = (state.masterStats && state.masterStats.design_tags && state.masterStats.design_tags.length)
+      ? state.masterStats.design_tags
+      : [
+          "产品设计", "视觉设计", "音乐与声音设计", "工业设计", "汽车设计", "包装设计",
+          "空间设计", "建筑与景观设计", "时尚设计", "影视叙事", "游戏设计", "服务设计",
+          "食品配方设计", "香水与香氛配方", "美妆与个护配方", "家居与生活用品设计",
+          "品牌命名与文案创意", "AI创意设计"
+        ].map((name) => ({ name, count: null }));
+    dSel.innerHTML = `<option value="">全部 18 大创作与设计标签</option>` + designTags.map((t) =>
+      `<option value="${esc(t.name)}">${esc(t.name)}${t.count != null ? ` (${t.count})` : ""}</option>`
+    ).join("");
+    dSel.addEventListener("change", runExplorerSearch);
+    vSel.addEventListener("change", runExplorerSearch);
+    document.getElementById("expPolarity").addEventListener("change", runExplorerSearch);
     await runExplorerSearch();
   }
 
@@ -842,7 +865,8 @@
     const q = document.getElementById("expQuery").value;
     const v = document.getElementById("expVertical").value;
     const p = document.getElementById("expPolarity").value;
-    const res = await Adapter.searchExplorer(q, v, p);
+    const d = document.getElementById("expDesignTag").value;
+    const res = await Adapter.searchExplorer(q, v, p, d);
     const items = res.items || [];
     document.getElementById("expCountText").textContent = `命中 ${(res.total || items.length).toLocaleString()} 条（当前展示前 ${items.length} 条）`;
     const listEl = document.getElementById("expList");
@@ -850,14 +874,29 @@
       listEl.innerHTML = `<div style="padding:24px;text-align:center;color:var(--muted);">无匹配知识点</div>`;
       return;
     }
-    listEl.innerHTML = items.map((it, idx) => `
+    const designTagSet = new Set([
+      "产品设计", "视觉设计", "音乐与声音设计", "工业设计", "汽车设计", "包装设计",
+      "空间设计", "建筑与景观设计", "时尚设计", "影视叙事", "游戏设计", "服务设计",
+      "食品配方设计", "香水与香氛配方", "美妆与个护配方", "家居与生活用品设计",
+      "品牌命名与文案创意", "AI创意设计"
+    ]);
+    listEl.innerHTML = items.map((it, idx) => {
+      const dTags = Array.from(new Set([...(it.tags || []), ...(it.types || [])])).filter((x) => designTagSet.has(x));
+      const tagHtml = dTags.length
+        ? `<div style="margin-top:5px;display:flex;flex-wrap:wrap;gap:4px;">` + dTags.map((t) =>
+            `<span style="font-size:10.5px;padding:1px 6px;border-radius:4px;background:#eef2ff;color:#1d4ed8;border:1px solid #c7d2fe;">${esc(t)}</span>`
+          ).join("") + `</div>`
+        : "";
+      return `
       <div class="kp-row ${idx === 0 ? "active" : ""}" data-kpid="${esc(it.kp_id)}">
         <div style="font-size:11.5px;color:var(--muted);margin-bottom:4px;">
           <b>${esc((it.regions || []).join(" / "))}</b> · ${esc((it.biz_scenes || []).join(" · "))}
         </div>
         <div style="font-size:13px;color:var(--ink);">${esc(it.summary)}</div>
+        ${tagHtml}
       </div>
-    `).join("");
+    `;
+    }).join("");
     listEl.querySelectorAll(".kp-row").forEach((row) => {
       row.addEventListener("click", () => {
         listEl.querySelectorAll(".kp-row").forEach((r) => r.classList.remove("active"));
@@ -1002,6 +1041,7 @@
     document.getElementById("expSearchBtn").addEventListener("click", runExplorerSearch);
     document.getElementById("expResetBtn").addEventListener("click", () => {
       document.getElementById("expQuery").value = "";
+      document.getElementById("expDesignTag").value = "";
       document.getElementById("expVertical").value = "";
       document.getElementById("expPolarity").value = "";
       runExplorerSearch();

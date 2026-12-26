@@ -1,26 +1,118 @@
 {
   "meta": {
-    "generated_at": "2026-12-26 04:00 UTC",
+    "generated_at": "2026-12-26 07:40 UTC",
     "brand": "CreateWithHao · Global Business Expansion Pre-Flight & Strategy Engine",
     "master_db_stats": {
-      "total_knowledge_points": 16173,
-      "s_tier_knowledge_points": 11012,
-      "total_cases_in_local_db": 161943,
-      "crawled_4quad_cases_in_local_db": 145770,
-      "unique_commercial_brands": 91045,
-      "unique_authoritative_domains": 35274,
-      "total_executable_rules": 24116,
-      "canonical_regions": 223,
-      "canonical_languages_incl_zh": 62,
-      "commercial_verticals": 12
+      "total_knowledge_points": 17122,
+      "s_tier_knowledge_points": 11960,
+      "total_cases_in_local_db": 168863,
+      "crawled_4quad_cases_in_local_db": 151741,
+      "unique_commercial_brands": 94640,
+      "unique_authoritative_domains": 36787,
+      "total_executable_rules": 24942,
+      "canonical_regions": 224,
+      "canonical_languages_incl_zh": 63,
+      "commercial_verticals": 12,
+      "design_tags": [
+        {
+          "name": "影视叙事",
+          "count": 416,
+          "s_count": 325
+        },
+        {
+          "name": "游戏设计",
+          "count": 267,
+          "s_count": 222
+        },
+        {
+          "name": "食品配方设计",
+          "count": 267,
+          "s_count": 188
+        },
+        {
+          "name": "家居与生活用品设计",
+          "count": 240,
+          "s_count": 204
+        },
+        {
+          "name": "汽车设计",
+          "count": 239,
+          "s_count": 205
+        },
+        {
+          "name": "包装设计",
+          "count": 232,
+          "s_count": 201
+        },
+        {
+          "name": "AI创意设计",
+          "count": 207,
+          "s_count": 164
+        },
+        {
+          "name": "美妆与个护配方",
+          "count": 199,
+          "s_count": 161
+        },
+        {
+          "name": "产品设计",
+          "count": 188,
+          "s_count": 177
+        },
+        {
+          "name": "服务设计",
+          "count": 168,
+          "s_count": 137
+        },
+        {
+          "name": "视觉设计",
+          "count": 163,
+          "s_count": 135
+        },
+        {
+          "name": "时尚设计",
+          "count": 154,
+          "s_count": 131
+        },
+        {
+          "name": "音乐与声音设计",
+          "count": 153,
+          "s_count": 133
+        },
+        {
+          "name": "空间设计",
+          "count": 124,
+          "s_count": 101
+        },
+        {
+          "name": "香水与香氛配方",
+          "count": 124,
+          "s_count": 102
+        },
+        {
+          "name": "工业设计",
+          "count": 98,
+          "s_count": 97
+        },
+        {
+          "name": "品牌命名与文案创意",
+          "count": 97,
+          "s_count": 93
+        },
+        {
+          "name": "建筑与景观设计",
+          "count": 95,
+          "s_count": 87
+        }
+      ]
     },
     "demo_slice": {
       "flagship_playbooks": 5,
       "flagship_kps": 54,
       "flagship_cases": 324,
       "flagship_rules": 101,
-      "exposure_ratio_pct": 0.33,
-      "case_exposure_ratio_pct": 0.2
+      "exposure_ratio_pct": 0.32,
+      "case_exposure_ratio_pct": 0.19
     }
   },
   "carriers": [
@@ -712,8 +804,8 @@
         ]
       },
       "scope_telemetry": {
-        "master_matched_kps": 1342,
-        "master_matched_cases": 11795,
+        "master_matched_kps": 1438,
+        "master_matched_cases": 12324,
         "active_work_orders": 13
       },
       "verdict": {
@@ -2601,8 +2693,8 @@
         ]
       },
       "scope_telemetry": {
-        "master_matched_kps": 5847,
-        "master_matched_cases": 54766,
+        "master_matched_kps": 6198,
+        "master_matched_cases": 56779,
         "active_work_orders": 13
       },
       "verdict": {
@@ -4497,8 +4589,8 @@
         ]
       },
       "scope_telemetry": {
-        "master_matched_kps": 1889,
-        "master_matched_cases": 17185,
+        "master_matched_kps": 1978,
+        "master_matched_cases": 17884,
         "active_work_orders": 13
       },
       "verdict": {
@@ -6384,8 +6476,8 @@
         ]
       },
       "scope_telemetry": {
-        "master_matched_kps": 4111,
-        "master_matched_cases": 38195,
+        "master_matched_kps": 4434,
+        "master_matched_cases": 39868,
         "active_work_orders": 13
       },
       "verdict": {
@@ -8278,8 +8370,8 @@
         ]
       },
       "scope_telemetry": {
-        "master_matched_kps": 2396,
-        "master_matched_cases": 21216,
+        "master_matched_kps": 2460,
+        "master_matched_cases": 22473,
         "active_work_orders": 13
       },
       "verdict": {
@@ -10147,56 +10239,56 @@
   },
   "region_vertical_counts": {
     "马来西亚": {
-      "kps": 212,
-      "cases": 2179
+      "kps": 233,
+      "cases": 2237
     },
     "沙特阿拉伯": {
-      "kps": 436,
-      "cases": 4293
+      "kps": 478,
+      "cases": 4452
     },
     "瑞典": {
-      "kps": 316,
-      "cases": 3369
+      "kps": 329,
+      "cases": 3413
     },
     "澳大利亚": {
-      "kps": 578,
-      "cases": 5749
+      "kps": 604,
+      "cases": 5972
     },
     "中国": {
-      "kps": 2191,
-      "cases": 22958
+      "kps": 2253,
+      "cases": 23212
     },
     "美国": {
-      "kps": 6484,
-      "cases": 67116
+      "kps": 6893,
+      "cases": 69846
     },
     "法国": {
-      "kps": 1379,
-      "cases": 14759
+      "kps": 1433,
+      "cases": 15043
     },
     "德国": {
-      "kps": 1734,
-      "cases": 17542
+      "kps": 1790,
+      "cases": 18205
     },
     "印度尼西亚": {
-      "kps": 334,
-      "cases": 3378
+      "kps": 366,
+      "cases": 3474
     },
     "埃及": {
-      "kps": 130,
-      "cases": 1333
+      "kps": 140,
+      "cases": 1351
     },
     "利比亚": {
-      "kps": 2,
-      "cases": 27
+      "kps": 3,
+      "cases": 28
     },
     "尼泊尔": {
       "kps": 36,
-      "cases": 357
+      "cases": 370
     },
     "埃塞俄比亚": {
       "kps": 35,
-      "cases": 330
+      "cases": 361
     },
     "苏丹": {
       "kps": 2,
@@ -10207,36 +10299,36 @@
       "cases": 11
     },
     "日本": {
-      "kps": 2352,
-      "cases": 24109
+      "kps": 2548,
+      "cases": 25148
     },
     "尼日利亚": {
-      "kps": 92,
-      "cases": 956
+      "kps": 99,
+      "cases": 963
     },
     "英国": {
-      "kps": 2501,
-      "cases": 25822
+      "kps": 2591,
+      "cases": 26564
     },
     "俄罗斯": {
-      "kps": 159,
-      "cases": 1712
+      "kps": 160,
+      "cases": 1713
     },
     "萨摩亚": {
       "kps": 21,
       "cases": 232
     },
     "新西兰": {
-      "kps": 147,
-      "cases": 1598
+      "kps": 151,
+      "cases": 1602
     },
     "丹麦": {
-      "kps": 150,
-      "cases": 1619
+      "kps": 155,
+      "cases": 1624
     },
     "巴拿马": {
-      "kps": 12,
-      "cases": 102
+      "kps": 13,
+      "cases": 115
     },
     "波多黎各": {
       "kps": 5,
@@ -10251,8 +10343,8 @@
       "cases": 14
     },
     "瑞士": {
-      "kps": 284,
-      "cases": 2953
+      "kps": 288,
+      "cases": 3017
     },
     "俄罗斯帝国": {
       "kps": 1,
@@ -10263,56 +10355,56 @@
       "cases": 14
     },
     "以色列": {
-      "kps": 112,
-      "cases": 1222
+      "kps": 124,
+      "cases": 1234
     },
     "巴勒斯坦": {
       "kps": 15,
       "cases": 168
     },
     "韩国": {
-      "kps": 911,
-      "cases": 9647
+      "kps": 962,
+      "cases": 9771
     },
     "南非": {
       "kps": 106,
       "cases": 1135
     },
     "芬兰": {
-      "kps": 95,
-      "cases": 995
+      "kps": 100,
+      "cases": 1007
     },
     "挪威": {
-      "kps": 144,
-      "cases": 1532
+      "kps": 148,
+      "cases": 1544
     },
     "葡萄牙": {
-      "kps": 112,
-      "cases": 1080
+      "kps": 114,
+      "cases": 1116
     },
     "北爱尔兰": {
       "kps": 6,
       "cases": 61
     },
     "印度": {
-      "kps": 697,
-      "cases": 7098
+      "kps": 751,
+      "cases": 7353
     },
     "巴基斯坦": {
       "kps": 64,
       "cases": 686
     },
     "墨西哥": {
-      "kps": 390,
-      "cases": 4107
+      "kps": 399,
+      "cases": 4143
     },
     "约旦": {
-      "kps": 36,
-      "cases": 369
+      "kps": 37,
+      "cases": 370
     },
     "黎巴嫩": {
-      "kps": 31,
-      "cases": 338
+      "kps": 32,
+      "cases": 339
     },
     "叙利亚": {
       "kps": 23,
@@ -10320,15 +10412,15 @@
     },
     "伊拉克": {
       "kps": 28,
-      "cases": 255
+      "cases": 277
     },
     "孟加拉国": {
-      "kps": 53,
-      "cases": 559
+      "kps": 55,
+      "cases": 561
     },
     "加拿大": {
-      "kps": 362,
-      "cases": 3737
+      "kps": 376,
+      "cases": 3866
     },
     "格陵兰": {
       "kps": 6,
@@ -10339,20 +10431,20 @@
       "cases": 60
     },
     "土耳其": {
-      "kps": 144,
-      "cases": 1470
+      "kps": 145,
+      "cases": 1492
     },
     "泰国": {
-      "kps": 227,
-      "cases": 2260
+      "kps": 243,
+      "cases": 2310
     },
     "菲律宾": {
-      "kps": 108,
-      "cases": 1135
+      "kps": 112,
+      "cases": 1139
     },
     "比利时": {
-      "kps": 153,
-      "cases": 1565
+      "kps": 157,
+      "cases": 1608
     },
     "阿尔及利亚": {
       "kps": 23,
@@ -10360,7 +10452,7 @@
     },
     "科特迪瓦": {
       "kps": 23,
-      "cases": 188
+      "cases": 232
     },
     "伊朗": {
       "kps": 74,
@@ -10375,12 +10467,12 @@
       "cases": 18
     },
     "意大利": {
-      "kps": 514,
-      "cases": 5501
+      "kps": 529,
+      "cases": 5562
     },
     "西班牙": {
-      "kps": 516,
-      "cases": 5522
+      "kps": 526,
+      "cases": 5593
     },
     "缅甸": {
       "kps": 22,
@@ -10392,43 +10484,43 @@
     },
     "保加利亚": {
       "kps": 20,
-      "cases": 169
+      "cases": 198
     },
     "塞拉利昂": {
       "kps": 2,
       "cases": 26
     },
     "新加坡": {
-      "kps": 277,
-      "cases": 2817
+      "kps": 295,
+      "cases": 2900
     },
     "中国台湾": {
-      "kps": 102,
-      "cases": 975
+      "kps": 104,
+      "cases": 1012
     },
     "阿联酋": {
-      "kps": 384,
-      "cases": 3670
+      "kps": 447,
+      "cases": 3847
     },
     "爱尔兰": {
       "kps": 147,
-      "cases": 1509
+      "cases": 1573
     },
     "肯尼亚": {
       "kps": 76,
-      "cases": 733
+      "cases": 764
     },
     "奥地利": {
-      "kps": 123,
-      "cases": 1302
+      "kps": 124,
+      "cases": 1303
     },
     "波兰": {
-      "kps": 116,
-      "cases": 1224
+      "kps": 118,
+      "cases": 1226
     },
     "荷兰": {
-      "kps": 357,
-      "cases": 3687
+      "kps": 365,
+      "cases": 3777
     },
     "立陶宛": {
       "kps": 16,
@@ -10436,7 +10528,7 @@
     },
     "阿根廷": {
       "kps": 144,
-      "cases": 1484
+      "cases": 1506
     },
     "苏格兰": {
       "kps": 14,
@@ -10460,7 +10552,7 @@
     },
     "老挝": {
       "kps": 15,
-      "cases": 132
+      "cases": 161
     },
     "布隆迪": {
       "kps": 2,
@@ -10468,7 +10560,7 @@
     },
     "卢旺达": {
       "kps": 13,
-      "cases": 94
+      "cases": 123
     },
     "冈比亚": {
       "kps": 3,
@@ -10476,7 +10568,7 @@
     },
     "卢森堡": {
       "kps": 15,
-      "cases": 97
+      "cases": 134
     },
     "佛得角": {
       "kps": 7,
@@ -10488,35 +10580,35 @@
     },
     "克罗地亚": {
       "kps": 21,
-      "cases": 190
+      "cases": 220
     },
     "塞内加尔": {
       "kps": 24,
-      "cases": 199
+      "cases": 243
     },
     "罗马尼亚": {
       "kps": 21,
       "cases": 203
     },
     "希腊": {
-      "kps": 64,
-      "cases": 705
+      "kps": 65,
+      "cases": 706
     },
     "欧盟": {
-      "kps": 707,
-      "cases": 4620
+      "kps": 841,
+      "cases": 6133
     },
     "文莱": {
       "kps": 7,
       "cases": 73
     },
     "科威特": {
-      "kps": 34,
-      "cases": 303
+      "kps": 38,
+      "cases": 352
     },
     "阿曼": {
       "kps": 18,
-      "cases": 123
+      "cases": 157
     },
     "根西岛": {
       "kps": 1,
@@ -10524,7 +10616,7 @@
     },
     "厄瓜多尔": {
       "kps": 14,
-      "cases": 115
+      "cases": 139
     },
     "加纳": {
       "kps": 43,
@@ -10535,8 +10627,8 @@
       "cases": 31
     },
     "巴西": {
-      "kps": 443,
-      "cases": 4295
+      "kps": 469,
+      "cases": 4498
     },
     "贝宁": {
       "kps": 9,
@@ -10547,8 +10639,8 @@
       "cases": 84
     },
     "中国香港": {
-      "kps": 88,
-      "cases": 889
+      "kps": 103,
+      "cases": 927
     },
     "英格兰": {
       "kps": 26,
@@ -10567,12 +10659,12 @@
       "cases": 3640
     },
     "卡塔尔": {
-      "kps": 64,
-      "cases": 654
+      "kps": 66,
+      "cases": 656
     },
     "越南": {
-      "kps": 168,
-      "cases": 1644
+      "kps": 169,
+      "cases": 1667
     },
     "百慕大": {
       "kps": 1,
@@ -10596,7 +10688,7 @@
     },
     "冰岛": {
       "kps": 33,
-      "cases": 307
+      "cases": 327
     },
     "索马里": {
       "kps": 14,
@@ -10627,8 +10719,8 @@
       "cases": 101
     },
     "柬埔寨": {
-      "kps": 18,
-      "cases": 137
+      "kps": 19,
+      "cases": 170
     },
     "美属萨摩亚": {
       "kps": 1,
@@ -10643,24 +10735,24 @@
       "cases": 583
     },
     "智利": {
-      "kps": 67,
-      "cases": 637
+      "kps": 71,
+      "cases": 641
     },
     "秘鲁": {
       "kps": 51,
-      "cases": 499
+      "cases": 536
     },
     "匈牙利": {
       "kps": 53,
       "cases": 552
     },
     "全球": {
-      "kps": 702,
-      "cases": 7565
+      "kps": 706,
+      "cases": 7588
     },
     "危地马拉": {
-      "kps": 11,
-      "cases": 115
+      "kps": 12,
+      "cases": 116
     },
     "布基纳法索": {
       "kps": 5,
@@ -10700,15 +10792,15 @@
     },
     "斯里兰卡": {
       "kps": 31,
-      "cases": 296
+      "cases": 318
     },
     "蒙古": {
       "kps": 14,
       "cases": 168
     },
     "中国澳门": {
-      "kps": 3,
-      "cases": 42
+      "kps": 4,
+      "cases": 43
     },
     "加蓬": {
       "kps": 4,
@@ -10740,7 +10832,7 @@
     },
     "塞尔维亚": {
       "kps": 28,
-      "cases": 266
+      "cases": 286
     },
     "科索沃": {
       "kps": 3,
@@ -10755,8 +10847,8 @@
       "cases": 148
     },
     "巴林": {
-      "kps": 20,
-      "cases": 171
+      "kps": 21,
+      "cases": 195
     },
     "魁北克": {
       "kps": 3,
@@ -10988,7 +11080,7 @@
     },
     "乌拉圭": {
       "kps": 21,
-      "cases": 180
+      "cases": 203
     },
     "巴哈马": {
       "kps": 1,
@@ -11012,15 +11104,15 @@
     },
     "斯洛伐克": {
       "kps": 11,
-      "cases": 86
+      "cases": 103
     },
     "东亚文化圈": {
       "kps": 6,
       "cases": 55
     },
     "帕劳": {
-      "kps": 2,
-      "cases": 20
+      "kps": 3,
+      "cases": 21
     },
     "摩纳哥": {
       "kps": 1,
@@ -11037,6 +11129,10 @@
     "土库曼斯坦": {
       "kps": 1,
       "cases": 12
+    },
+    "拉美": {
+      "kps": 4,
+      "cases": 4
     }
   },
   "items": [
@@ -11057,6 +11153,16 @@
       "mechanisms": [
         "数字/产品UX与本地化错位",
         "明文法规 vs 日常惯例"
+      ],
+      "types": [
+        "误区",
+        "差异点"
+      ],
+      "tags": [
+        "制度信任",
+        "数字产品与界面",
+        "各方权责",
+        "数字隐私与平台"
       ],
       "source_lang": "英语",
       "evidence_tier": "T2 权威媒体/具名词条学术",
@@ -11214,6 +11320,16 @@
         "明文法规 vs 日常惯例",
         "数字/产品UX与本地化错位"
       ],
+      "types": [
+        "差异点",
+        "禁忌"
+      ],
+      "tags": [
+        "制度信任",
+        "数字隐私与社交",
+        "各方权责",
+        "数字隐私与平台"
+      ],
       "source_lang": "英语",
       "evidence_tier": "T1 一手官方/判例/实证",
       "primary_url": "https://www.business-humanrights.org/en/latest-news/brasil-autoridade-nacional-de-prote%C3%A7%C3%A3o-de-dados-determina-suspens%C3%A3o-do-tratamento-de-dados-pessoais-para-treinamento-da-intelig%C3%AAncia-artificial-da-meta/",
@@ -11368,6 +11484,16 @@
       "mechanisms": [
         "数字/产品UX与本地化错位",
         "交易习惯、消费契约与互惠礼数"
+      ],
+      "types": [
+        "差异点",
+        "趣闻"
+      ],
+      "tags": [
+        "互惠规范",
+        "支付与小费",
+        "旅游者与当地人",
+        "小费红包与买单"
       ],
       "source_lang": "英语",
       "evidence_tier": "T2 权威媒体/具名词条学术",
@@ -11525,6 +11651,18 @@
         "交易习惯、消费契约与互惠礼数",
         "明文法规 vs 日常惯例"
       ],
+      "types": [
+        "趣闻",
+        "差异点",
+        "游戏设计"
+      ],
+      "tags": [
+        "制度信任",
+        "电影游戏与角色",
+        "跨国比较",
+        "消费维权与服务",
+        "游戏设计"
+      ],
       "source_lang": "法语",
       "evidence_tier": "T2 权威媒体/具名词条学术",
       "primary_url": "https://www.lemondedudroit.fr/decryptages/379-actualite-juridique/104672-nintendo-mis-a-lamende-pour-pratique-commerciale-trompeuse.html",
@@ -11669,6 +11807,16 @@
       "mechanisms": [
         "交易习惯、消费契约与互惠礼数",
         "明文法规 vs 日常惯例"
+      ],
+      "types": [
+        "差异点",
+        "趣闻"
+      ],
+      "tags": [
+        "制度信任",
+        "合规与商业谈判",
+        "跨国比较",
+        "消费维权与服务"
       ],
       "source_lang": "英语",
       "evidence_tier": "T1 一手官方/判例/实证",
@@ -11826,6 +11974,16 @@
         "数字/产品UX与本地化错位",
         "交易习惯、消费契约与互惠礼数"
       ],
+      "types": [
+        "差异点",
+        "趣闻"
+      ],
+      "tags": [
+        "制度信任",
+        "数字产品与界面",
+        "明文与潜规则",
+        "消费维权与服务"
+      ],
       "source_lang": "英语",
       "evidence_tier": "T1 一手官方/判例/实证",
       "primary_url": "https://en.agcm.it/en/media/press-releases/2026/2/PS12853",
@@ -11981,6 +12139,18 @@
       "mechanisms": [
         "数字/产品UX与本地化错位",
         "交易习惯、消费契约与互惠礼数"
+      ],
+      "types": [
+        "趣闻",
+        "差异点",
+        "品牌命名与文案创意"
+      ],
+      "tags": [
+        "不确定性规避",
+        "数字产品与界面",
+        "跨国比较",
+        "消费维权与服务",
+        "品牌命名与文案创意"
       ],
       "source_lang": "英语",
       "evidence_tier": "T1 一手官方/判例/实证",
@@ -12139,6 +12309,15 @@
         "数字/产品UX与本地化错位",
         "交易习惯、消费契约与互惠礼数"
       ],
+      "types": [
+        "差异点"
+      ],
+      "tags": [
+        "不确定性规避",
+        "数字产品与界面",
+        "跨国比较",
+        "数字隐私与平台"
+      ],
       "source_lang": "英语",
       "evidence_tier": "T1 一手官方/判例/实证",
       "primary_url": "https://www.ijdesign.org/index.php/IJDesign/article/view/267/163",
@@ -12294,6 +12473,16 @@
       "mechanisms": [
         "数字/产品UX与本地化错位",
         "高低语境与话语礼貌"
+      ],
+      "types": [
+        "差异点",
+        "趣闻"
+      ],
+      "tags": [
+        "高语境",
+        "数字产品与界面",
+        "跨国比较",
+        "数字隐私与平台"
       ],
       "source_lang": "英语",
       "evidence_tier": "T2 权威媒体/具名词条学术",
@@ -12451,6 +12640,16 @@
         "传统活态传承 vs 现代标准化",
         "交易习惯、消费契约与互惠礼数"
       ],
+      "types": [
+        "差异点",
+        "趣闻"
+      ],
+      "tags": [
+        "物件象征",
+        "零售与市集",
+        "传统的现代改编",
+        "消费维权与服务"
+      ],
       "source_lang": "英语",
       "evidence_tier": "T2 权威媒体/具名词条学术",
       "primary_url": "https://www.japantimes.co.jp/life/2026/07/12/style-design/tourists-retro-clothes-thrifting-japan/",
@@ -12606,6 +12805,16 @@
       "mechanisms": [
         "明文法规 vs 日常惯例",
         "神圣禁忌 vs 世俗边界"
+      ],
+      "types": [
+        "禁忌",
+        "差异点"
+      ],
+      "tags": [
+        "宗教价值观",
+        "饮食禁忌与选择",
+        "法律多元主义",
+        "清真与宗教饮食"
       ],
       "source_lang": "英语",
       "evidence_tier": "T1 一手官方/判例/实证",
@@ -12765,6 +12974,16 @@
         "数字/产品UX与本地化错位",
         "交易习惯、消费契约与互惠礼数"
       ],
+      "types": [
+        "误区",
+        "差异点"
+      ],
+      "tags": [
+        "不确定性规避",
+        "工作与交易",
+        "跨国比较",
+        "商务谈判与关系"
+      ],
       "source_lang": "德语",
       "evidence_tier": "T2 权威媒体/具名词条学术",
       "primary_url": "https://www.leginda.de/die-qual-der-zahl/",
@@ -12919,6 +13138,15 @@
       ],
       "mechanisms": [
         "传统活态传承 vs 现代标准化"
+      ],
+      "types": [
+        "差异点"
+      ],
+      "tags": [
+        "长期导向",
+        "在地品牌与本地化",
+        "跨国比较",
+        "饮酒与茶咖习惯"
       ],
       "source_lang": "英语",
       "evidence_tier": "T2 权威媒体/具名词条学术",
@@ -13076,6 +13304,15 @@
         "身份认同、族群偏见与归属错位",
         "传统活态传承 vs 现代标准化"
       ],
+      "types": [
+        "差异点"
+      ],
+      "tags": [
+        "关系型信任",
+        "在地品牌与本地化",
+        "区域亚文化",
+        "出行交通与无障碍"
+      ],
       "source_lang": "英语",
       "evidence_tier": "T2 权威媒体/具名词条学术",
       "primary_url": "https://www.japantimes.co.jp/business/2026/07/28/companies/byd-mini-ev-japan-launch/",
@@ -13232,6 +13469,16 @@
         "传统活态传承 vs 现代标准化",
         "身体隐私、审美与空间边界"
       ],
+      "types": [
+        "差异点",
+        "误区"
+      ],
+      "tags": [
+        "空间距离",
+        "零售与市集",
+        "跨国比较",
+        "消费维权与服务"
+      ],
       "source_lang": "英语",
       "evidence_tier": "T2 权威媒体/具名词条学术",
       "primary_url": "https://www.theguardian.com/business/2013/apr/30/best-buy-carphone-warehouse-sale",
@@ -13386,6 +13633,16 @@
       "mechanisms": [
         "交易习惯、消费契约与互惠礼数",
         "身份认同、族群偏见与归属错位"
+      ],
+      "types": [
+        "差异点",
+        "误区"
+      ],
+      "tags": [
+        "平等主义",
+        "茶饮与咖啡",
+        "无障碍与能力差异",
+        "饮酒与茶咖习惯"
       ],
       "source_lang": "英语",
       "evidence_tier": "T2 权威媒体/具名词条学术",
@@ -13543,6 +13800,16 @@
         "明文法规 vs 日常惯例",
         "交易习惯、消费契约与互惠礼数"
       ],
+      "types": [
+        "差异点",
+        "趣闻"
+      ],
+      "tags": [
+        "制度信任",
+        "支付与小费",
+        "明文与潜规则",
+        "小费红包与买单"
+      ],
       "source_lang": "法语",
       "evidence_tier": "T1 一手官方/判例/实证",
       "primary_url": "https://bofip.impots.gouv.fr/bofip/13831-PGP.html/ACTU-2023-00033",
@@ -13698,6 +13965,16 @@
       "mechanisms": [
         "明文法规 vs 日常惯例",
         "数字/产品UX与本地化错位"
+      ],
+      "types": [
+        "差异点",
+        "趣闻"
+      ],
+      "tags": [
+        "自上而下决策",
+        "数字产品与界面",
+        "明文与潜规则",
+        "亲子育儿与管教"
       ],
       "source_lang": "英语",
       "evidence_tier": "T2 权威媒体/具名词条学术",
@@ -13855,6 +14132,16 @@
         "明文法规 vs 日常惯例",
         "交易习惯、消费契约与互惠礼数"
       ],
+      "types": [
+        "差异点",
+        "误区"
+      ],
+      "tags": [
+        "制度信任",
+        "合规与商业谈判",
+        "各方权责",
+        "商务谈判与关系"
+      ],
       "source_lang": "英语",
       "evidence_tier": "T1 一手官方/判例/实证",
       "primary_url": "https://techcrunch.com/2025/11/03/studio-ghibli-and-other-japanese-publishers-want-openai-to-stop-training-on-their-work/",
@@ -14010,6 +14297,17 @@
       "mechanisms": [
         "明文法规 vs 日常惯例",
         "数字/产品UX与本地化错位"
+      ],
+      "types": [
+        "差异点",
+        "AI创意设计"
+      ],
+      "tags": [
+        "制度信任",
+        "数字产品与界面",
+        "跨国比较",
+        "影视游戏本地化",
+        "AI创意设计"
       ],
       "source_lang": "英语",
       "evidence_tier": "T1 一手官方/判例/实证",
@@ -14167,6 +14465,17 @@
         "数字/产品UX与本地化错位",
         "明文法规 vs 日常惯例"
       ],
+      "types": [
+        "差异点",
+        "产品设计"
+      ],
+      "tags": [
+        "个体主义",
+        "数字隐私与社交",
+        "跨国比较",
+        "数字隐私与平台",
+        "产品设计"
+      ],
       "source_lang": "英语",
       "evidence_tier": "T2 权威媒体/具名词条学术",
       "primary_url": "https://www.theguardian.com/technology/2022/jan/06/france-fines-google-and-facebook-210m-over-user-tracking-cookies",
@@ -14321,6 +14630,16 @@
       "mechanisms": [
         "数字/产品UX与本地化错位",
         "交易习惯、消费契约与互惠礼数"
+      ],
+      "types": [
+        "差异点",
+        "误区"
+      ],
+      "tags": [
+        "短期导向",
+        "支付与小费",
+        "跨国比较",
+        "银行金融与支付"
       ],
       "source_lang": "英语",
       "evidence_tier": "T2 权威媒体/具名词条学术",
@@ -14478,6 +14797,16 @@
         "数字/产品UX与本地化错位",
         "明文法规 vs 日常惯例"
       ],
+      "types": [
+        "误区",
+        "禁忌"
+      ],
+      "tags": [
+        "低语境",
+        "数字产品与界面",
+        "各方权责",
+        "消费维权与服务"
+      ],
       "source_lang": "英语",
       "evidence_tier": "T1 一手官方/判例/实证",
       "primary_url": "https://www.ftc.gov/news-events/news/press-releases/2023/03/ftc-finalizes-order-requiring-fortnite-maker-epic-games-pay-245-million-tricking-users-making",
@@ -14633,6 +14962,17 @@
       "mechanisms": [
         "交易习惯、消费契约与互惠礼数",
         "数字/产品UX与本地化错位"
+      ],
+      "types": [
+        "差异点",
+        "游戏设计"
+      ],
+      "tags": [
+        "长期导向",
+        "在地品牌与本地化",
+        "跨国比较",
+        "影视游戏本地化",
+        "游戏设计"
       ],
       "source_lang": "英语",
       "evidence_tier": "T2 权威媒体/具名词条学术",
@@ -14790,6 +15130,16 @@
         "明文法规 vs 日常惯例",
         "传统活态传承 vs 现代标准化"
       ],
+      "types": [
+        "差异点",
+        "趣闻"
+      ],
+      "tags": [
+        "传统价值",
+        "在地品牌与本地化",
+        "传统的现代改编",
+        "影视游戏本地化"
+      ],
       "source_lang": "葡萄牙语",
       "evidence_tier": "T2 权威媒体/具名词条学术",
       "primary_url": "https://g1.globo.com/tecnologia/games/noticia/atari-2600-e-relancado-no-brasil-por-r-500-e-com-101-jogos-na-memoria.ghtml",
@@ -14945,6 +15295,16 @@
       "mechanisms": [
         "明文法规 vs 日常惯例"
       ],
+      "types": [
+        "误区",
+        "差异点"
+      ],
+      "tags": [
+        "不确定性规避",
+        "零售与市集",
+        "明文与潜规则",
+        "消费维权与服务"
+      ],
       "source_lang": "法语",
       "evidence_tier": "T1 一手官方/判例/实证",
       "primary_url": "https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/les-enquetes/un-indice-de-reparabilite-encore-imparfaitement-etabli",
@@ -15091,6 +15451,15 @@
         "交易习惯、消费契约与互惠礼数",
         "传统活态传承 vs 现代标准化"
       ],
+      "types": [
+        "差异点"
+      ],
+      "tags": [
+        "不确定性规避",
+        "工作与交易",
+        "跨国比较",
+        "数字隐私与平台"
+      ],
       "source_lang": "英语",
       "evidence_tier": "T2 权威媒体/具名词条学术",
       "primary_url": "https://www.spiceworks.com/software/atlassian-is-taking-self-hosted-service-management-off-the-table/",
@@ -15235,6 +15604,15 @@
       "mechanisms": [
         "数字/产品UX与本地化错位",
         "传统活态传承 vs 现代标准化"
+      ],
+      "types": [
+        "差异点"
+      ],
+      "tags": [
+        "线性时间",
+        "茶饮与咖啡",
+        "跨国比较",
+        "饮酒与茶咖习惯"
       ],
       "source_lang": "英语",
       "evidence_tier": "T2 权威媒体/具名词条学术",
@@ -15393,6 +15771,16 @@
         "明文法规 vs 日常惯例",
         "数字/产品UX与本地化错位"
       ],
+      "types": [
+        "禁忌",
+        "差异点"
+      ],
+      "tags": [
+        "制度信任",
+        "数字隐私与社交",
+        "法律多元主义",
+        "数字隐私与平台"
+      ],
       "source_lang": "德语",
       "evidence_tier": "T1 一手官方/判例/实证",
       "primary_url": "https://www.taxi-heute.de/en/news/chinese-electric-cars-under-scrutiny-nio-es8-case-reveals-lot-about-data-data-privacy-and-connected-vehicles-32133.html",
@@ -15549,6 +15937,16 @@
         "明文法规 vs 日常惯例",
         "交易习惯、消费契约与互惠礼数"
       ],
+      "types": [
+        "禁忌",
+        "误区"
+      ],
+      "tags": [
+        "制度信任",
+        "合规与商业谈判",
+        "各方权责",
+        "出行交通与无障碍"
+      ],
       "source_lang": "英语",
       "evidence_tier": "T2 权威媒体/具名词条学术",
       "primary_url": "https://www.businessinsider.com/tesla-touchscreen-wiper-controls-akin-texting-driving-german-court-2020-8",
@@ -15703,6 +16101,15 @@
       ],
       "mechanisms": [
         "数字/产品UX与本地化错位"
+      ],
+      "types": [
+        "差异点"
+      ],
+      "tags": [
+        "不确定性规避",
+        "在地品牌与本地化",
+        "跨国比较",
+        "消费维权与服务"
       ],
       "source_lang": "英语",
       "evidence_tier": "T2 权威媒体/具名词条学术",
@@ -15859,6 +16266,16 @@
       "mechanisms": [
         "明文法规 vs 日常惯例"
       ],
+      "types": [
+        "趣闻",
+        "差异点"
+      ],
+      "tags": [
+        "集体安全与个人实践",
+        "在地品牌与本地化",
+        "法律多元主义",
+        "消费维权与服务"
+      ],
       "source_lang": "英语",
       "evidence_tier": "T2 权威媒体/具名词条学术",
       "primary_url": "https://appleinsider.com/articles/20/12/02/apple-forced-to-include-charger-with-iphone-in-sao-paolo",
@@ -16013,6 +16430,16 @@
       "mechanisms": [
         "明文法规 vs 日常惯例",
         "数字/产品UX与本地化错位"
+      ],
+      "types": [
+        "差异点",
+        "禁忌"
+      ],
+      "tags": [
+        "制度信任",
+        "数字隐私与社交",
+        "各方权责",
+        "数字隐私与平台"
       ],
       "source_lang": "英语",
       "evidence_tier": "T2 权威媒体/具名词条学术",
@@ -16170,6 +16597,20 @@
         "神圣禁忌 vs 世俗边界",
         "传统活态传承 vs 现代标准化"
       ],
+      "types": [
+        "禁忌",
+        "误区",
+        "食品配方设计",
+        "香水与香氛配方"
+      ],
+      "tags": [
+        "洁净观念",
+        "饮食禁忌与选择",
+        "宗教与世俗",
+        "饮酒与茶咖习惯",
+        "食品配方设计",
+        "香水与香氛配方"
+      ],
       "source_lang": "英语",
       "evidence_tier": "T2 权威媒体/具名词条学术",
       "primary_url": "https://tgha.ae/industries/beverages/",
@@ -16325,6 +16766,16 @@
       "mechanisms": [
         "交易习惯、消费契约与互惠礼数",
         "明文法规 vs 日常惯例"
+      ],
+      "types": [
+        "误区",
+        "趣闻"
+      ],
+      "tags": [
+        "制度信任",
+        "合规与商业谈判",
+        "各方权责",
+        "商务谈判与关系"
       ],
       "source_lang": "英语",
       "evidence_tier": "T2 权威媒体/具名词条学术",
@@ -16483,6 +16934,16 @@
         "明文法规 vs 日常惯例",
         "身份认同、族群偏见与归属错位"
       ],
+      "types": [
+        "差异点",
+        "趣闻"
+      ],
+      "tags": [
+        "不确定性规避",
+        "电影游戏与角色",
+        "明文与潜规则",
+        "影视游戏本地化"
+      ],
       "source_lang": "英语",
       "evidence_tier": "T2 权威媒体/具名词条学术",
       "primary_url": "https://www.ign.com/articles/ea-japan-exec-criticises-japanese-ratings-board-for-allowing-stellar-blade-uncensored-but-banning-dead-space",
@@ -16627,6 +17088,18 @@
       "mechanisms": [
         "身体隐私、审美与空间边界",
         "身份认同、族群偏见与归属错位"
+      ],
+      "types": [
+        "差异点",
+        "礼仪",
+        "服务设计"
+      ],
+      "tags": [
+        "身份匹配",
+        "餐具与餐桌礼仪",
+        "身份分层",
+        "餐桌礼仪与共餐",
+        "服务设计"
       ],
       "source_lang": "英语",
       "evidence_tier": "T2 权威媒体/具名词条学术",
@@ -16784,6 +17257,16 @@
         "身份认同、族群偏见与归属错位",
         "明文法规 vs 日常惯例"
       ],
+      "types": [
+        "差异点",
+        "趣闻"
+      ],
+      "tags": [
+        "物件象征",
+        "零售与市集",
+        "跨国比较",
+        "消费维权与服务"
+      ],
       "source_lang": "英语",
       "evidence_tier": "T1 一手官方/判例/实证",
       "primary_url": "https://www.drive.com.au/news/toyota-hilux-on-track-to-reclaim-australian-title-it-lost-to-ford-ranger-three-years-ago/",
@@ -16940,6 +17423,16 @@
         "交易习惯、消费契约与互惠礼数",
         "代际/城乡内部张力"
       ],
+      "types": [
+        "误区",
+        "差异点"
+      ],
+      "tags": [
+        "身份匹配",
+        "在地品牌与本地化",
+        "跨国比较",
+        "消费维权与服务"
+      ],
       "source_lang": "英语",
       "evidence_tier": "T2 权威媒体/具名词条学术",
       "primary_url": "https://www.cnn.com/2015/04/28/asia/china-ghost-mall-return-to-life",
@@ -17095,6 +17588,11 @@
         "明文法规 vs 日常惯例",
         "交易习惯、消费契约与互惠礼数"
       ],
+      "types": [
+        "禁忌",
+        "差异点"
+      ],
+      "tags": [],
       "source_lang": "英语",
       "evidence_tier": "T1 一手官方/判例/实证",
       "primary_url": "https://www.osborneclarke.com/insights/impacts-retail-luxury-industry-future-ban-destruction-unsold-goods",
@@ -17250,6 +17748,10 @@
         "数字/产品UX与本地化错位",
         "明文法规 vs 日常惯例"
       ],
+      "types": [
+        "禁忌"
+      ],
+      "tags": [],
       "source_lang": "英语",
       "evidence_tier": "T1 一手官方/判例/实证",
       "primary_url": "https://www.ftc.gov/news-events/news/press-releases/2022/12/fortnite-video-game-maker-epic-games-pay-more-half-billion-dollars-over-ftc-allegations",
@@ -17404,6 +17906,16 @@
       "mechanisms": [
         "数字/产品UX与本地化错位",
         "明文法规 vs 日常惯例"
+      ],
+      "types": [
+        "差异点",
+        "趣闻",
+        "包装设计",
+        "游戏设计"
+      ],
+      "tags": [
+        "包装设计",
+        "游戏设计"
       ],
       "source_lang": "英语",
       "evidence_tier": "T1 一手官方/判例/实证",
@@ -17562,6 +18074,11 @@
         "神圣禁忌 vs 世俗边界",
         "数字/产品UX与本地化错位"
       ],
+      "types": [
+        "禁忌",
+        "误区"
+      ],
+      "tags": [],
       "source_lang": "英语",
       "evidence_tier": "T2 权威媒体/具名词条学术",
       "primary_url": "https://www.scmp.com/abacus/tech/article/3029239/muslim-gamers-boycott-pubg-mobile-insulting-holy-site",
@@ -17719,6 +18236,11 @@
         "数字/产品UX与本地化错位",
         "明文法规 vs 日常惯例"
       ],
+      "types": [
+        "误区",
+        "差异点"
+      ],
+      "tags": [],
       "source_lang": "英语",
       "evidence_tier": "T1 一手官方/判例/实证",
       "primary_url": "https://support.dyson.com.sg/supporthome.aspx/Hair-Care/Airwrap/dyson-airwrap-id/560786-01/troubleshooting/check-region-voltage",
@@ -17865,6 +18387,11 @@
         "明文法规 vs 日常惯例",
         "数字/产品UX与本地化错位"
       ],
+      "types": [
+        "差异点",
+        "禁忌"
+      ],
+      "tags": [],
       "source_lang": "英语",
       "evidence_tier": "T2 权威媒体/具名词条学术",
       "primary_url": "https://www.straitstimes.com/asia/east-asia/japan-messenger-app-line-let-engineers-in-china-access-user-data-without-consent",
@@ -18021,6 +18548,11 @@
         "交易习惯、消费契约与互惠礼数",
         "明文法规 vs 日常惯例"
       ],
+      "types": [
+        "误区",
+        "禁忌"
+      ],
+      "tags": [],
       "source_lang": "英语",
       "evidence_tier": "T1 一手官方/判例/实证",
       "primary_url": "https://ag.ny.gov/attorney-general-james-secures-1675-million-doordash-cheating-delivery-workers-out-tips",
@@ -18166,6 +18698,11 @@
         "明文法规 vs 日常惯例",
         "数字/产品UX与本地化错位"
       ],
+      "types": [
+        "禁忌",
+        "差异点"
+      ],
+      "tags": [],
       "source_lang": "英语",
       "evidence_tier": "T1 一手官方/判例/实证",
       "primary_url": "https://blog.foodsconnected.com/complying-with-natashas-law-the-dos-and-donts",
@@ -18322,6 +18859,10 @@
         "数字/产品UX与本地化错位",
         "交易习惯、消费契约与互惠礼数"
       ],
+      "types": [
+        "差异点"
+      ],
+      "tags": [],
       "source_lang": "英语",
       "evidence_tier": "T1 一手官方/判例/实证",
       "primary_url": "https://www.infobip.com/messaging-trends-report-2025/industry-snapshot",
@@ -18477,6 +19018,11 @@
       "mechanisms": [
         "数字/产品UX与本地化错位"
       ],
+      "types": [
+        "误区",
+        "差异点"
+      ],
+      "tags": [],
       "source_lang": "英语",
       "evidence_tier": "T2 权威媒体/具名词条学术",
       "primary_url": "https://usetenashi.com/blog/whatsapp-authentication-message-pricing",
@@ -18633,6 +19179,11 @@
         "明文法规 vs 日常惯例",
         "数字/产品UX与本地化错位"
       ],
+      "types": [
+        "禁忌",
+        "误区"
+      ],
+      "tags": [],
       "source_lang": "英语",
       "evidence_tier": "T1 一手官方/判例/实证",
       "primary_url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-addictive-design-breach-digital-services-act",
@@ -18787,6 +19338,13 @@
       ],
       "mechanisms": [
         "明文法规 vs 日常惯例"
+      ],
+      "types": [
+        "误区",
+        "游戏设计"
+      ],
+      "tags": [
+        "游戏设计"
       ],
       "source_lang": "中文",
       "evidence_tier": "T1 一手官方/判例/实证",
@@ -18945,6 +19503,11 @@
         "明文法规 vs 日常惯例",
         "数字/产品UX与本地化错位"
       ],
+      "types": [
+        "差异点",
+        "误区"
+      ],
+      "tags": [],
       "source_lang": "德语",
       "evidence_tier": "T1 一手官方/判例/实证",
       "primary_url": "https://www.denic.de/services/dispute-verfahren/zustellungsbevollmaechtigter/",
@@ -19101,6 +19664,15 @@
         "明文法规 vs 日常惯例",
         "交易习惯、消费契约与互惠礼数"
       ],
+      "types": [
+        "差异点"
+      ],
+      "tags": [
+        "社群资源共有",
+        "租房与物业",
+        "各方权责",
+        "租房住房与社区"
+      ],
       "source_lang": "英语",
       "evidence_tier": "T2 权威媒体/具名词条学术",
       "primary_url": "https://www.theguardian.com/world/2024/nov/19/barcelona-mayor-defends-ban-tourist-flats-drastic-action-needed-cut-housing-costs",
@@ -19245,6 +19817,16 @@
       "mechanisms": [
         "明文法规 vs 日常惯例",
         "数字/产品UX与本地化错位"
+      ],
+      "types": [
+        "禁忌",
+        "误区"
+      ],
+      "tags": [
+        "制度信任",
+        "文创设计与包装",
+        "跨国比较",
+        "消费维权与服务"
       ],
       "source_lang": "英语",
       "evidence_tier": "T2 权威媒体/具名词条学术",
