@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generated_at": "2026-12-27 11:16 UTC",
+    "generated_at": "2026-12-27 19:45 UTC",
     "brand": "CreateWithHao · Global Business Expansion Pre-Flight & Strategy Engine",
     "master_db_stats": {
       "total_knowledge_points": 17474,
       "s_tier_knowledge_points": 12312,
-      "total_cases_in_local_db": 217478,
-      "crawled_4quad_cases_in_local_db": 200004,
-      "unique_commercial_brands": 120648,
-      "unique_authoritative_domains": 45389,
-      "total_executable_rules": 30602,
+      "total_cases_in_local_db": 232986,
+      "crawled_4quad_cases_in_local_db": 215512,
+      "unique_commercial_brands": 128972,
+      "unique_authoritative_domains": 48202,
+      "total_executable_rules": 32248,
       "canonical_regions": 224,
       "canonical_languages_incl_zh": 63,
       "commercial_verticals": 12
@@ -18,9 +18,9 @@
       "flagship_playbooks": 5,
       "flagship_kps": 54,
       "flagship_cases": 324,
-      "flagship_rules": 98,
+      "flagship_rules": 99,
       "exposure_ratio_pct": 0.31,
-      "case_exposure_ratio_pct": 0.15
+      "case_exposure_ratio_pct": 0.14
     }
   },
   "carriers": [
@@ -713,7 +713,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 1465,
-        "master_matched_cases": 16902,
+        "master_matched_cases": 18404,
         "active_work_orders": 13
       },
       "verdict": {
@@ -743,7 +743,7 @@
           "headline": "激活 0 项逆向溢价与增长杠杆",
           "benchmarks": [
             "奔驰将多语言生成式智能助手推向全球300万辆汽车",
-            "石头科技获得欧洲物联网安全标准第三方认证",
+            "Home Assistant主打本地语音控制的智能硬件发布23分钟售罄",
             "大众在欧洲量产车型上线即时删除问答的智能助手"
           ]
         }
@@ -844,21 +844,21 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_0db89af5e0568378",
+              "case_id": "case_ba29c3512b3fd9cf",
               "kp_id": "reczz28kfZbBkiiI",
               "polarity": "positive",
               "case_category": "正向-营销成功",
-              "case_title": "石头科技获得欧洲物联网安全标准第三方认证",
-              "brand_or_entity": "石头科技 / TÜV Rheinland",
+              "case_title": "Home Assistant主打本地语音控制的智能硬件发布23分钟售罄",
+              "brand_or_entity": "Home Assistant／Nabu Casa",
               "event_year": "2024",
-              "source_market": "中国",
-              "target_market": "中国及欧洲市场",
-              "what_happened": "德国莱茵TÜV于2024年3月宣布，石头科技P10 Pro、P10S及P10S Pro三款扫地机器人通过ETSI EN 303 645物联网网络安全与隐私保护认证。认证机构通过设计评估和安全验证检查产品整体表现。",
-              "business_impact": "三款产品获得独立机构签发的网络安全与隐私保护证书，形成可公开核验的市场信任凭证。",
-              "localization_lesson": "具有家庭地图或摄像能力的机器人进入欧洲市场前，可通过独立认证展示安全能力并注明适用型号。",
-              "source_url": "https://www.tuv.com/press/cn/press-releases/%E7%9F%B3%E5%A4%B4.html",
-              "source_domain": "www.tuv.com",
-              "source_lang": "中文",
+              "source_market": "美国",
+              "target_market": "欧洲及全球智能家居市场",
+              "what_happened": "Home Assistant于2024年12月发布Voice Preview Edition语音助手硬件，面向希望自主控制智能家居和语音数据的消费者。团队随后公布首发售罄情况，并继续推进可由家庭本地设备运行的离线语音控制方案。",
+              "business_impact": "官方披露首批产品在发布活动开始23分钟后售罄，团队随后持续协调各经销商补充库存。",
+              "localization_lesson": "将本地处理和断网可用性转化为可现场演示的卖点，通过首发转化、库存周转和退货率验证需求。",
+              "source_url": "https://www.home-assistant.io/blog/2025/02/13/voice-chapter-9-speech-to-phrase/",
+              "source_domain": "www.home-assistant.io",
+              "source_lang": "英语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
@@ -985,21 +985,21 @@
               "evidence_tier": "T2 权威媒体/具名词条学术"
             },
             {
-              "case_id": "case_204d2faac519a91e",
+              "case_id": "case_57e8047657e9fd71",
               "kp_id": "reczz28kfZbBn07I",
               "polarity": "positive",
               "case_category": "正向-营销成功",
-              "case_title": "CMT通过波士顿安全驾驶竞赛降低参赛者手机分心行为",
-              "brand_or_entity": "Cambridge Mobile Telematics",
-              "event_year": "2019",
-              "source_market": "美国",
-              "target_market": "美国",
-              "what_happened": "驾驶行为分析技术供应商CMT在波士顿开展安全驾驶竞赛，通过手机应用记录驾驶表现，并结合排行榜、竞赛及奖励机制鼓励参与者减少驾驶途中使用手机，向保险及车队客户展示其风险管理平台能力。",
-              "business_impact": "企业公布的竞赛结果显示，参与者手机分心行为下降48%，急刹车行为下降57%。",
-              "localization_lesson": "推广驾驶行为保险或座舱安全功能时，可通过本地竞赛和奖励验证用户参与度及危险行为变化。",
-              "source_url": "https://www.cmtelematics.com/blog/lead-the-fight-against-distracted-driving-with-a-safest-driver-contest/",
-              "source_domain": "www.cmtelematics.com",
-              "source_lang": "英语",
+              "case_title": "德国HUK车险用真实保费节省数据推广驾驶行为保险",
+              "brand_or_entity": "HUK-COBURG保险集团",
+              "event_year": "2022",
+              "source_market": "德国",
+              "target_market": "德国",
+              "what_happened": "HUK-COBURG在黑色星期五期间推广驾驶行为保险，利用获得2023年度驾驶行为奖励的客户数据展示实际节省金额，同时向新客户提供首年5%的起始优惠，将安全驾驶转化为消费者能够理解的经济收益。",
+              "business_impact": "获得奖励的客户平均节省83欧元，五分之一节省超过120欧元，年度折扣最高可达30%。",
+              "localization_lesson": "推广驾驶行为保险时应公布当地客户实际节省金额、适用样本及奖励条件，避免只宣传最高折扣。",
+              "source_url": "https://www.presseportal.de/pm/7239/5379454",
+              "source_domain": "www.presseportal.de",
+              "source_lang": "德语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
@@ -1021,38 +1021,38 @@
               "evidence_tier": "T2 权威媒体/具名词条学术"
             },
             {
-              "case_id": "case_18de7923baee4d8b",
+              "case_id": "case_3753f4c7f20b3257",
               "kp_id": "reczz28kfZbBn07I",
               "polarity": "negative",
               "case_category": "负向-商业受挫",
-              "case_title": "德国车险界警示触屏分心撞车可判重大过失并削减赔付",
-              "brand_or_entity": "德国车险业界",
-              "event_year": "2020",
-              "source_market": "德国",
-              "target_market": "德国",
-              "what_happened": "德国保险行业机构结合高院触屏违法判例发布风险警示，明确高速行驶中长时间低头划屏翻找菜单引发碰撞事故，将被认定为重大过失。若车主保单未含重大过失豁免条款，全险公司有权依过错比例大幅扣减自车赔付，第三方责任险亦可向车主最高追偿五千欧元。",
-              "business_impact": "触屏高频操作推高事故理赔纠纷与车主自付风险，间接影响欧洲消费者对无按键纯触屏车型的投保意愿。",
-              "localization_lesson": "座舱交互界面直接牵动当地车险理赔定责与保费成本，出海欧洲须前置评估保险重大过失风险。",
-              "source_url": "https://www.experten.de/id/4921083/neues-urteil-zur-handy-und-touchscreen-bedienung-am-steuer/",
-              "source_domain": "www.experten.de",
-              "source_lang": "德语",
-              "evidence_tier": "T2 权威媒体/具名词条学术"
-            },
-            {
-              "case_id": "case_a2b060afae2800cf",
-              "kp_id": "reczz28kfZbBn07I",
-              "polarity": "positive",
-              "case_category": "正向-产品成功",
-              "case_title": "Allstate将驾驶手机使用行为纳入保险风险管理",
-              "brand_or_entity": "Allstate保险公司",
-              "event_year": "2024",
+              "case_title": "特斯拉在美国监管调查后关闭行驶中的车载游戏功能",
+              "brand_or_entity": "特斯拉汽车",
+              "event_year": "2023",
               "source_market": "美国",
               "target_market": "美国",
-              "what_happened": "Allstate通过Drivewise功能评估投保人的驾驶行为，覆盖车速、制动及驾驶途中使用手机的频率，并提供安全驾驶反馈。公司与移动数据分析伙伴对自愿启用该功能的客户和其他客户进行风险比较。",
-              "business_impact": "企业披露启用Drivewise的客户发生严重碰撞的可能性低25%，该结果属于观察性比较。",
-              "localization_lesson": "座舱与保险产品合作时，应识别手机交互产生的风险数据，并向用户解释评价指标及使用范围。",
-              "source_url": "https://www.allstatenewsroom.com/news/drivewise-25/",
-              "source_domain": "www.allstatenewsroom.com",
+              "what_happened": "美国国家公路交通安全管理局调查特斯拉Passenger Play功能可能造成的驾驶分心风险。该功能原本允许车辆行驶期间在中控屏运行部分游戏，特斯拉应监管机构要求通过远程软件更新关闭相关能力，调查于2023年结束。",
+              "business_impact": "企业被迫调整已交付车辆的娱乐功能，特斯拉报告远程软件更新一个月后的完成率达到97%。",
+              "localization_lesson": "面向美国推出座舱娱乐功能时，应按车辆运动状态实施功能锁定，并验证副驾驶内容对驾驶员的可见性。",
+              "source_url": "https://static.nhtsa.gov/odi/inv/2021/INCLA-PE21023-7890.PDF",
+              "source_domain": "static.nhtsa.gov",
+              "source_lang": "英语",
+              "evidence_tier": "T1 一手法规/判例/官方公告"
+            },
+            {
+              "case_id": "case_3871ace2806e98ca",
+              "kp_id": "reczz28kfZbBn07I",
+              "polarity": "negative",
+              "case_category": "负向-商业受挫",
+              "case_title": "比亚迪ATTO 3因驾驶员失去响应后的安全处置不足获不推荐评级",
+              "brand_or_entity": "比亚迪汽车",
+              "event_year": "2024",
+              "source_market": "中国",
+              "target_market": "德国及欧洲市场",
+              "what_happened": "欧洲新车安全评鉴协会测试比亚迪ATTO 3的驾驶辅助系统，认为其驾驶员参与度管理及车辆辅助能力表现一般，尤其在驾驶员失去响应时，系统未能采取充分的安全后备措施，导致整体评价受到影响。",
+              "business_impact": "该车型在2024年度欧洲辅助驾驶测试中获得不推荐评级，形成公开可查询的产品竞争劣势。",
+              "localization_lesson": "进入德国市场前应验证持续分心、驾驶员无响应及接管失败场景，确保系统能够逐级警告并安全处置。",
+              "source_url": "https://news.euroncap.com/safercars/choose-a-car/byd-atto-3---euro-ncap-2024-assisted-driving-results---not-recommended-grading/s/97723ea6-7b1b-4798-b231-9e667d0d67f4",
+              "source_domain": "news.euroncap.com",
               "source_lang": "英语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             }
@@ -2602,7 +2602,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 6258,
-        "master_matched_cases": 73545,
+        "master_matched_cases": 78224,
         "active_work_orders": 13
       },
       "verdict": {
@@ -3966,7 +3966,7 @@
           "test_step": "模拟从首屏检索到支付提交的完整下单与退订链路，核对首屏报价与最终实付金额差额，检查预付不可退、现场加价差额及解约违约金是否折叠于悬浮提示图标或细小灰色脚注中，并测试取消订阅路径点击层级",
           "acceptance_criteria": "首屏即显性展示含所有必缴附加费的税前全包总价；预付与到店/登船后现付的价格差异、不可退限制及解约成本须以与主价格同级字号在主视觉区明示；取消订阅入口步骤不得多于开通步骤且无倒计时诱导暗模式",
           "execution_routing": "需本地持牌支付网关 / 财税通道协同接入",
-          "meeting_line": "周会定调：Adobe与美国司法部（2026）已因同类问题遭遇法律判例；建议参考 Airbnb 的做法，按【全球统一改进】派单闭环，验收达标后放行。",
+          "meeting_line": "周会定调：Adobe与美国司法部（2026）已因同类问题遭遇法律判例；建议参考 Expedia 的做法，按【全球统一改进】派单闭环，验收达标后放行。",
           "default_status": "待裁决",
           "cases": [
             {
@@ -3988,20 +3988,20 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_94b6dbc1f22e3466",
+              "case_id": "case_c442c2da6cca9057",
               "kp_id": "reczz28pr6AN851L",
               "polarity": "positive",
               "case_category": "正向-产品成功",
-              "case_title": "爱彼迎将总价展示设为全球默认排序依据",
-              "brand_or_entity": "Airbnb",
+              "case_title": "Expedia全站前置展示含度假村费与税费总价",
+              "brand_or_entity": "Expedia",
               "event_year": "2025",
               "source_market": "美国",
-              "target_market": "全球",
-              "what_happened": "爱彼迎在推出总价开关后，进一步将含房费、清洁费与服务费的税前总价展示设为全球永久默认模式，同时调整搜索排序算法以总价和房源质量为核心权重，对清洁费虚高房源降权，促使房东将附加费平滑并入每晚房费。",
-              "business_impact": "显著减少结账前价格暴涨导致的弃单摩擦，稳定下单转化率并重塑平台长期信任。",
-              "localization_lesson": "顺应反隐形收费趋势将总价前置并改写排序权重，能把合规压力转化为用户信任护城河。",
-              "source_url": "https://news.airbnb.com/airbnb-is-introducing-total-price-display-and-updating-guest-checkout",
-              "source_domain": "news.airbnb.com",
+              "target_market": "美国",
+              "what_happened": "美国在线旅游代理商与酒店长期因结账末步才加收度假村费和清洁费遭消费者诟病。为对齐联邦价格透明法规，Expedia在旗下Expedia、Hotels.com及Orbitz全生态搜索页面落地预付全包定价标签，将强制税费与度假村费直接计入初始房源与机票标价。",
+              "business_impact": "有效消除了结账阶段的价格惊吓，提升了高决策成本旅游预订的下单转化率与品牌复购忠诚度。",
+              "localization_lesson": "美国旅游SaaS与预订产品须在搜索结果页即兑现所见即所得，严禁拆分隐藏强制附加费。",
+              "source_url": "https://www.expedia.com/newsroom/transparency-in-travel-pricing-a-win-for-consumers-and-a-standard-at-expedia/",
+              "source_domain": "www.expedia.com",
               "source_lang": "英语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
@@ -4042,40 +4042,40 @@
               "evidence_tier": "T2 权威媒体/具名词条学术"
             },
             {
-              "case_id": "case_b46ad74b85d7eada",
+              "case_id": "case_378b871adfbd4080",
               "kp_id": "reczz28pr6AN851L",
               "polarity": "negative",
               "case_category": "负向-商业受挫",
-              "case_title": "Ticketmaster结账末尾补示费用遭法院驳回撤诉请求",
-              "brand_or_entity": "Ticketmaster",
-              "event_year": "2026",
+              "case_title": "西南航空取消全包简单规则转向阶梯分拆票价惹老客不满",
+              "brand_or_entity": "西南航空 (Southwest Airlines)",
+              "event_year": "2025",
               "source_market": "美国",
               "target_market": "美国",
-              "what_happened": "美国联邦贸易委员会联合多州总检察长起诉票务平台Ticketmaster，指控其将强制手续费隐藏至结账最后一步才披露并纵容绕过限购规则。Ticketmaster申请驳回起诉，联邦法院裁定末尾亮明总价不能洗白初始误导。",
-              "business_impact": "撤诉动议被驳回使企业直接面临联邦庭审与潜在巨额赔偿，被迫重估既有加价盈利模型。",
-              "localization_lesson": "在结账末尾才展示全额总价已不再构成免责挡箭牌，初始报价页面就必须做到口径真实一致。",
-              "source_url": "https://www.allaboutadvertisinglaw.com/2026/10/court-allows-ftc-drip-pricing-lawsuit-against-ticketmaster-to-proceed.html",
-              "source_domain": "www.allaboutadvertisinglaw.com",
+              "what_happened": "美国西南航空凭借免费托运行李与无隐藏改签费建立起五十年高透明口碑。但随着公司转向现代票价分拆策略，推出基础、优选等四级阶梯票价并逐步引入行李费与选座费，预订界面复杂度骤升，令习惯一价全包的老旅客在对比各档权益时频频产生困惑与落差。",
+              "business_impact": "辅营收费虽意在提升单客收入，但引发核心忠实旅客强烈不满与客户流失风险，品牌差异化承压。",
+              "localization_lesson": "从全包透明转向模块化分拆收费时，必须清晰对比各档权益边界，警惕老客群因落差感而流失。",
+              "source_url": "https://www.thecontrail.org/southwest-fees-assigned-seating-bags-2026/",
+              "source_domain": "www.thecontrail.org",
               "source_lang": "英语",
               "evidence_tier": "T2 权威媒体/具名词条学术"
             },
             {
-              "case_id": "case_50780c6acbb88aac",
+              "case_id": "case_6334fd40a8cd482d",
               "kp_id": "reczz28pr6AN851L",
               "polarity": "negative",
               "case_category": "负向-法律判例",
-              "case_title": "万豪与希尔顿因隐瞒强制度假村费遭美国多州联手整改",
-              "brand_or_entity": "Marriott与Hilton等酒店集团",
-              "event_year": "2024",
+              "case_title": "Epic Games因暗黑模式诱导误购遭FTC重罚2.45亿美元",
+              "brand_or_entity": "Epic Games",
+              "event_year": "2022",
               "source_market": "美国",
               "target_market": "美国",
-              "what_happened": "针对美国酒店业长期把必缴度假村费与设施费藏到最终结账页才亮出的做法，美国多州总检察长发起联合执法并推动与万豪、希尔顿及凯悦等连锁酒店集团及OTA平台达成历史性和解协议，强制要求搜索初始页即显性列明强制费用。",
-              "business_impact": "跨州酒店定价展示链路全面重改，过往依靠低裸房费引流的获客策略在全美范围内彻底失效。",
-              "localization_lesson": "文旅住宿产品进入美国时，切勿把必缴附加费拆出基础报价，州级与联邦规则均要求首屏透明。",
-              "source_url": "https://tripprof.com/en/blog/hotel-resort-fees-ftc-rule/",
-              "source_domain": "tripprof.com",
+              "what_happened": "2022年12月，美国联邦贸易委员会对游戏开发商Epic Games开出总计5.2亿美元创纪录罚单，其中2.45亿美元专门针对《堡垒之夜》的暗黑模式设计。监管指出其采用反直觉按钮布局诱骗包括未成年人在内的玩家一键误购虚拟物品，并在用户争议拒付时直接封禁账号。",
+              "business_impact": "企业不仅承担2.45亿美元行政退款与重罚，还被迫彻底重做游戏内购确认交互并承受严厉合规监管。",
+              "localization_lesson": "美国游戏与数字消费应用严禁利用混淆按钮诱导无意点击，高价值支付必须设置明确二次确认。",
+              "source_url": "https://www.ftc.gov/business-guidance/blog/2022/12/245-million-ftc-settlement-alleges-fortnite-owner-epic-games-used-digital-dark-patterns-charge",
+              "source_domain": "www.ftc.gov",
               "source_lang": "英语",
-              "evidence_tier": "T2 权威媒体/具名词条学术"
+              "evidence_tier": "T1 一手法规/判例/官方公告"
             }
           ]
         },
@@ -4498,7 +4498,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 1995,
-        "master_matched_cases": 23278,
+        "master_matched_cases": 24974,
         "active_work_orders": 13
       },
       "verdict": {
@@ -4870,60 +4870,78 @@
           "test_step": "分别以未登录用户、新用户和已有会员身份，在各目标市场的移动端及桌面端完成搜索、比价、预订、支付和取消测试。检查会员及付费附加项是否默认关闭，对比同一行程、相同服务条件下的会员价与普通价，核对必要费用、试用截止日、续费金额及周期。完成一次拒绝入会的普通预订和一次主动入会后的在线退订，记录操作步骤、扣款状态及确认通知。",
           "acceptance_criteria": "所有付费附加项均须主动选择，拒绝入会后可正常完成普通预订。比价采用相同行程及服务条件，必要费用完整披露，会员价格明确标注适用条件。扣款前清晰展示试用期限及续费金额和周期。退订入口可直接访问，取消操作步骤不超过开通步骤，完成后收到确认且后续自动扣款停止。全部测试路径通过。",
           "execution_routing": "需本地持牌支付网关 / 财税通道协同接入",
-          "meeting_line": "周会定调：Vueling Airlines（2017）已因同类问题遭遇法律判例；建议参考 Airbnb 的做法，按【全球统一改进】派单闭环，验收达标后放行。",
+          "meeting_line": "周会定调：Amazon（2024）已因同类问题遭遇法律判例；建议参考 Trainline 的做法，按【全球统一改进】派单闭环，验收达标后放行。",
           "default_status": "待裁决",
           "cases": [
             {
-              "case_id": "case_bc7ef79435569186",
+              "case_id": "case_48ba26a0912802ad",
               "kp_id": "reczz28kUY344Atd",
               "polarity": "negative",
               "case_category": "负向-法律判例",
-              "case_title": "伏林航空折扣券计算基准误导遭百万欧元处罚",
-              "brand_or_entity": "Vueling Airlines",
-              "event_year": "2017",
-              "source_market": "西班牙",
+              "case_title": "亚马逊意大利站默认勾选周期购被罚一千万欧元",
+              "brand_or_entity": "Amazon",
+              "event_year": "2024",
+              "source_market": "美国",
               "target_market": "意大利",
-              "what_happened": "伏林航空在意大利推广机票折扣券时宣传可享25%优惠，却未充分说明折扣仅适用于扣除税费、管理费及其他费用后的基础票价。意大利竞争管理局同时调查其在线值机和客户服务环节的不公平商业行为。",
-              "business_impact": "意大利竞争管理局就多项不公平商业行为对伏林航空合计处以100万欧元罚款。",
-              "localization_lesson": "展示百分比优惠时同步标明计算基数、排除费用和最终节省金额，避免消费者高估实际折扣。",
-              "source_url": "https://agcm.it/media/comunicati-stampa/2017/7/alias-8834",
-              "source_domain": "agcm.it",
+              "what_happened": "意大利竞争管理局调查发现，亚马逊意大利站在大量商品页面预先选中周期性购买选项，消费者若仅希望购买一次，需要主动改变默认设置。监管机构认定该设计不当限制了消费者自主选择购买频率的能力。",
+              "business_impact": "意大利竞争管理局对两家亚马逊集团公司合计处以1000万欧元罚款，并另行接受配送选项整改承诺。",
+              "localization_lesson": "默认采用单次购买，周期订购必须由消费者主动选择，并在确认页明确扣款金额、频率及退出路径。",
+              "source_url": "https://www.agcm.it/media/comunicati-stampa/2024/4/PS12585",
+              "source_domain": "www.agcm.it",
               "source_lang": "意大利语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_cbe91e5b14c2f86e",
+              "case_id": "case_5eaaebbc9416b343",
               "kp_id": "reczz28kUY344Atd",
               "polarity": "positive",
               "case_category": "正向-产品成功",
-              "case_title": "Airbnb将包含必要费用的总价展示推广至全球",
-              "brand_or_entity": "Airbnb",
+              "case_title": "Trainline跨运营商组合购票一年为意西旅客节省逾百万欧元",
+              "brand_or_entity": "Trainline",
               "event_year": "2025",
-              "source_market": "美国",
-              "target_market": "全球市场",
-              "what_happened": "Airbnb先推出可由用户开启的总价展示功能，使住宿搜索结果能够呈现包含必要费用的税前总价。经过两年多运行后，平台于2025年4月将总价展示设为全球默认方式，方便旅客直接比较住宿成本。",
-              "business_impact": "全球默认上线前，已有近1700万名房客使用该总价展示功能预订旅行住宿。",
-              "localization_lesson": "住宿预订应默认展示包含必要费用的总价，并依据当地税费规则明确剩余应付金额。",
-              "source_url": "https://news.airbnb.com/total-price-display-is-now-standard-globally",
-              "source_domain": "news.airbnb.com",
-              "source_lang": "英语",
+              "source_market": "英国",
+              "target_market": "意大利, 西班牙",
+              "what_happened": "英国铁路票务平台Trainline针对意大利和西班牙铁路市场推出TopCombo功能，允许旅客在同一行程中组合不同运营商的车次。平台自动比较组合票价，并以可选方案中次低价格作为节省金额的计算基准。",
+              "business_impact": "平台披露，2024年3月至2025年2月，该功能累计为意大利和西班牙用户节省超过100万欧元。",
+              "localization_lesson": "接入当地多家运输供应商，明确比价基准和统计周期，让消费者能够复核平台宣传的节省金额。",
+              "source_url": "https://www.thetrainline.com/es/informacion/topcombo",
+              "source_domain": "www.thetrainline.com",
+              "source_lang": "西班牙语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_216adf56c8af3060",
+              "case_id": "case_179643e4c2a9ae46",
               "kp_id": "reczz28kUY344Atd",
               "polarity": "positive",
               "case_category": "正向-营销成功",
-              "case_title": "西班牙国家铁路以明确起售价推广新高铁线路",
-              "brand_or_entity": "Renfe",
-              "event_year": "2024",
+              "case_title": "家乐福西班牙以跨商户储值优惠建立九百万会员体系",
+              "brand_or_entity": "Carrefour España",
+              "event_year": "2023",
+              "source_market": "法国",
+              "target_market": "西班牙",
+              "what_happened": "家乐福进入西班牙市场五十周年之际，围绕本地会员体系El Club Carrefour开展周年营销，在应用和网站推出互动活动。会员通过购物、旗下业务及合作商户获得的优惠统一累积至chequeAhorro购物抵用凭证。",
+              "business_impact": "截至2023年5月，该会员体系已拥有超过900万名会员，形成覆盖自营及合作商户的消费激励网络。",
+              "localization_lesson": "围绕当地家庭消费习惯设计可见、可累计、可兑换的会员权益，分别统计存量会员与活动新增转化。",
+              "source_url": "https://www.carrefour.es/_includes/multimedia/es/w18_np_carrefour-cumple-50_20230505_tcm5-56171.pdf#page=2",
+              "source_domain": "www.carrefour.es",
+              "source_lang": "西班牙语",
+              "evidence_tier": "T1 一手法规/判例/官方公告"
+            },
+            {
+              "case_id": "case_466d7d8ab98c6f32",
+              "kp_id": "reczz28kUY344Atd",
+              "polarity": "negative",
+              "case_category": "负向-公关灾难",
+              "case_title": "西班牙Les Arts音乐节强制手环支付与限时退款遭消费者组织举报",
+              "brand_or_entity": "Festival de Les Arts",
+              "event_year": "2023",
               "source_market": "西班牙",
               "target_market": "西班牙",
-              "what_happened": "西班牙国家铁路运营商Renfe为连接马德里与加利西亚、阿斯图里亚斯地区的新款AVE S106列车启动Superprecios促销。活动于4月18日开始售票，公布18欧元起的票价及5月21日开通日期。",
-              "business_impact": "新列车相关线路在开放售票后的第一周累计售出45000张车票。",
-              "localization_lesson": "旅游促销应同时公开起售价、适用线路、开售日期及实际出行时间，并核验优惠库存。",
-              "source_url": "https://www.renfe.com/es/es/grupo-renfe/comunicacion/renfe-al-dia/sala-de-prensa/renfe-vende-45000-billetes-primera-semana-para-viajar-galicia-asturias-ave-s106",
-              "source_domain": "www.renfe.com",
+              "what_happened": "瓦伦西亚Les Arts音乐节要求观众通过充值手环完成场内消费，无法直接使用现金或银行卡。活动结束后，消费者申请退回余额还需支付3欧元手续费，退款申请期限仅约七天，引发当地消费者组织OCU公开举报。",
+              "business_impact": "覆盖超过4万名观众的音乐节遭OCU公开点名，充值退款、支付限制及门票实名附加费均受到质疑。",
+              "localization_lesson": "预付费文旅产品应在充值前披露退款期限和费用，保留当地适用的支付方式，并降低余额退出成本。",
+              "source_url": "https://www.ocu.org/organizacion/prensa/notas-de-prensa/2023/festivallesartsvalencia241023",
+              "source_domain": "www.ocu.org",
               "source_lang": "西班牙语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
@@ -4946,39 +4964,21 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_c308634628f4ddfb",
+              "case_id": "case_bc7ef79435569186",
               "kp_id": "reczz28kUY344Atd",
               "polarity": "negative",
               "case_category": "负向-法律判例",
-              "case_title": "Booking酒店价格限制与排名机制遭西班牙巨额处罚",
-              "brand_or_entity": "Booking.com",
-              "event_year": "2024",
-              "source_market": "荷兰",
-              "target_market": "西班牙",
-              "what_happened": "西班牙国家市场与竞争委员会认定Booking限制合作酒店在自身网站提供更低价格，同时保留单方面降价权。平台还将预订总量及酒店贡献收益纳入默认排名和优选计划条件，限制其他在线旅行社参与竞争。",
-              "business_impact": "西班牙竞争监管机构作出合计4.1324亿欧元的行政处罚决定，涉及两项滥用市场支配地位行为。",
-              "localization_lesson": "逐国审查最低价保证、商户自主定价权和搜索排名权重，避免利用平台流量限制跨渠道竞争。",
-              "source_url": "https://cnmc.es/prensa/sancionador-booking-20240730",
-              "source_domain": "cnmc.es",
-              "source_lang": "西班牙语",
-              "evidence_tier": "T1 一手法规/判例/官方公告"
-            },
-            {
-              "case_id": "case_17dbd6132bc7723d",
-              "kp_id": "reczz28kUY344Atd",
-              "polarity": "positive",
-              "case_category": "正向-产品成功",
-              "case_title": "Google Flights为符合条件的美国出发航班推出降价补偿",
-              "brand_or_entity": "Google Flights",
-              "event_year": "2023",
-              "source_market": "美国",
-              "target_market": "美国",
-              "what_happened": "Google Flights在部分由美国出发且符合条件的航班预订结果中展示价格保证标识。用户完成预订后，平台持续监测起飞前的航班价格，若价格下降，则按照试点规则通过Google Pay支付差额。",
-              "business_impact": "价格保证试点正式落地，将部分符合条件的航班比价承诺转化为可兑现的差价补偿服务。",
-              "localization_lesson": "低价保证应明确适用航班、监测期限、补偿条件及当地可用的退款渠道，确保宣传能够兑现。",
-              "source_url": "https://blog.google/products-and-platforms/products/travel/google-flights-find-deals/",
-              "source_domain": "blog.google",
-              "source_lang": "英语",
+              "case_title": "伏林航空折扣券计算基准误导遭百万欧元处罚",
+              "brand_or_entity": "Vueling Airlines",
+              "event_year": "2017",
+              "source_market": "西班牙",
+              "target_market": "意大利",
+              "what_happened": "伏林航空在意大利推广机票折扣券时宣传可享25%优惠，却未充分说明折扣仅适用于扣除税费、管理费及其他费用后的基础票价。意大利竞争管理局同时调查其在线值机和客户服务环节的不公平商业行为。",
+              "business_impact": "意大利竞争管理局就多项不公平商业行为对伏林航空合计处以100万欧元罚款。",
+              "localization_lesson": "展示百分比优惠时同步标明计算基数、排除费用和最终节省金额，避免消费者高估实际折扣。",
+              "source_url": "https://agcm.it/media/comunicati-stampa/2017/7/alias-8834",
+              "source_domain": "agcm.it",
+              "source_lang": "意大利语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             }
           ]
@@ -6385,7 +6385,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 4469,
-        "master_matched_cases": 52548,
+        "master_matched_cases": 56002,
         "active_work_orders": 13
       },
       "verdict": {
@@ -8280,7 +8280,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 2487,
-        "master_matched_cases": 28692,
+        "master_matched_cases": 30988,
         "active_work_orders": 13
       },
       "verdict": {
@@ -10149,43 +10149,43 @@
   "region_vertical_counts": {
     "马来西亚": {
       "kps": 237,
-      "cases": 2888
+      "cases": 3063
     },
     "沙特阿拉伯": {
       "kps": 485,
-      "cases": 5912
+      "cases": 6306
     },
     "瑞典": {
       "kps": 329,
-      "cases": 4100
+      "cases": 4358
     },
     "澳大利亚": {
       "kps": 612,
-      "cases": 7583
+      "cases": 8183
     },
     "中国": {
       "kps": 2264,
-      "cases": 28536
+      "cases": 30172
     },
     "美国": {
       "kps": 6946,
-      "cases": 89235
+      "cases": 94245
     },
     "法国": {
       "kps": 1441,
-      "cases": 18368
+      "cases": 19309
     },
     "德国": {
       "kps": 1807,
-      "cases": 22845
+      "cases": 24170
     },
     "印度尼西亚": {
       "kps": 370,
-      "cases": 4572
+      "cases": 4935
     },
     "埃及": {
       "kps": 146,
-      "cases": 1737
+      "cases": 1887
     },
     "利比亚": {
       "kps": 3,
@@ -10193,15 +10193,15 @@
     },
     "尼泊尔": {
       "kps": 36,
-      "cases": 432
+      "cases": 437
     },
     "埃塞俄比亚": {
       "kps": 35,
-      "cases": 423
+      "cases": 455
     },
     "苏丹": {
       "kps": 2,
-      "cases": 16
+      "cases": 28
     },
     "密克罗尼西亚": {
       "kps": 1,
@@ -10209,43 +10209,43 @@
     },
     "日本": {
       "kps": 2573,
-      "cases": 31997
+      "cases": 33970
     },
     "尼日利亚": {
       "kps": 109,
-      "cases": 1347
+      "cases": 1463
     },
     "英国": {
       "kps": 2611,
-      "cases": 33246
+      "cases": 35381
     },
     "俄罗斯": {
       "kps": 160,
-      "cases": 2043
+      "cases": 2133
     },
     "萨摩亚": {
       "kps": 21,
-      "cases": 253
+      "cases": 265
     },
     "新西兰": {
       "kps": 160,
-      "cases": 1959
+      "cases": 2067
     },
     "丹麦": {
       "kps": 159,
-      "cases": 1937
+      "cases": 2032
     },
     "巴拿马": {
       "kps": 13,
-      "cases": 152
+      "cases": 165
     },
     "波多黎各": {
       "kps": 5,
-      "cases": 49
+      "cases": 53
     },
     "哥伦比亚": {
       "kps": 89,
-      "cases": 1051
+      "cases": 1142
     },
     "奥斯曼帝国": {
       "kps": 1,
@@ -10253,7 +10253,7 @@
     },
     "瑞士": {
       "kps": 292,
-      "cases": 3558
+      "cases": 3776
     },
     "俄罗斯帝国": {
       "kps": 1,
@@ -10265,75 +10265,75 @@
     },
     "以色列": {
       "kps": 130,
-      "cases": 1559
+      "cases": 1660
     },
     "巴勒斯坦": {
       "kps": 15,
-      "cases": 179
+      "cases": 189
     },
     "韩国": {
       "kps": 967,
-      "cases": 12024
+      "cases": 12716
     },
     "南非": {
       "kps": 118,
-      "cases": 1411
+      "cases": 1498
     },
     "芬兰": {
       "kps": 104,
-      "cases": 1284
+      "cases": 1354
     },
     "挪威": {
       "kps": 150,
-      "cases": 1834
+      "cases": 1944
     },
     "葡萄牙": {
       "kps": 119,
-      "cases": 1407
+      "cases": 1505
     },
     "北爱尔兰": {
       "kps": 6,
-      "cases": 61
+      "cases": 71
     },
     "印度": {
       "kps": 756,
-      "cases": 9432
+      "cases": 10041
     },
     "巴基斯坦": {
       "kps": 64,
-      "cases": 737
+      "cases": 766
     },
     "墨西哥": {
       "kps": 401,
-      "cases": 4955
+      "cases": 5325
     },
     "约旦": {
       "kps": 37,
-      "cases": 424
+      "cases": 452
     },
     "黎巴嫩": {
       "kps": 32,
-      "cases": 380
+      "cases": 394
     },
     "叙利亚": {
       "kps": 23,
-      "cases": 263
+      "cases": 279
     },
     "伊拉克": {
       "kps": 28,
-      "cases": 322
+      "cases": 340
     },
     "孟加拉国": {
       "kps": 55,
-      "cases": 636
+      "cases": 648
     },
     "加拿大": {
       "kps": 376,
-      "cases": 4688
+      "cases": 4850
     },
     "格陵兰": {
       "kps": 6,
-      "cases": 63
+      "cases": 68
     },
     "尼日尔": {
       "kps": 5,
@@ -10341,19 +10341,19 @@
     },
     "土耳其": {
       "kps": 156,
-      "cases": 1838
+      "cases": 2007
     },
     "泰国": {
       "kps": 249,
-      "cases": 3056
+      "cases": 3302
     },
     "菲律宾": {
       "kps": 122,
-      "cases": 1456
+      "cases": 1563
     },
     "比利时": {
       "kps": 161,
-      "cases": 1959
+      "cases": 2102
     },
     "阿尔及利亚": {
       "kps": 23,
@@ -10361,15 +10361,15 @@
     },
     "科特迪瓦": {
       "kps": 23,
-      "cases": 276
+      "cases": 290
     },
     "伊朗": {
       "kps": 74,
-      "cases": 905
+      "cases": 953
     },
     "摩洛哥": {
       "kps": 85,
-      "cases": 1012
+      "cases": 1088
     },
     "东帝汶": {
       "kps": 2,
@@ -10377,23 +10377,23 @@
     },
     "意大利": {
       "kps": 531,
-      "cases": 6785
+      "cases": 7133
     },
     "西班牙": {
       "kps": 526,
-      "cases": 6485
+      "cases": 6906
     },
     "缅甸": {
       "kps": 22,
-      "cases": 251
+      "cases": 277
     },
     "古巴": {
       "kps": 21,
-      "cases": 262
+      "cases": 268
     },
     "保加利亚": {
       "kps": 20,
-      "cases": 238
+      "cases": 242
     },
     "塞拉利昂": {
       "kps": 2,
@@ -10401,51 +10401,51 @@
     },
     "新加坡": {
       "kps": 296,
-      "cases": 3685
+      "cases": 3961
     },
     "中国台湾": {
       "kps": 105,
-      "cases": 1180
+      "cases": 1288
     },
     "阿联酋": {
       "kps": 456,
-      "cases": 5529
+      "cases": 5969
     },
     "爱尔兰": {
       "kps": 150,
-      "cases": 1891
+      "cases": 1997
     },
     "肯尼亚": {
       "kps": 84,
-      "cases": 1067
+      "cases": 1164
     },
     "奥地利": {
       "kps": 128,
-      "cases": 1522
+      "cases": 1613
     },
     "波兰": {
       "kps": 127,
-      "cases": 1593
+      "cases": 1699
     },
     "荷兰": {
       "kps": 365,
-      "cases": 4456
+      "cases": 4761
     },
     "立陶宛": {
       "kps": 16,
-      "cases": 191
+      "cases": 197
     },
     "阿根廷": {
       "kps": 155,
-      "cases": 1890
+      "cases": 2088
     },
     "苏格兰": {
       "kps": 14,
-      "cases": 141
+      "cases": 153
     },
     "赞比亚": {
       "kps": 7,
-      "cases": 85
+      "cases": 91
     },
     "吉尔吉斯斯坦": {
       "kps": 13,
@@ -10453,15 +10453,15 @@
     },
     "斐济": {
       "kps": 15,
-      "cases": 173
+      "cases": 177
     },
     "乌克兰": {
       "kps": 53,
-      "cases": 626
+      "cases": 655
     },
     "老挝": {
       "kps": 15,
-      "cases": 192
+      "cases": 198
     },
     "布隆迪": {
       "kps": 2,
@@ -10469,15 +10469,15 @@
     },
     "卢旺达": {
       "kps": 13,
-      "cases": 148
+      "cases": 166
     },
     "冈比亚": {
       "kps": 3,
-      "cases": 34
+      "cases": 38
     },
     "卢森堡": {
       "kps": 15,
-      "cases": 173
+      "cases": 193
     },
     "佛得角": {
       "kps": 7,
@@ -10485,27 +10485,27 @@
     },
     "梵蒂冈": {
       "kps": 6,
-      "cases": 66
+      "cases": 77
     },
     "克罗地亚": {
       "kps": 21,
-      "cases": 260
+      "cases": 279
     },
     "塞内加尔": {
       "kps": 24,
-      "cases": 274
+      "cases": 312
     },
     "罗马尼亚": {
       "kps": 21,
-      "cases": 244
+      "cases": 264
     },
     "希腊": {
       "kps": 70,
-      "cases": 889
+      "cases": 936
     },
     "欧盟": {
       "kps": 910,
-      "cases": 11701
+      "cases": 13325
     },
     "文莱": {
       "kps": 7,
@@ -10513,11 +10513,11 @@
     },
     "科威特": {
       "kps": 38,
-      "cases": 480
+      "cases": 509
     },
     "阿曼": {
       "kps": 18,
-      "cases": 188
+      "cases": 221
     },
     "根西岛": {
       "kps": 1,
@@ -10525,11 +10525,11 @@
     },
     "厄瓜多尔": {
       "kps": 14,
-      "cases": 158
+      "cases": 171
     },
     "加纳": {
       "kps": 47,
-      "cases": 563
+      "cases": 579
     },
     "北美": {
       "kps": 3,
@@ -10537,27 +10537,27 @@
     },
     "巴西": {
       "kps": 474,
-      "cases": 5795
+      "cases": 6284
     },
     "贝宁": {
       "kps": 9,
-      "cases": 109
+      "cases": 115
     },
     "特立尼达和多巴哥": {
       "kps": 8,
-      "cases": 84
+      "cases": 90
     },
     "中国香港": {
       "kps": 104,
-      "cases": 1215
+      "cases": 1308
     },
     "英格兰": {
       "kps": 26,
-      "cases": 262
+      "cases": 299
     },
     "阿富汗": {
       "kps": 22,
-      "cases": 268
+      "cases": 286
     },
     "南斯拉夫": {
       "kps": 2,
@@ -10565,15 +10565,15 @@
     },
     "欧洲": {
       "kps": 331,
-      "cases": 4044
+      "cases": 4246
     },
     "卡塔尔": {
       "kps": 66,
-      "cases": 828
+      "cases": 876
     },
     "越南": {
       "kps": 173,
-      "cases": 2046
+      "cases": 2217
     },
     "百慕大": {
       "kps": 1,
@@ -10597,23 +10597,23 @@
     },
     "冰岛": {
       "kps": 33,
-      "cases": 371
+      "cases": 401
     },
     "索马里": {
       "kps": 14,
-      "cases": 157
+      "cases": 167
     },
     "乌干达": {
       "kps": 16,
-      "cases": 192
+      "cases": 212
     },
     "坦桑尼亚": {
       "kps": 21,
-      "cases": 255
+      "cases": 270
     },
     "巴拉圭": {
       "kps": 7,
-      "cases": 89
+      "cases": 95
     },
     "牙买加": {
       "kps": 17,
@@ -10629,7 +10629,7 @@
     },
     "柬埔寨": {
       "kps": 19,
-      "cases": 218
+      "cases": 266
     },
     "美属萨摩亚": {
       "kps": 1,
@@ -10641,27 +10641,27 @@
     },
     "捷克": {
       "kps": 60,
-      "cases": 717
+      "cases": 789
     },
     "智利": {
       "kps": 75,
-      "cases": 871
+      "cases": 958
     },
     "秘鲁": {
       "kps": 54,
-      "cases": 622
+      "cases": 677
     },
     "匈牙利": {
       "kps": 60,
-      "cases": 763
+      "cases": 825
     },
     "全球": {
       "kps": 706,
-      "cases": 9765
+      "cases": 9967
     },
     "危地马拉": {
       "kps": 12,
-      "cases": 139
+      "cases": 147
     },
     "布基纳法索": {
       "kps": 5,
@@ -10669,7 +10669,7 @@
     },
     "喀麦隆": {
       "kps": 14,
-      "cases": 159
+      "cases": 164
     },
     "马里": {
       "kps": 4,
@@ -10685,7 +10685,7 @@
     },
     "阿尔巴尼亚": {
       "kps": 8,
-      "cases": 87
+      "cases": 93
     },
     "马尔代夫": {
       "kps": 7,
@@ -10693,7 +10693,7 @@
     },
     "津巴布韦": {
       "kps": 7,
-      "cases": 73
+      "cases": 79
     },
     "朝鲜": {
       "kps": 7,
@@ -10701,7 +10701,7 @@
     },
     "斯里兰卡": {
       "kps": 31,
-      "cases": 374
+      "cases": 402
     },
     "蒙古": {
       "kps": 14,
@@ -10725,15 +10725,15 @@
     },
     "刚果（金）": {
       "kps": 12,
-      "cases": 143
+      "cases": 155
     },
     "爱沙尼亚": {
       "kps": 29,
-      "cases": 386
+      "cases": 409
     },
     "拉脱维亚": {
       "kps": 13,
-      "cases": 167
+      "cases": 173
     },
     "海地": {
       "kps": 10,
@@ -10741,7 +10741,7 @@
     },
     "塞尔维亚": {
       "kps": 28,
-      "cases": 334
+      "cases": 362
     },
     "科索沃": {
       "kps": 3,
@@ -10757,31 +10757,31 @@
     },
     "巴林": {
       "kps": 21,
-      "cases": 230
+      "cases": 259
     },
     "魁北克": {
       "kps": 3,
-      "cases": 28
+      "cases": 34
     },
     "阿塞拜疆": {
       "kps": 25,
-      "cases": 287
+      "cases": 305
     },
     "亚美尼亚": {
       "kps": 6,
-      "cases": 73
+      "cases": 79
     },
     "哈萨克斯坦": {
       "kps": 44,
-      "cases": 535
+      "cases": 587
     },
     "博茨瓦纳": {
       "kps": 6,
-      "cases": 67
+      "cases": 71
     },
     "委内瑞拉": {
       "kps": 11,
-      "cases": 117
+      "cases": 123
     },
     "泽西岛": {
       "kps": 2,
@@ -10805,7 +10805,7 @@
     },
     "中东": {
       "kps": 32,
-      "cases": 379
+      "cases": 416
     },
     "安道尔": {
       "kps": 1,
@@ -10813,7 +10813,7 @@
     },
     "威尔士": {
       "kps": 11,
-      "cases": 106
+      "cases": 118
     },
     "几内亚比绍": {
       "kps": 1,
@@ -10837,11 +10837,11 @@
     },
     "乌兹别克斯坦": {
       "kps": 32,
-      "cases": 377
+      "cases": 412
     },
     "东南亚": {
       "kps": 10,
-      "cases": 114
+      "cases": 120
     },
     "法罗群岛": {
       "kps": 1,
@@ -10873,15 +10873,15 @@
     },
     "白俄罗斯": {
       "kps": 3,
-      "cases": 30
+      "cases": 36
     },
     "突尼斯": {
       "kps": 14,
-      "cases": 166
+      "cases": 179
     },
     "汤加": {
       "kps": 9,
-      "cases": 104
+      "cases": 110
     },
     "法属波利尼西亚": {
       "kps": 2,
@@ -10937,7 +10937,7 @@
     },
     "塞浦路斯": {
       "kps": 11,
-      "cases": 133
+      "cases": 151
     },
     "圣皮埃尔和密克隆": {
       "kps": 1,
@@ -10985,11 +10985,11 @@
     },
     "北马其顿": {
       "kps": 5,
-      "cases": 54
+      "cases": 60
     },
     "乌拉圭": {
       "kps": 21,
-      "cases": 268
+      "cases": 285
     },
     "巴哈马": {
       "kps": 1,
@@ -11005,19 +11005,19 @@
     },
     "非洲": {
       "kps": 8,
-      "cases": 96
+      "cases": 107
     },
     "北欧": {
       "kps": 7,
-      "cases": 79
+      "cases": 91
     },
     "斯洛伐克": {
       "kps": 13,
-      "cases": 136
+      "cases": 168
     },
     "东亚文化圈": {
       "kps": 6,
-      "cases": 60
+      "cases": 74
     },
     "帕劳": {
       "kps": 3,
@@ -11041,7 +11041,7 @@
     },
     "拉美": {
       "kps": 4,
-      "cases": 43
+      "cases": 50
     }
   },
   "items": [
@@ -11681,56 +11681,74 @@
       "primary_url": "https://en.agcm.it/en/media/press-releases/2026/2/PS12853",
       "cases": [
         {
-          "case_id": "case_bc7ef79435569186",
+          "case_id": "case_48ba26a0912802ad",
           "kp_id": "reczz28kUY344Atd",
           "polarity": "negative",
           "case_category": "负向-法律判例",
-          "case_title": "伏林航空折扣券计算基准误导遭百万欧元处罚",
-          "brand_or_entity": "Vueling Airlines",
-          "event_year": "2017",
-          "source_market": "西班牙",
+          "case_title": "亚马逊意大利站默认勾选周期购被罚一千万欧元",
+          "brand_or_entity": "Amazon",
+          "event_year": "2024",
+          "source_market": "美国",
           "target_market": "意大利",
-          "what_happened": "伏林航空在意大利推广机票折扣券时宣传可享25%优惠，却未充分说明折扣仅适用于扣除税费、管理费及其他费用后的基础票价。意大利竞争管理局同时调查其在线值机和客户服务环节的不公平商业行为。",
-          "business_impact": "意大利竞争管理局就多项不公平商业行为对伏林航空合计处以100万欧元罚款。",
-          "localization_lesson": "展示百分比优惠时同步标明计算基数、排除费用和最终节省金额，避免消费者高估实际折扣。",
-          "source_url": "https://agcm.it/media/comunicati-stampa/2017/7/alias-8834",
-          "source_domain": "agcm.it",
+          "what_happened": "意大利竞争管理局调查发现，亚马逊意大利站在大量商品页面预先选中周期性购买选项，消费者若仅希望购买一次，需要主动改变默认设置。监管机构认定该设计不当限制了消费者自主选择购买频率的能力。",
+          "business_impact": "意大利竞争管理局对两家亚马逊集团公司合计处以1000万欧元罚款，并另行接受配送选项整改承诺。",
+          "localization_lesson": "默认采用单次购买，周期订购必须由消费者主动选择，并在确认页明确扣款金额、频率及退出路径。",
+          "source_url": "https://www.agcm.it/media/comunicati-stampa/2024/4/PS12585",
+          "source_domain": "www.agcm.it",
           "source_lang": "意大利语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
-          "case_id": "case_cbe91e5b14c2f86e",
+          "case_id": "case_5eaaebbc9416b343",
           "kp_id": "reczz28kUY344Atd",
           "polarity": "positive",
           "case_category": "正向-产品成功",
-          "case_title": "Airbnb将包含必要费用的总价展示推广至全球",
-          "brand_or_entity": "Airbnb",
+          "case_title": "Trainline跨运营商组合购票一年为意西旅客节省逾百万欧元",
+          "brand_or_entity": "Trainline",
           "event_year": "2025",
-          "source_market": "美国",
-          "target_market": "全球市场",
-          "what_happened": "Airbnb先推出可由用户开启的总价展示功能，使住宿搜索结果能够呈现包含必要费用的税前总价。经过两年多运行后，平台于2025年4月将总价展示设为全球默认方式，方便旅客直接比较住宿成本。",
-          "business_impact": "全球默认上线前，已有近1700万名房客使用该总价展示功能预订旅行住宿。",
-          "localization_lesson": "住宿预订应默认展示包含必要费用的总价，并依据当地税费规则明确剩余应付金额。",
-          "source_url": "https://news.airbnb.com/total-price-display-is-now-standard-globally",
-          "source_domain": "news.airbnb.com",
-          "source_lang": "英语",
+          "source_market": "英国",
+          "target_market": "意大利, 西班牙",
+          "what_happened": "英国铁路票务平台Trainline针对意大利和西班牙铁路市场推出TopCombo功能，允许旅客在同一行程中组合不同运营商的车次。平台自动比较组合票价，并以可选方案中次低价格作为节省金额的计算基准。",
+          "business_impact": "平台披露，2024年3月至2025年2月，该功能累计为意大利和西班牙用户节省超过100万欧元。",
+          "localization_lesson": "接入当地多家运输供应商，明确比价基准和统计周期，让消费者能够复核平台宣传的节省金额。",
+          "source_url": "https://www.thetrainline.com/es/informacion/topcombo",
+          "source_domain": "www.thetrainline.com",
+          "source_lang": "西班牙语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
-          "case_id": "case_216adf56c8af3060",
+          "case_id": "case_179643e4c2a9ae46",
           "kp_id": "reczz28kUY344Atd",
           "polarity": "positive",
           "case_category": "正向-营销成功",
-          "case_title": "西班牙国家铁路以明确起售价推广新高铁线路",
-          "brand_or_entity": "Renfe",
-          "event_year": "2024",
+          "case_title": "家乐福西班牙以跨商户储值优惠建立九百万会员体系",
+          "brand_or_entity": "Carrefour España",
+          "event_year": "2023",
+          "source_market": "法国",
+          "target_market": "西班牙",
+          "what_happened": "家乐福进入西班牙市场五十周年之际，围绕本地会员体系El Club Carrefour开展周年营销，在应用和网站推出互动活动。会员通过购物、旗下业务及合作商户获得的优惠统一累积至chequeAhorro购物抵用凭证。",
+          "business_impact": "截至2023年5月，该会员体系已拥有超过900万名会员，形成覆盖自营及合作商户的消费激励网络。",
+          "localization_lesson": "围绕当地家庭消费习惯设计可见、可累计、可兑换的会员权益，分别统计存量会员与活动新增转化。",
+          "source_url": "https://www.carrefour.es/_includes/multimedia/es/w18_np_carrefour-cumple-50_20230505_tcm5-56171.pdf#page=2",
+          "source_domain": "www.carrefour.es",
+          "source_lang": "西班牙语",
+          "evidence_tier": "T1 一手法规/判例/官方公告"
+        },
+        {
+          "case_id": "case_466d7d8ab98c6f32",
+          "kp_id": "reczz28kUY344Atd",
+          "polarity": "negative",
+          "case_category": "负向-公关灾难",
+          "case_title": "西班牙Les Arts音乐节强制手环支付与限时退款遭消费者组织举报",
+          "brand_or_entity": "Festival de Les Arts",
+          "event_year": "2023",
           "source_market": "西班牙",
           "target_market": "西班牙",
-          "what_happened": "西班牙国家铁路运营商Renfe为连接马德里与加利西亚、阿斯图里亚斯地区的新款AVE S106列车启动Superprecios促销。活动于4月18日开始售票，公布18欧元起的票价及5月21日开通日期。",
-          "business_impact": "新列车相关线路在开放售票后的第一周累计售出45000张车票。",
-          "localization_lesson": "旅游促销应同时公开起售价、适用线路、开售日期及实际出行时间，并核验优惠库存。",
-          "source_url": "https://www.renfe.com/es/es/grupo-renfe/comunicacion/renfe-al-dia/sala-de-prensa/renfe-vende-45000-billetes-primera-semana-para-viajar-galicia-asturias-ave-s106",
-          "source_domain": "www.renfe.com",
+          "what_happened": "瓦伦西亚Les Arts音乐节要求观众通过充值手环完成场内消费，无法直接使用现金或银行卡。活动结束后，消费者申请退回余额还需支付3欧元手续费，退款申请期限仅约七天，引发当地消费者组织OCU公开举报。",
+          "business_impact": "覆盖超过4万名观众的音乐节遭OCU公开点名，充值退款、支付限制及门票实名附加费均受到质疑。",
+          "localization_lesson": "预付费文旅产品应在充值前披露退款期限和费用，保留当地适用的支付方式，并降低余额退出成本。",
+          "source_url": "https://www.ocu.org/organizacion/prensa/notas-de-prensa/2023/festivallesartsvalencia241023",
+          "source_domain": "www.ocu.org",
           "source_lang": "西班牙语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
@@ -11753,39 +11771,21 @@
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
-          "case_id": "case_c308634628f4ddfb",
+          "case_id": "case_bc7ef79435569186",
           "kp_id": "reczz28kUY344Atd",
           "polarity": "negative",
           "case_category": "负向-法律判例",
-          "case_title": "Booking酒店价格限制与排名机制遭西班牙巨额处罚",
-          "brand_or_entity": "Booking.com",
-          "event_year": "2024",
-          "source_market": "荷兰",
-          "target_market": "西班牙",
-          "what_happened": "西班牙国家市场与竞争委员会认定Booking限制合作酒店在自身网站提供更低价格，同时保留单方面降价权。平台还将预订总量及酒店贡献收益纳入默认排名和优选计划条件，限制其他在线旅行社参与竞争。",
-          "business_impact": "西班牙竞争监管机构作出合计4.1324亿欧元的行政处罚决定，涉及两项滥用市场支配地位行为。",
-          "localization_lesson": "逐国审查最低价保证、商户自主定价权和搜索排名权重，避免利用平台流量限制跨渠道竞争。",
-          "source_url": "https://cnmc.es/prensa/sancionador-booking-20240730",
-          "source_domain": "cnmc.es",
-          "source_lang": "西班牙语",
-          "evidence_tier": "T1 一手法规/判例/官方公告"
-        },
-        {
-          "case_id": "case_17dbd6132bc7723d",
-          "kp_id": "reczz28kUY344Atd",
-          "polarity": "positive",
-          "case_category": "正向-产品成功",
-          "case_title": "Google Flights为符合条件的美国出发航班推出降价补偿",
-          "brand_or_entity": "Google Flights",
-          "event_year": "2023",
-          "source_market": "美国",
-          "target_market": "美国",
-          "what_happened": "Google Flights在部分由美国出发且符合条件的航班预订结果中展示价格保证标识。用户完成预订后，平台持续监测起飞前的航班价格，若价格下降，则按照试点规则通过Google Pay支付差额。",
-          "business_impact": "价格保证试点正式落地，将部分符合条件的航班比价承诺转化为可兑现的差价补偿服务。",
-          "localization_lesson": "低价保证应明确适用航班、监测期限、补偿条件及当地可用的退款渠道，确保宣传能够兑现。",
-          "source_url": "https://blog.google/products-and-platforms/products/travel/google-flights-find-deals/",
-          "source_domain": "blog.google",
-          "source_lang": "英语",
+          "case_title": "伏林航空折扣券计算基准误导遭百万欧元处罚",
+          "brand_or_entity": "Vueling Airlines",
+          "event_year": "2017",
+          "source_market": "西班牙",
+          "target_market": "意大利",
+          "what_happened": "伏林航空在意大利推广机票折扣券时宣传可享25%优惠，却未充分说明折扣仅适用于扣除税费、管理费及其他费用后的基础票价。意大利竞争管理局同时调查其在线值机和客户服务环节的不公平商业行为。",
+          "business_impact": "意大利竞争管理局就多项不公平商业行为对伏林航空合计处以100万欧元罚款。",
+          "localization_lesson": "展示百分比优惠时同步标明计算基数、排除费用和最终节省金额，避免消费者高估实际折扣。",
+          "source_url": "https://agcm.it/media/comunicati-stampa/2017/7/alias-8834",
+          "source_domain": "agcm.it",
+          "source_lang": "意大利语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         }
       ],
@@ -15139,21 +15139,21 @@
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
-          "case_id": "case_0db89af5e0568378",
+          "case_id": "case_ba29c3512b3fd9cf",
           "kp_id": "reczz28kfZbBkiiI",
           "polarity": "positive",
           "case_category": "正向-营销成功",
-          "case_title": "石头科技获得欧洲物联网安全标准第三方认证",
-          "brand_or_entity": "石头科技 / TÜV Rheinland",
+          "case_title": "Home Assistant主打本地语音控制的智能硬件发布23分钟售罄",
+          "brand_or_entity": "Home Assistant／Nabu Casa",
           "event_year": "2024",
-          "source_market": "中国",
-          "target_market": "中国及欧洲市场",
-          "what_happened": "德国莱茵TÜV于2024年3月宣布，石头科技P10 Pro、P10S及P10S Pro三款扫地机器人通过ETSI EN 303 645物联网网络安全与隐私保护认证。认证机构通过设计评估和安全验证检查产品整体表现。",
-          "business_impact": "三款产品获得独立机构签发的网络安全与隐私保护证书，形成可公开核验的市场信任凭证。",
-          "localization_lesson": "具有家庭地图或摄像能力的机器人进入欧洲市场前，可通过独立认证展示安全能力并注明适用型号。",
-          "source_url": "https://www.tuv.com/press/cn/press-releases/%E7%9F%B3%E5%A4%B4.html",
-          "source_domain": "www.tuv.com",
-          "source_lang": "中文",
+          "source_market": "美国",
+          "target_market": "欧洲及全球智能家居市场",
+          "what_happened": "Home Assistant于2024年12月发布Voice Preview Edition语音助手硬件，面向希望自主控制智能家居和语音数据的消费者。团队随后公布首发售罄情况，并继续推进可由家庭本地设备运行的离线语音控制方案。",
+          "business_impact": "官方披露首批产品在发布活动开始23分钟后售罄，团队随后持续协调各经销商补充库存。",
+          "localization_lesson": "将本地处理和断网可用性转化为可现场演示的卖点，通过首发转化、库存周转和退货率验证需求。",
+          "source_url": "https://www.home-assistant.io/blog/2025/02/13/voice-chapter-9-speech-to-phrase/",
+          "source_domain": "www.home-assistant.io",
+          "source_lang": "英语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
@@ -15295,21 +15295,21 @@
           "evidence_tier": "T2 权威媒体/具名词条学术"
         },
         {
-          "case_id": "case_204d2faac519a91e",
+          "case_id": "case_57e8047657e9fd71",
           "kp_id": "reczz28kfZbBn07I",
           "polarity": "positive",
           "case_category": "正向-营销成功",
-          "case_title": "CMT通过波士顿安全驾驶竞赛降低参赛者手机分心行为",
-          "brand_or_entity": "Cambridge Mobile Telematics",
-          "event_year": "2019",
-          "source_market": "美国",
-          "target_market": "美国",
-          "what_happened": "驾驶行为分析技术供应商CMT在波士顿开展安全驾驶竞赛，通过手机应用记录驾驶表现，并结合排行榜、竞赛及奖励机制鼓励参与者减少驾驶途中使用手机，向保险及车队客户展示其风险管理平台能力。",
-          "business_impact": "企业公布的竞赛结果显示，参与者手机分心行为下降48%，急刹车行为下降57%。",
-          "localization_lesson": "推广驾驶行为保险或座舱安全功能时，可通过本地竞赛和奖励验证用户参与度及危险行为变化。",
-          "source_url": "https://www.cmtelematics.com/blog/lead-the-fight-against-distracted-driving-with-a-safest-driver-contest/",
-          "source_domain": "www.cmtelematics.com",
-          "source_lang": "英语",
+          "case_title": "德国HUK车险用真实保费节省数据推广驾驶行为保险",
+          "brand_or_entity": "HUK-COBURG保险集团",
+          "event_year": "2022",
+          "source_market": "德国",
+          "target_market": "德国",
+          "what_happened": "HUK-COBURG在黑色星期五期间推广驾驶行为保险，利用获得2023年度驾驶行为奖励的客户数据展示实际节省金额，同时向新客户提供首年5%的起始优惠，将安全驾驶转化为消费者能够理解的经济收益。",
+          "business_impact": "获得奖励的客户平均节省83欧元，五分之一节省超过120欧元，年度折扣最高可达30%。",
+          "localization_lesson": "推广驾驶行为保险时应公布当地客户实际节省金额、适用样本及奖励条件，避免只宣传最高折扣。",
+          "source_url": "https://www.presseportal.de/pm/7239/5379454",
+          "source_domain": "www.presseportal.de",
+          "source_lang": "德语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
@@ -15331,38 +15331,38 @@
           "evidence_tier": "T2 权威媒体/具名词条学术"
         },
         {
-          "case_id": "case_18de7923baee4d8b",
+          "case_id": "case_3753f4c7f20b3257",
           "kp_id": "reczz28kfZbBn07I",
           "polarity": "negative",
           "case_category": "负向-商业受挫",
-          "case_title": "德国车险界警示触屏分心撞车可判重大过失并削减赔付",
-          "brand_or_entity": "德国车险业界",
-          "event_year": "2020",
-          "source_market": "德国",
-          "target_market": "德国",
-          "what_happened": "德国保险行业机构结合高院触屏违法判例发布风险警示，明确高速行驶中长时间低头划屏翻找菜单引发碰撞事故，将被认定为重大过失。若车主保单未含重大过失豁免条款，全险公司有权依过错比例大幅扣减自车赔付，第三方责任险亦可向车主最高追偿五千欧元。",
-          "business_impact": "触屏高频操作推高事故理赔纠纷与车主自付风险，间接影响欧洲消费者对无按键纯触屏车型的投保意愿。",
-          "localization_lesson": "座舱交互界面直接牵动当地车险理赔定责与保费成本，出海欧洲须前置评估保险重大过失风险。",
-          "source_url": "https://www.experten.de/id/4921083/neues-urteil-zur-handy-und-touchscreen-bedienung-am-steuer/",
-          "source_domain": "www.experten.de",
-          "source_lang": "德语",
-          "evidence_tier": "T2 权威媒体/具名词条学术"
-        },
-        {
-          "case_id": "case_a2b060afae2800cf",
-          "kp_id": "reczz28kfZbBn07I",
-          "polarity": "positive",
-          "case_category": "正向-产品成功",
-          "case_title": "Allstate将驾驶手机使用行为纳入保险风险管理",
-          "brand_or_entity": "Allstate保险公司",
-          "event_year": "2024",
+          "case_title": "特斯拉在美国监管调查后关闭行驶中的车载游戏功能",
+          "brand_or_entity": "特斯拉汽车",
+          "event_year": "2023",
           "source_market": "美国",
           "target_market": "美国",
-          "what_happened": "Allstate通过Drivewise功能评估投保人的驾驶行为，覆盖车速、制动及驾驶途中使用手机的频率，并提供安全驾驶反馈。公司与移动数据分析伙伴对自愿启用该功能的客户和其他客户进行风险比较。",
-          "business_impact": "企业披露启用Drivewise的客户发生严重碰撞的可能性低25%，该结果属于观察性比较。",
-          "localization_lesson": "座舱与保险产品合作时，应识别手机交互产生的风险数据，并向用户解释评价指标及使用范围。",
-          "source_url": "https://www.allstatenewsroom.com/news/drivewise-25/",
-          "source_domain": "www.allstatenewsroom.com",
+          "what_happened": "美国国家公路交通安全管理局调查特斯拉Passenger Play功能可能造成的驾驶分心风险。该功能原本允许车辆行驶期间在中控屏运行部分游戏，特斯拉应监管机构要求通过远程软件更新关闭相关能力，调查于2023年结束。",
+          "business_impact": "企业被迫调整已交付车辆的娱乐功能，特斯拉报告远程软件更新一个月后的完成率达到97%。",
+          "localization_lesson": "面向美国推出座舱娱乐功能时，应按车辆运动状态实施功能锁定，并验证副驾驶内容对驾驶员的可见性。",
+          "source_url": "https://static.nhtsa.gov/odi/inv/2021/INCLA-PE21023-7890.PDF",
+          "source_domain": "static.nhtsa.gov",
+          "source_lang": "英语",
+          "evidence_tier": "T1 一手法规/判例/官方公告"
+        },
+        {
+          "case_id": "case_3871ace2806e98ca",
+          "kp_id": "reczz28kfZbBn07I",
+          "polarity": "negative",
+          "case_category": "负向-商业受挫",
+          "case_title": "比亚迪ATTO 3因驾驶员失去响应后的安全处置不足获不推荐评级",
+          "brand_or_entity": "比亚迪汽车",
+          "event_year": "2024",
+          "source_market": "中国",
+          "target_market": "德国及欧洲市场",
+          "what_happened": "欧洲新车安全评鉴协会测试比亚迪ATTO 3的驾驶辅助系统，认为其驾驶员参与度管理及车辆辅助能力表现一般，尤其在驾驶员失去响应时，系统未能采取充分的安全后备措施，导致整体评价受到影响。",
+          "business_impact": "该车型在2024年度欧洲辅助驾驶测试中获得不推荐评级，形成公开可查询的产品竞争劣势。",
+          "localization_lesson": "进入德国市场前应验证持续分心、驾驶员无响应及接管失败场景，确保系统能够逐级警告并安全处置。",
+          "source_url": "https://news.euroncap.com/safercars/choose-a-car/byd-atto-3---euro-ncap-2024-assisted-driving-results---not-recommended-grading/s/97723ea6-7b1b-4798-b231-9e667d0d67f4",
+          "source_domain": "news.euroncap.com",
           "source_lang": "英语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         }
@@ -18516,20 +18516,20 @@
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
-          "case_id": "case_94b6dbc1f22e3466",
+          "case_id": "case_c442c2da6cca9057",
           "kp_id": "reczz28pr6AN851L",
           "polarity": "positive",
           "case_category": "正向-产品成功",
-          "case_title": "爱彼迎将总价展示设为全球默认排序依据",
-          "brand_or_entity": "Airbnb",
+          "case_title": "Expedia全站前置展示含度假村费与税费总价",
+          "brand_or_entity": "Expedia",
           "event_year": "2025",
           "source_market": "美国",
-          "target_market": "全球",
-          "what_happened": "爱彼迎在推出总价开关后，进一步将含房费、清洁费与服务费的税前总价展示设为全球永久默认模式，同时调整搜索排序算法以总价和房源质量为核心权重，对清洁费虚高房源降权，促使房东将附加费平滑并入每晚房费。",
-          "business_impact": "显著减少结账前价格暴涨导致的弃单摩擦，稳定下单转化率并重塑平台长期信任。",
-          "localization_lesson": "顺应反隐形收费趋势将总价前置并改写排序权重，能把合规压力转化为用户信任护城河。",
-          "source_url": "https://news.airbnb.com/airbnb-is-introducing-total-price-display-and-updating-guest-checkout",
-          "source_domain": "news.airbnb.com",
+          "target_market": "美国",
+          "what_happened": "美国在线旅游代理商与酒店长期因结账末步才加收度假村费和清洁费遭消费者诟病。为对齐联邦价格透明法规，Expedia在旗下Expedia、Hotels.com及Orbitz全生态搜索页面落地预付全包定价标签，将强制税费与度假村费直接计入初始房源与机票标价。",
+          "business_impact": "有效消除了结账阶段的价格惊吓，提升了高决策成本旅游预订的下单转化率与品牌复购忠诚度。",
+          "localization_lesson": "美国旅游SaaS与预订产品须在搜索结果页即兑现所见即所得，严禁拆分隐藏强制附加费。",
+          "source_url": "https://www.expedia.com/newsroom/transparency-in-travel-pricing-a-win-for-consumers-and-a-standard-at-expedia/",
+          "source_domain": "www.expedia.com",
           "source_lang": "英语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
@@ -18570,40 +18570,40 @@
           "evidence_tier": "T2 权威媒体/具名词条学术"
         },
         {
-          "case_id": "case_b46ad74b85d7eada",
+          "case_id": "case_378b871adfbd4080",
           "kp_id": "reczz28pr6AN851L",
           "polarity": "negative",
           "case_category": "负向-商业受挫",
-          "case_title": "Ticketmaster结账末尾补示费用遭法院驳回撤诉请求",
-          "brand_or_entity": "Ticketmaster",
-          "event_year": "2026",
+          "case_title": "西南航空取消全包简单规则转向阶梯分拆票价惹老客不满",
+          "brand_or_entity": "西南航空 (Southwest Airlines)",
+          "event_year": "2025",
           "source_market": "美国",
           "target_market": "美国",
-          "what_happened": "美国联邦贸易委员会联合多州总检察长起诉票务平台Ticketmaster，指控其将强制手续费隐藏至结账最后一步才披露并纵容绕过限购规则。Ticketmaster申请驳回起诉，联邦法院裁定末尾亮明总价不能洗白初始误导。",
-          "business_impact": "撤诉动议被驳回使企业直接面临联邦庭审与潜在巨额赔偿，被迫重估既有加价盈利模型。",
-          "localization_lesson": "在结账末尾才展示全额总价已不再构成免责挡箭牌，初始报价页面就必须做到口径真实一致。",
-          "source_url": "https://www.allaboutadvertisinglaw.com/2026/10/court-allows-ftc-drip-pricing-lawsuit-against-ticketmaster-to-proceed.html",
-          "source_domain": "www.allaboutadvertisinglaw.com",
+          "what_happened": "美国西南航空凭借免费托运行李与无隐藏改签费建立起五十年高透明口碑。但随着公司转向现代票价分拆策略，推出基础、优选等四级阶梯票价并逐步引入行李费与选座费，预订界面复杂度骤升，令习惯一价全包的老旅客在对比各档权益时频频产生困惑与落差。",
+          "business_impact": "辅营收费虽意在提升单客收入，但引发核心忠实旅客强烈不满与客户流失风险，品牌差异化承压。",
+          "localization_lesson": "从全包透明转向模块化分拆收费时，必须清晰对比各档权益边界，警惕老客群因落差感而流失。",
+          "source_url": "https://www.thecontrail.org/southwest-fees-assigned-seating-bags-2026/",
+          "source_domain": "www.thecontrail.org",
           "source_lang": "英语",
           "evidence_tier": "T2 权威媒体/具名词条学术"
         },
         {
-          "case_id": "case_50780c6acbb88aac",
+          "case_id": "case_6334fd40a8cd482d",
           "kp_id": "reczz28pr6AN851L",
           "polarity": "negative",
           "case_category": "负向-法律判例",
-          "case_title": "万豪与希尔顿因隐瞒强制度假村费遭美国多州联手整改",
-          "brand_or_entity": "Marriott与Hilton等酒店集团",
-          "event_year": "2024",
+          "case_title": "Epic Games因暗黑模式诱导误购遭FTC重罚2.45亿美元",
+          "brand_or_entity": "Epic Games",
+          "event_year": "2022",
           "source_market": "美国",
           "target_market": "美国",
-          "what_happened": "针对美国酒店业长期把必缴度假村费与设施费藏到最终结账页才亮出的做法，美国多州总检察长发起联合执法并推动与万豪、希尔顿及凯悦等连锁酒店集团及OTA平台达成历史性和解协议，强制要求搜索初始页即显性列明强制费用。",
-          "business_impact": "跨州酒店定价展示链路全面重改，过往依靠低裸房费引流的获客策略在全美范围内彻底失效。",
-          "localization_lesson": "文旅住宿产品进入美国时，切勿把必缴附加费拆出基础报价，州级与联邦规则均要求首屏透明。",
-          "source_url": "https://tripprof.com/en/blog/hotel-resort-fees-ftc-rule/",
-          "source_domain": "tripprof.com",
+          "what_happened": "2022年12月，美国联邦贸易委员会对游戏开发商Epic Games开出总计5.2亿美元创纪录罚单，其中2.45亿美元专门针对《堡垒之夜》的暗黑模式设计。监管指出其采用反直觉按钮布局诱骗包括未成年人在内的玩家一键误购虚拟物品，并在用户争议拒付时直接封禁账号。",
+          "business_impact": "企业不仅承担2.45亿美元行政退款与重罚，还被迫彻底重做游戏内购确认交互并承受严厉合规监管。",
+          "localization_lesson": "美国游戏与数字消费应用严禁利用混淆按钮诱导无意点击，高价值支付必须设置明确二次确认。",
+          "source_url": "https://www.ftc.gov/business-guidance/blog/2022/12/245-million-ftc-settlement-alleges-fortnite-owner-epic-games-used-digital-dark-patterns-charge",
+          "source_domain": "www.ftc.gov",
           "source_lang": "英语",
-          "evidence_tier": "T2 权威媒体/具名词条学术"
+          "evidence_tier": "T1 一手法规/判例/官方公告"
         }
       ],
       "rules": [
@@ -18616,6 +18616,17 @@
           "test_step": "模拟从首屏检索到支付提交的完整下单与退订链路，核对首屏报价与最终实付金额差额，检查预付不可退、现场加价差额及解约违约金是否折叠于悬浮提示图标或细小灰色脚注中，并测试取消订阅路径点击层级",
           "acceptance_criteria": "首屏即显性展示含所有必缴附加费的税前全包总价；预付与到店/登船后现付的价格差异、不可退限制及解约成本须以与主价格同级字号在主视觉区明示；取消订阅入口步骤不得多于开通步骤且无倒计时诱导暗模式",
           "triage_default": "全球统一改进",
+          "severity": "Critical"
+        },
+        {
+          "rule_id": "rule_1e8bd6a8845fda85",
+          "rule_layer": "L2-支付契约与售后",
+          "target_markets": "美国",
+          "applicable_vertical": "餐饮与文旅 / SaaS与AI产品",
+          "check_trigger": "发布美国市场订票、点餐、SaaS订阅或结账计价页面前",
+          "test_step": "核查商品列表页与结账首屏是否将所有强制性服务费、度假村费或小费差价合并计入总价展示，并检查可退改限制、自动续费与取消路径是否以与主按钮同等字号明示，禁止隐藏于悬停图标或末步弹窗。",
+          "acceptance_criteria": "从首页列表到最终支付全流程中，强制费用零末步突增，取消与退款规则首屏可见且无默认勾选附加项。",
+          "triage_default": "配置化适配",
           "severity": "Critical"
         }
       ]
