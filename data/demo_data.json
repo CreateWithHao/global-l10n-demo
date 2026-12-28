@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-28 06:12 UTC",
+    "generated_at": "2026-12-28 09:14 UTC",
     "brand": "CreateWithHao · Global Business Expansion Pre-Flight & Strategy Engine",
     "master_db_stats": {
       "total_knowledge_points": 17474,
       "s_tier_knowledge_points": 12312,
-      "unique_canonical_cases": 187058,
-      "unique_canonical_urls": 178157,
-      "kp_case_links": 209170,
-      "total_cases_in_local_db": 187058,
-      "real_case_rows": 209170,
+      "unique_canonical_cases": 189282,
+      "unique_canonical_urls": 180340,
+      "kp_case_links": 211784,
+      "total_cases_in_local_db": 189282,
+      "real_case_rows": 211784,
       "kps_with_non_seed_cases": 17474,
-      "kps_with_all_four_quadrants": 15320,
-      "canonical_cases_with_t1_evidence": 76611,
-      "crawled_4quad_cases_in_local_db": 191696,
-      "unique_commercial_brands": 122160,
-      "unique_authoritative_domains": 54595,
-      "total_executable_rules": 33042,
+      "kps_with_all_four_quadrants": 15553,
+      "canonical_cases_with_t1_evidence": 77712,
+      "crawled_4quad_cases_in_local_db": 194310,
+      "unique_commercial_brands": 123919,
+      "unique_authoritative_domains": 55194,
+      "total_executable_rules": 33642,
       "canonical_regions": 224,
       "canonical_languages_incl_zh": 63,
       "commercial_verticals": 12
@@ -720,7 +720,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 1465,
-        "master_matched_cases": 16795,
+        "master_matched_cases": 16951,
         "active_work_orders": 13
       },
       "verdict": {
@@ -1514,25 +1514,25 @@
           "test_step": "按销售国家建立随附配件与包装合规矩阵，逐项核查现行法规、生效日期、过渡期、强制配件、安全警告、语言及环保标识要求。区分必须随盒提供、允许单独免费提供和允许独立销售三种情形。抽取各地区实际量产包装，核对物料清单、实物、说明书、电商页面和售后承诺，并模拟新旧包装库存切换及消费者领取配件流程。",
           "acceptance_criteria": "所有目标市场均具备可追溯的现行法规依据及当地合规负责人确认记录。强制配件和警告信息覆盖率达到100%，量产实物与地区物料清单、销售页面完全一致，允许单独领取的配件能够按承诺实际取得。存在法规适用争议、强制配件缺失或新旧库存混发风险时暂停对应市场发货。",
           "execution_routing": "内部产研/运营参数开关配置（预计 1–3 人天）",
-          "meeting_line": "周会定调：Danone / Evian（2022）已因同类问题遭遇法律判例；建议参考 乐高集团 LEGO Group 的做法，按【配置化适配】派单闭环，验收达标后放行。",
+          "meeting_line": "周会定调：Motorola / 法国国家频率管理局 ANFR（2023）已因同类问题遭遇法律判例；建议参考 乐高集团 LEGO Group 的做法，按【配置化适配】派单闭环，验收达标后放行。",
           "default_status": "待裁决",
           "cases": [
             {
-              "case_id": "case_6840d4417dd15930",
+              "case_id": "case_0785cc96a0fad639",
               "kp_id": "reczz28kpYhFKkEx",
               "polarity": "negative",
               "case_category": "负向-法律判例",
-              "case_title": "达能依云矿泉水瓶身碳中和标签在美遭遇集体诉讼指控漂绿",
-              "brand_or_entity": "Danone / Evian",
-              "event_year": "2022",
-              "source_market": "法国",
-              "target_market": "美国 / 欧盟",
-              "what_happened": "法国达能旗下依云矿泉水在其售往美国及欧洲市场的塑料瓶包装上醒目印制碳中和宣称，引发当地消费者权益团体及欧美监管层高度审视。美国消费者据此发起集体诉讼，指控该包装宣称过度依赖碳抵消项目且未充分披露供应链真实排放与塑料瓶影响，误导公众认为产品对环境无害。",
-              "business_impact": "品牌不仅在美国深陷联邦集体诉讼与法律答辩成本，其欧洲环保包装宣称也面临严厉合规审查与口碑损耗。",
-              "localization_lesson": "法国与欧盟包装上的环保减碳标签直接照搬至美国零售市场时，必须逐一核验当地对碳抵消披露与误导宣传的司法判例尺度。",
-              "source_url": "https://www.climatecasechart.com/documents/federal-court-let-consumers-continue-with-claims-that-evian-water-was-misleadingly-marketed-as-carbon-neutral_cf67",
-              "source_domain": "www.climatecasechart.com",
-              "source_lang": "英语",
+              "case_title": "摩托罗拉Edge在法国电磁辐射检测超标被罚7500欧元",
+              "brand_or_entity": "Motorola / 法国国家频率管理局 ANFR",
+              "event_year": "2023",
+              "source_market": "美国",
+              "target_market": "法国",
+              "what_happened": "法国国家频率管理局检测发现Motorola Edge的躯干局部比吸收率超过每千克2瓦的法定上限，要求企业采取整改措施。经过软件更新，复测值降至每千克1.5瓦，监管机构同时作出行政罚款决定。",
+              "business_impact": "摩托罗拉被处以7500欧元行政罚款，并承担已上市设备的软件更新和合规整改工作。",
+              "localization_lesson": "手机进入法国前，应按当地躯干及四肢测试条件分别验证射频功率，并预留远程整改能力。",
+              "source_url": "https://www.anfr.fr/fileadmin/user_upload/CP_DAS_MOTOROLA_EDGE.pdf#page=1",
+              "source_domain": "www.anfr.fr",
+              "source_lang": "法语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
@@ -1590,40 +1590,40 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_97fab8262be2ae1e",
+              "case_id": "case_32de34c01bc33f65",
               "kp_id": "reczz28kpYhFKkEx",
               "polarity": "positive",
               "case_category": "正向-产品成功",
-              "case_title": "Fairphone模块化手机精准契合法国维修指数跃居市场标杆",
-              "brand_or_entity": "Fairphone",
+              "case_title": "三星Galaxy S21法国版保留AKG有线耳机",
+              "brand_or_entity": "Samsung Electronics",
               "event_year": "2021",
-              "source_market": "荷兰",
-              "target_market": "法国 / 欧盟",
-              "what_happened": "法国于2021年依据AGEC反浪费法率先在零售端强制推行0至10分制电子产品可维修性指数，从拆解难易度、维修文档、备件供应与价格及软件更新等维度公开打分。荷兰手机品牌Fairphone凭借长期深耕的模块化可拆解结构，在法国新规下斩获8至9分的高分评级。",
-              "business_impact": "法国强制分级制度将Fairphone从小众环保品牌转化为官方认可的耐用标杆，显著提升了其在法国主流渠道的信任度与销量。",
-              "localization_lesson": "硬件企业若能提前在结构件模块化与备件供应链上构建优势，就能把东道国最严苛的环保新规转化为排他性护城河。",
-              "source_url": "https://repair.eu/news/the-french-repair-index-challenges-and-opportunities/",
-              "source_domain": "repair.eu",
-              "source_lang": "英语",
+              "source_market": "韩国",
+              "target_market": "法国",
+              "what_happened": "三星推出Galaxy S21时缩减随附配件，法国销售版本仍提供AKG品牌USB-C有线耳机。法国科技媒体对比当地版本与其他欧洲市场后指出，法国版售价略高，同时具备当地销售要求对应的耳机配置。",
+              "business_impact": "三星实现法国市场差异化配件交付，当地售价较部分其他欧洲市场高约10欧元。",
+              "localization_lesson": "制定欧洲统一零售价前，应逐国核对强制配件清单，并将不同版本的包装成本纳入定价。",
+              "source_url": "https://www.phonandroid.com/test-samsung-galaxy-s21.html",
+              "source_domain": "www.phonandroid.com",
+              "source_lang": "法语",
               "evidence_tier": "T2 权威媒体/具名词条学术"
             },
             {
-              "case_id": "case_60d619a7d6a3d91e",
+              "case_id": "case_3d555e059c7f2f78",
               "kp_id": "reczz28kpYhFKkEx",
               "polarity": "negative",
-              "case_category": "负向-公关灾难",
-              "case_title": "Innocent Drinks塑料瓶环保动画广告因漂绿遭禁播引发舆论危机",
-              "brand_or_entity": "Innocent Drinks",
-              "event_year": "2022",
-              "source_market": "英国",
-              "target_market": "英国 / 欧洲",
-              "what_happened": "欧洲饮品品牌Innocent Drinks推出名为小饮品大梦想的动画环保广告，试图塑造购买其果昔即可修复地球生态的绿色形象。环保行动组织随后投诉其产品高度依赖一次性塑料瓶包装，英国广告标准局ASA裁定该广告构成误导性环保宣传并予以禁播，在社媒平台引发猛烈反噬。",
-              "business_impact": "耗资推广的环保品牌战役遭监管强制下架，品牌长期经营的天然绿色人设受损并被贴上漂绿标签。",
-              "localization_lesson": "在环保意识高涨的欧洲市场，若包装材质仍依赖难降解塑料却大肆渲染环保拯救叙事，容易触发监管禁令与公众反感。",
-              "source_url": "https://www.independent.co.uk/climate-change/news/innocent-smoothies-greenwashing-advert-banned-b2020615.html",
-              "source_domain": "www.independent.co.uk",
-              "source_lang": "英语",
-              "evidence_tier": "T2 权威媒体/具名词条学术"
+              "case_category": "负向-商业受挫",
+              "case_title": "TP-Link旗下Neffos手机因法国辐射标准超限撤市召回",
+              "brand_or_entity": "TP-Link / Neffos France",
+              "event_year": "2018",
+              "source_market": "中国",
+              "target_market": "法国",
+              "what_happened": "法国国家频率管理局检测Neffos X1 TP902手机时，测得机身背面的局部比吸收率为每千克2.52瓦，超过每千克2瓦的监管上限。收到整改要求后，Neffos法国公司决定停止销售并召回已售设备。",
+              "business_impact": "企业从法国分销网络撤下该型号，并针对已在法国售出的手机启动召回程序，持续至2018年8月16日。",
+              "localization_lesson": "海外出货前应核对当地最新射频检测距离和限值，并建立可追溯至零售渠道的召回机制。",
+              "source_url": "https://www.anfr.fr/fileadmin/mediatheque/documents/Communiques_Presse/CP_TP_Link_.pdf#page=1",
+              "source_domain": "www.anfr.fr",
+              "source_lang": "法语",
+              "evidence_tier": "T1 一手法规/判例/官方公告"
             }
           ]
         },
@@ -2609,7 +2609,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 6258,
-        "master_matched_cases": 68415,
+        "master_matched_cases": 69457,
         "active_work_orders": 13
       },
       "verdict": {
@@ -3046,6 +3046,42 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
+              "case_id": "case_0d1485bb28b41706",
+              "kp_id": "reczz28kfRzRHym2",
+              "polarity": "negative",
+              "case_category": "负向-公关灾难",
+              "case_title": "星巴克美国门店刷卡小费提示引发顾客与员工争议",
+              "brand_or_entity": "Starbucks",
+              "event_year": "2022",
+              "source_market": "美国",
+              "target_market": "美国",
+              "what_happened": "星巴克在美国符合条件的门店推广信用卡小费功能，支付屏幕提供从1美元到5美元的小费建议。部分员工通过社交媒体反映当面要求顾客操作屏幕令人尴尬，消费者也对新增提示产生明显分歧。",
+              "business_impact": "新功能引发社交媒体争议及媒体报道，部分顾客认可便利性，另一些顾客反感支付压力。",
+              "localization_lesson": "即使在美国也应区分柜台服务与桌边服务，测试小费提示对顾客和收银员造成的压力。",
+              "source_url": "https://www.the-independent.com/life-style/starbucks-tips-screen-card-gratuity-tiktok-b2244046.html",
+              "source_domain": "www.the-independent.com",
+              "source_lang": "英语",
+              "evidence_tier": "T2 权威媒体/具名词条学术"
+            },
+            {
+              "case_id": "case_2e1360e9dd37575f",
+              "kp_id": "reczz28kfRzRHym2",
+              "polarity": "positive",
+              "case_category": "正向-产品成功",
+              "case_title": "Lyft调整高额订单小费界面使司机小费收入提高近13%",
+              "brand_or_entity": "Lyft",
+              "event_year": "2017",
+              "source_market": "美国",
+              "target_market": "美国",
+              "what_happened": "美国网约车平台Lyft根据司机反馈调整应用内的小费支付界面，针对车费超过25美元的订单测试新的小费选项。平台同时披露，司机通过应用内小费功能获得的累计收入已超过2.5亿美元。",
+              "business_impact": "平台初步测试显示，超过25美元的订单中，司机平均小费收入提高近13%。",
+              "localization_lesson": "针对美国市场按订单金额测试小费建议档位，同时保留自主输入和零小费选项。",
+              "source_url": "https://www.lyft.com/hub/posts/highertips",
+              "source_domain": "www.lyft.com",
+              "source_lang": "英语",
+              "evidence_tier": "T1 一手法规/判例/官方公告"
+            },
+            {
               "case_id": "case_28971ae74c921280",
               "kp_id": "reczz28kfRzRHym2",
               "polarity": "positive",
@@ -3062,42 +3098,6 @@
               "source_domain": "www.bfmtv.com",
               "source_lang": "法语",
               "evidence_tier": "T2 权威媒体/具名词条学术"
-            },
-            {
-              "case_id": "case_e1ab357b81acc631",
-              "kp_id": "reczz28kfRzRHym2",
-              "polarity": "negative",
-              "case_category": "负向-法律判例",
-              "case_title": "纽约新银宫餐厅强制服务员与管理层分享小费被判承担责任",
-              "brand_or_entity": "New Silver Palace Restaurant及纽约南区联邦地区法院",
-              "event_year": "2002",
-              "source_market": "美国",
-              "target_market": "美国",
-              "what_happened": "纽约新银宫餐厅要求服务员将部分小费分给拥有企业权益或实际管理权限的人员。服务员提起诉讼，联邦地区法院审查人员持股关系、招聘解雇权限及小费分配制度后，就相关违法责任作出支持员工的简易判决。",
-              "business_impact": "餐厅被判承担违法分配小费的责任，员工获得追偿依据，具体损害赔偿留待后续程序确定。",
-              "localization_lesson": "美国餐饮小费池应校验参与者实际管理权限和所有权关系，防止管理人员通过岗位名称规避限制。",
-              "source_url": "https://law.justia.com/cases/federal/district-courts/FSupp2/246/220/2435328/",
-              "source_domain": "law.justia.com",
-              "source_lang": "英语",
-              "evidence_tier": "T1 一手法规/判例/官方公告"
-            },
-            {
-              "case_id": "case_e59867e0541999f2",
-              "kp_id": "reczz28kfRzRHym2",
-              "polarity": "negative",
-              "case_category": "负向-法律判例",
-              "case_title": "法国最高法院驳回ISS清洁公司以机场旅客小费抵扣工资的上诉",
-              "brand_or_entity": "ISS Propreté及法国最高法院社会庭",
-              "event_year": "2015",
-              "source_market": "丹麦",
-              "target_market": "法国",
-              "what_happened": "ISS旗下法国清洁公司从巴黎奥利机场卫生间工作人员的工资中扣除旅客给予的小费。法国最高法院认定，企业未能证明存在约定的小费处理制度或符合本案要求的保底工资安排，维持对员工有利的裁判。",
-              "business_impact": "企业上诉被驳回，承担原判确定的工资返还责任，并被判另付3000欧元诉讼费用。",
-              "localization_lesson": "法国薪资系统应默认分列固定工资与自愿小费，涉及抵扣时须核验保底工资安排及合同依据。",
-              "source_url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000031652508/",
-              "source_domain": "www.legifrance.gouv.fr",
-              "source_lang": "法语",
-              "evidence_tier": "T1 一手法规/判例/官方公告"
             }
           ]
         },
@@ -4454,21 +4454,21 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_28971ae74c921280",
+              "case_id": "case_0d1485bb28b41706",
               "kp_id": "reczz28kfRzRHym2",
-              "polarity": "positive",
-              "case_category": "正向-产品成功",
-              "case_title": "法国sunday将自愿小费融入餐厅扫码结账",
-              "brand_or_entity": "sunday",
-              "event_year": "2024",
-              "source_market": "法国",
-              "target_market": "法国",
-              "what_happened": "法国餐饮支付企业sunday将扫码结账和自愿支付小费整合进数字支付流程，使缺少现金的消费者仍可向服务人员表达感谢。其2024年公布的法国餐饮支付研究进一步统计了不同地区顾客留下小费的频率与金额。",
-              "business_impact": "研究样本中19%的餐桌留下小费，平均小费金额达到对应账单金额的5.7%。",
-              "localization_lesson": "法国数字结账应保留清晰的零小费选项，并根据当地实际支付分布设计建议金额。",
-              "source_url": "https://www.bfmtv.com/economie/consommation/sud-occitanie-ile-de-france-quelle-est-la-region-la-plus-genereuse-en-pourboires_AV-202404110409.html",
-              "source_domain": "www.bfmtv.com",
-              "source_lang": "法语",
+              "polarity": "negative",
+              "case_category": "负向-公关灾难",
+              "case_title": "星巴克美国门店刷卡小费提示引发顾客与员工争议",
+              "brand_or_entity": "Starbucks",
+              "event_year": "2022",
+              "source_market": "美国",
+              "target_market": "美国",
+              "what_happened": "星巴克在美国符合条件的门店推广信用卡小费功能，支付屏幕提供从1美元到5美元的小费建议。部分员工通过社交媒体反映当面要求顾客操作屏幕令人尴尬，消费者也对新增提示产生明显分歧。",
+              "business_impact": "新功能引发社交媒体争议及媒体报道，部分顾客认可便利性，另一些顾客反感支付压力。",
+              "localization_lesson": "即使在美国也应区分柜台服务与桌边服务，测试小费提示对顾客和收银员造成的压力。",
+              "source_url": "https://www.the-independent.com/life-style/starbucks-tips-screen-card-gratuity-tiktok-b2244046.html",
+              "source_domain": "www.the-independent.com",
+              "source_lang": "英语",
               "evidence_tier": "T2 权威媒体/具名词条学术"
             }
           ]
@@ -4505,7 +4505,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 1995,
-        "master_matched_cases": 22413,
+        "master_matched_cases": 22610,
         "active_work_orders": 13
       },
       "verdict": {
@@ -5357,6 +5357,24 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
+              "case_id": "case_e8677ae5aff73d19",
+              "kp_id": "reczz28kpYlwLOXX",
+              "polarity": "negative",
+              "case_category": "负向-公关灾难",
+              "case_title": "Aigostar智能空气炸锅向中国传输数据遭英国消费者组织曝光",
+              "brand_or_entity": "Aigostar",
+              "event_year": "2024",
+              "source_market": "中国",
+              "target_market": "英国",
+              "what_happened": "英国消费者组织Which?测试智能家电时发现，Aigostar空气炸锅配套应用在注册时询问可选的性别和出生日期，并将用户个人数据发送至中国服务器。该传输已在隐私声明中披露，仍受到公开质疑。",
+              "business_impact": "品牌被英国消费者组织公开点名，调查发布时企业未回应相关问题，未见罚款结论。",
+              "localization_lesson": "智能零售产品应减少非必要注册字段，并在首次联网前清楚解释数据出境目的和用户选择权。",
+              "source_url": "https://www.which.co.uk/policy-and-insight/article/why-is-my-air-fryer-spying-on-me-which-reveals-the-smart-devices-gathering-your-data-and-where-they-send-it-a9Fa24K6gY1c",
+              "source_domain": "www.which.co.uk",
+              "source_lang": "英语",
+              "evidence_tier": "T1 一手法规/判例/官方公告"
+            },
+            {
               "case_id": "case_52064386a3b5f18d",
               "kp_id": "reczz28kpYlwLOXX",
               "polarity": "negative",
@@ -5389,24 +5407,6 @@
               "localization_lesson": "最高等级的数字主权合规要求实现法人主体、运维人员与底层架构的三重彻底本土隔离。",
               "source_url": "https://aws.amazon.com/blogs/security/inside-a-successful-aws-european-sovereign-cloud-exercise-to-demonstrate-independent-operation/",
               "source_domain": "aws.amazon.com",
-              "source_lang": "英语",
-              "evidence_tier": "T1 一手法规/判例/官方公告"
-            },
-            {
-              "case_id": "case_3478f3fdb2eeeb77",
-              "kp_id": "reczz28kpYlwLOXX",
-              "polarity": "positive",
-              "case_category": "正向-产品成功",
-              "case_title": "TikTok斥资百亿欧元建Project Clover欧洲数据飞地",
-              "brand_or_entity": "TikTok / NCC Group",
-              "event_year": "2024",
-              "source_market": "中国",
-              "target_market": "欧洲",
-              "what_happened": "为应对欧洲数据主权质疑，TikTok承诺投入120亿欧元推进Project Clover，在爱尔兰、挪威和芬兰建设欧洲数据飞地存储1.75亿欧洲用户数据，并部署安全网关限制中国员工访问，同时引入欧洲网络安全机构NCC Group全天候独立审计。",
-              "business_impact": "构建起可核查的欧洲本地技术隔离防线，成为TikTok在欧洲市场继续运营与申诉的核心合规筹码。",
-              "localization_lesson": "面对地缘隐私审查，仅发合规声明不够，须用物理本地飞地、访问网关与欧洲第三方审计建立实证信任。",
-              "source_url": "https://newsroom.tiktok.com/en-gb/one-year-of-ncc-group-as-the-independent-security-provider-for-project-clover",
-              "source_domain": "newsroom.tiktok.com",
               "source_lang": "英语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             }
@@ -6392,7 +6392,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 4469,
-        "master_matched_cases": 48775,
+        "master_matched_cases": 49530,
         "active_work_orders": 13
       },
       "verdict": {
@@ -8287,7 +8287,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 2487,
-        "master_matched_cases": 27778,
+        "master_matched_cases": 28083,
         "active_work_orders": 13
       },
       "verdict": {
@@ -9709,6 +9709,24 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
+              "case_id": "case_e8677ae5aff73d19",
+              "kp_id": "reczz28kpYlwLOXX",
+              "polarity": "negative",
+              "case_category": "负向-公关灾难",
+              "case_title": "Aigostar智能空气炸锅向中国传输数据遭英国消费者组织曝光",
+              "brand_or_entity": "Aigostar",
+              "event_year": "2024",
+              "source_market": "中国",
+              "target_market": "英国",
+              "what_happened": "英国消费者组织Which?测试智能家电时发现，Aigostar空气炸锅配套应用在注册时询问可选的性别和出生日期，并将用户个人数据发送至中国服务器。该传输已在隐私声明中披露，仍受到公开质疑。",
+              "business_impact": "品牌被英国消费者组织公开点名，调查发布时企业未回应相关问题，未见罚款结论。",
+              "localization_lesson": "智能零售产品应减少非必要注册字段，并在首次联网前清楚解释数据出境目的和用户选择权。",
+              "source_url": "https://www.which.co.uk/policy-and-insight/article/why-is-my-air-fryer-spying-on-me-which-reveals-the-smart-devices-gathering-your-data-and-where-they-send-it-a9Fa24K6gY1c",
+              "source_domain": "www.which.co.uk",
+              "source_lang": "英语",
+              "evidence_tier": "T1 一手法规/判例/官方公告"
+            },
+            {
               "case_id": "case_52064386a3b5f18d",
               "kp_id": "reczz28kpYlwLOXX",
               "polarity": "negative",
@@ -9741,24 +9759,6 @@
               "localization_lesson": "最高等级的数字主权合规要求实现法人主体、运维人员与底层架构的三重彻底本土隔离。",
               "source_url": "https://aws.amazon.com/blogs/security/inside-a-successful-aws-european-sovereign-cloud-exercise-to-demonstrate-independent-operation/",
               "source_domain": "aws.amazon.com",
-              "source_lang": "英语",
-              "evidence_tier": "T1 一手法规/判例/官方公告"
-            },
-            {
-              "case_id": "case_3478f3fdb2eeeb77",
-              "kp_id": "reczz28kpYlwLOXX",
-              "polarity": "positive",
-              "case_category": "正向-产品成功",
-              "case_title": "TikTok斥资百亿欧元建Project Clover欧洲数据飞地",
-              "brand_or_entity": "TikTok / NCC Group",
-              "event_year": "2024",
-              "source_market": "中国",
-              "target_market": "欧洲",
-              "what_happened": "为应对欧洲数据主权质疑，TikTok承诺投入120亿欧元推进Project Clover，在爱尔兰、挪威和芬兰建设欧洲数据飞地存储1.75亿欧洲用户数据，并部署安全网关限制中国员工访问，同时引入欧洲网络安全机构NCC Group全天候独立审计。",
-              "business_impact": "构建起可核查的欧洲本地技术隔离防线，成为TikTok在欧洲市场继续运营与申诉的核心合规筹码。",
-              "localization_lesson": "面对地缘隐私审查，仅发合规声明不够，须用物理本地飞地、访问网关与欧洲第三方审计建立实证信任。",
-              "source_url": "https://newsroom.tiktok.com/en-gb/one-year-of-ncc-group-as-the-independent-security-provider-for-project-clover",
-              "source_domain": "newsroom.tiktok.com",
               "source_lang": "英语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             }
@@ -10156,43 +10156,43 @@
   "region_vertical_counts": {
     "马来西亚": {
       "kps": 237,
-      "cases": 2644
+      "cases": 2692
     },
     "沙特阿拉伯": {
       "kps": 485,
-      "cases": 5581
+      "cases": 5681
     },
     "瑞典": {
       "kps": 329,
-      "cases": 3816
+      "cases": 3883
     },
     "澳大利亚": {
       "kps": 612,
-      "cases": 7278
+      "cases": 7395
     },
     "中国": {
       "kps": 2264,
-      "cases": 27057
+      "cases": 27427
     },
     "美国": {
       "kps": 6946,
-      "cases": 83823
+      "cases": 84884
     },
     "法国": {
       "kps": 1441,
-      "cases": 17137
+      "cases": 17319
     },
     "德国": {
       "kps": 1807,
-      "cases": 21851
+      "cases": 22075
     },
     "印度尼西亚": {
       "kps": 370,
-      "cases": 4348
+      "cases": 4404
     },
     "埃及": {
       "kps": 146,
-      "cases": 1651
+      "cases": 1674
     },
     "利比亚": {
       "kps": 3,
@@ -10200,11 +10200,11 @@
     },
     "尼泊尔": {
       "kps": 36,
-      "cases": 386
+      "cases": 396
     },
     "埃塞俄比亚": {
       "kps": 35,
-      "cases": 391
+      "cases": 399
     },
     "苏丹": {
       "kps": 2,
@@ -10216,43 +10216,43 @@
     },
     "日本": {
       "kps": 2573,
-      "cases": 30449
+      "cases": 30902
     },
     "尼日利亚": {
       "kps": 109,
-      "cases": 1294
+      "cases": 1311
     },
     "英国": {
       "kps": 2611,
-      "cases": 31589
+      "cases": 32008
     },
     "俄罗斯": {
       "kps": 160,
-      "cases": 1863
+      "cases": 1889
     },
     "萨摩亚": {
       "kps": 21,
-      "cases": 204
+      "cases": 210
     },
     "新西兰": {
       "kps": 160,
-      "cases": 1676
+      "cases": 1744
     },
     "丹麦": {
       "kps": 159,
-      "cases": 1761
+      "cases": 1785
     },
     "巴拿马": {
       "kps": 13,
-      "cases": 124
+      "cases": 135
     },
     "波多黎各": {
       "kps": 5,
-      "cases": 41
+      "cases": 52
     },
     "哥伦比亚": {
       "kps": 89,
-      "cases": 994
+      "cases": 1018
     },
     "奥斯曼帝国": {
       "kps": 1,
@@ -10260,7 +10260,7 @@
     },
     "瑞士": {
       "kps": 292,
-      "cases": 3402
+      "cases": 3433
     },
     "俄罗斯帝国": {
       "kps": 1,
@@ -10272,71 +10272,71 @@
     },
     "以色列": {
       "kps": 130,
-      "cases": 1480
+      "cases": 1505
     },
     "巴勒斯坦": {
       "kps": 15,
-      "cases": 141
+      "cases": 147
     },
     "韩国": {
       "kps": 967,
-      "cases": 11428
+      "cases": 11621
     },
     "南非": {
       "kps": 118,
-      "cases": 1407
+      "cases": 1433
     },
     "芬兰": {
       "kps": 104,
-      "cases": 1166
+      "cases": 1193
     },
     "挪威": {
       "kps": 150,
-      "cases": 1698
+      "cases": 1714
     },
     "葡萄牙": {
       "kps": 119,
-      "cases": 1345
+      "cases": 1364
     },
     "北爱尔兰": {
       "kps": 6,
-      "cases": 60
+      "cases": 62
     },
     "印度": {
       "kps": 756,
-      "cases": 8998
+      "cases": 9136
     },
     "巴基斯坦": {
       "kps": 64,
-      "cases": 673
+      "cases": 706
     },
     "墨西哥": {
       "kps": 401,
-      "cases": 4686
+      "cases": 4737
     },
     "约旦": {
       "kps": 37,
-      "cases": 383
+      "cases": 388
     },
     "黎巴嫩": {
       "kps": 32,
-      "cases": 337
+      "cases": 340
     },
     "叙利亚": {
       "kps": 23,
-      "cases": 210
+      "cases": 216
     },
     "伊拉克": {
       "kps": 28,
-      "cases": 287
+      "cases": 288
     },
     "孟加拉国": {
       "kps": 55,
-      "cases": 587
+      "cases": 597
     },
     "加拿大": {
       "kps": 376,
-      "cases": 4313
+      "cases": 4409
     },
     "格陵兰": {
       "kps": 6,
@@ -10344,27 +10344,27 @@
     },
     "尼日尔": {
       "kps": 5,
-      "cases": 47
+      "cases": 46
     },
     "土耳其": {
       "kps": 156,
-      "cases": 1778
+      "cases": 1799
     },
     "泰国": {
       "kps": 249,
-      "cases": 2974
+      "cases": 2987
     },
     "菲律宾": {
       "kps": 122,
-      "cases": 1432
+      "cases": 1452
     },
     "比利时": {
       "kps": 161,
-      "cases": 1841
+      "cases": 1873
     },
     "阿尔及利亚": {
       "kps": 23,
-      "cases": 218
+      "cases": 229
     },
     "科特迪瓦": {
       "kps": 23,
@@ -10372,11 +10372,11 @@
     },
     "伊朗": {
       "kps": 74,
-      "cases": 767
+      "cases": 791
     },
     "摩洛哥": {
       "kps": 85,
-      "cases": 940
+      "cases": 957
     },
     "东帝汶": {
       "kps": 2,
@@ -10384,23 +10384,23 @@
     },
     "意大利": {
       "kps": 531,
-      "cases": 6227
+      "cases": 6317
     },
     "西班牙": {
       "kps": 526,
-      "cases": 6159
+      "cases": 6231
     },
     "缅甸": {
       "kps": 22,
-      "cases": 234
+      "cases": 240
     },
     "古巴": {
       "kps": 21,
-      "cases": 211
+      "cases": 220
     },
     "保加利亚": {
       "kps": 20,
-      "cases": 201
+      "cases": 216
     },
     "塞拉利昂": {
       "kps": 2,
@@ -10408,35 +10408,35 @@
     },
     "新加坡": {
       "kps": 296,
-      "cases": 3633
+      "cases": 3658
     },
     "中国台湾": {
       "kps": 105,
-      "cases": 1177
+      "cases": 1206
     },
     "阿联酋": {
       "kps": 456,
-      "cases": 5353
+      "cases": 5428
     },
     "爱尔兰": {
       "kps": 150,
-      "cases": 1747
+      "cases": 1759
     },
     "肯尼亚": {
       "kps": 84,
-      "cases": 1058
+      "cases": 1074
     },
     "奥地利": {
       "kps": 128,
-      "cases": 1431
+      "cases": 1441
     },
     "波兰": {
       "kps": 127,
-      "cases": 1514
+      "cases": 1527
     },
     "荷兰": {
       "kps": 365,
-      "cases": 4200
+      "cases": 4274
     },
     "立陶宛": {
       "kps": 16,
@@ -10444,7 +10444,7 @@
     },
     "阿根廷": {
       "kps": 155,
-      "cases": 1877
+      "cases": 1897
     },
     "苏格兰": {
       "kps": 14,
@@ -10456,19 +10456,19 @@
     },
     "吉尔吉斯斯坦": {
       "kps": 13,
-      "cases": 114
+      "cases": 121
     },
     "斐济": {
       "kps": 15,
-      "cases": 153
+      "cases": 160
     },
     "乌克兰": {
       "kps": 53,
-      "cases": 566
+      "cases": 588
     },
     "老挝": {
       "kps": 15,
-      "cases": 170
+      "cases": 169
     },
     "布隆迪": {
       "kps": 2,
@@ -10476,7 +10476,7 @@
     },
     "卢旺达": {
       "kps": 13,
-      "cases": 159
+      "cases": 162
     },
     "冈比亚": {
       "kps": 3,
@@ -10484,35 +10484,35 @@
     },
     "卢森堡": {
       "kps": 15,
-      "cases": 174
+      "cases": 176
     },
     "佛得角": {
       "kps": 7,
-      "cases": 65
+      "cases": 70
     },
     "梵蒂冈": {
       "kps": 6,
-      "cases": 53
+      "cases": 52
     },
     "克罗地亚": {
       "kps": 21,
-      "cases": 242
+      "cases": 251
     },
     "塞内加尔": {
       "kps": 24,
-      "cases": 268
+      "cases": 271
     },
     "罗马尼亚": {
       "kps": 21,
-      "cases": 231
+      "cases": 243
     },
     "希腊": {
       "kps": 70,
-      "cases": 797
+      "cases": 811
     },
     "欧盟": {
       "kps": 910,
-      "cases": 12362
+      "cases": 12384
     },
     "文莱": {
       "kps": 7,
@@ -10520,23 +10520,23 @@
     },
     "科威特": {
       "kps": 38,
-      "cases": 457
+      "cases": 462
     },
     "阿曼": {
       "kps": 18,
-      "cases": 196
+      "cases": 197
     },
     "根西岛": {
       "kps": 1,
-      "cases": 7
+      "cases": 10
     },
     "厄瓜多尔": {
       "kps": 14,
-      "cases": 155
+      "cases": 161
     },
     "加纳": {
       "kps": 47,
-      "cases": 501
+      "cases": 517
     },
     "北美": {
       "kps": 3,
@@ -10544,7 +10544,7 @@
     },
     "巴西": {
       "kps": 474,
-      "cases": 5804
+      "cases": 5832
     },
     "贝宁": {
       "kps": 9,
@@ -10556,15 +10556,15 @@
     },
     "中国香港": {
       "kps": 104,
-      "cases": 1192
+      "cases": 1216
     },
     "英格兰": {
       "kps": 26,
-      "cases": 251
+      "cases": 267
     },
     "阿富汗": {
       "kps": 22,
-      "cases": 218
+      "cases": 227
     },
     "南斯拉夫": {
       "kps": 2,
@@ -10572,15 +10572,15 @@
     },
     "欧洲": {
       "kps": 331,
-      "cases": 3898
+      "cases": 3934
     },
     "卡塔尔": {
       "kps": 66,
-      "cases": 767
+      "cases": 784
     },
     "越南": {
       "kps": 173,
-      "cases": 2020
+      "cases": 2042
     },
     "百慕大": {
       "kps": 1,
@@ -10604,11 +10604,11 @@
     },
     "冰岛": {
       "kps": 33,
-      "cases": 332
+      "cases": 345
     },
     "索马里": {
       "kps": 14,
-      "cases": 131
+      "cases": 135
     },
     "乌干达": {
       "kps": 16,
@@ -10616,7 +10616,7 @@
     },
     "坦桑尼亚": {
       "kps": 21,
-      "cases": 233
+      "cases": 237
     },
     "巴拉圭": {
       "kps": 7,
@@ -10624,7 +10624,7 @@
     },
     "牙买加": {
       "kps": 17,
-      "cases": 160
+      "cases": 169
     },
     "尼加拉瓜": {
       "kps": 1,
@@ -10632,11 +10632,11 @@
     },
     "玻利维亚": {
       "kps": 9,
-      "cases": 81
+      "cases": 86
     },
     "柬埔寨": {
       "kps": 19,
-      "cases": 232
+      "cases": 238
     },
     "美属萨摩亚": {
       "kps": 1,
@@ -10644,39 +10644,39 @@
     },
     "毛里塔尼亚": {
       "kps": 1,
-      "cases": 6
+      "cases": 8
     },
     "捷克": {
       "kps": 60,
-      "cases": 699
+      "cases": 712
     },
     "智利": {
       "kps": 75,
-      "cases": 887
+      "cases": 895
     },
     "秘鲁": {
       "kps": 54,
-      "cases": 612
+      "cases": 636
     },
     "匈牙利": {
       "kps": 60,
-      "cases": 750
+      "cases": 763
     },
     "全球": {
       "kps": 706,
-      "cases": 8400
+      "cases": 8516
     },
     "危地马拉": {
       "kps": 12,
-      "cases": 123
+      "cases": 127
     },
     "布基纳法索": {
       "kps": 5,
-      "cases": 51
+      "cases": 56
     },
     "喀麦隆": {
       "kps": 14,
-      "cases": 139
+      "cases": 144
     },
     "马里": {
       "kps": 4,
@@ -10692,23 +10692,23 @@
     },
     "阿尔巴尼亚": {
       "kps": 8,
-      "cases": 86
+      "cases": 87
     },
     "马尔代夫": {
       "kps": 7,
-      "cases": 68
+      "cases": 82
     },
     "津巴布韦": {
       "kps": 7,
-      "cases": 64
+      "cases": 72
     },
     "朝鲜": {
       "kps": 7,
-      "cases": 66
+      "cases": 70
     },
     "斯里兰卡": {
       "kps": 31,
-      "cases": 336
+      "cases": 345
     },
     "蒙古": {
       "kps": 14,
@@ -10716,7 +10716,7 @@
     },
     "中国澳门": {
       "kps": 4,
-      "cases": 42
+      "cases": 46
     },
     "加蓬": {
       "kps": 4,
@@ -10728,7 +10728,7 @@
     },
     "奥兰群岛": {
       "kps": 1,
-      "cases": 6
+      "cases": 9
     },
     "刚果（金）": {
       "kps": 12,
@@ -10740,7 +10740,7 @@
     },
     "拉脱维亚": {
       "kps": 13,
-      "cases": 157
+      "cases": 156
     },
     "海地": {
       "kps": 10,
@@ -10748,7 +10748,7 @@
     },
     "塞尔维亚": {
       "kps": 28,
-      "cases": 321
+      "cases": 330
     },
     "科索沃": {
       "kps": 3,
@@ -10760,7 +10760,7 @@
     },
     "塔吉克斯坦": {
       "kps": 12,
-      "cases": 119
+      "cases": 118
     },
     "巴林": {
       "kps": 21,
@@ -10772,27 +10772,27 @@
     },
     "阿塞拜疆": {
       "kps": 25,
-      "cases": 275
+      "cases": 279
     },
     "亚美尼亚": {
       "kps": 6,
-      "cases": 61
+      "cases": 65
     },
     "哈萨克斯坦": {
       "kps": 44,
-      "cases": 532
+      "cases": 538
     },
     "博茨瓦纳": {
       "kps": 6,
-      "cases": 58
+      "cases": 59
     },
     "委内瑞拉": {
       "kps": 11,
-      "cases": 94
+      "cases": 110
     },
     "泽西岛": {
       "kps": 2,
-      "cases": 15
+      "cases": 19
     },
     "马拉维": {
       "kps": 3,
@@ -10800,7 +10800,7 @@
     },
     "莫桑比克": {
       "kps": 4,
-      "cases": 29
+      "cases": 38
     },
     "所罗门群岛": {
       "kps": 4,
@@ -10812,7 +10812,7 @@
     },
     "中东": {
       "kps": 32,
-      "cases": 364
+      "cases": 384
     },
     "安道尔": {
       "kps": 1,
@@ -10820,7 +10820,7 @@
     },
     "威尔士": {
       "kps": 11,
-      "cases": 93
+      "cases": 98
     },
     "几内亚比绍": {
       "kps": 1,
@@ -10844,11 +10844,11 @@
     },
     "乌兹别克斯坦": {
       "kps": 32,
-      "cases": 386
+      "cases": 391
     },
     "东南亚": {
       "kps": 10,
-      "cases": 110
+      "cases": 116
     },
     "法罗群岛": {
       "kps": 1,
@@ -10876,15 +10876,15 @@
     },
     "苏里南": {
       "kps": 2,
-      "cases": 16
+      "cases": 20
     },
     "白俄罗斯": {
       "kps": 3,
-      "cases": 28
+      "cases": 32
     },
     "突尼斯": {
       "kps": 14,
-      "cases": 149
+      "cases": 152
     },
     "汤加": {
       "kps": 9,
@@ -10900,7 +10900,7 @@
     },
     "波黑": {
       "kps": 7,
-      "cases": 60
+      "cases": 62
     },
     "摩尔多瓦": {
       "kps": 1,
@@ -10908,7 +10908,7 @@
     },
     "毛里求斯": {
       "kps": 6,
-      "cases": 54
+      "cases": 60
     },
     "多哥": {
       "kps": 3,
@@ -10944,7 +10944,7 @@
     },
     "塞浦路斯": {
       "kps": 11,
-      "cases": 118
+      "cases": 122
     },
     "圣皮埃尔和密克隆": {
       "kps": 1,
@@ -10952,7 +10952,7 @@
     },
     "厄立特里亚": {
       "kps": 1,
-      "cases": 5
+      "cases": 7
     },
     "利比里亚": {
       "kps": 2,
@@ -10988,15 +10988,15 @@
     },
     "多米尼加": {
       "kps": 5,
-      "cases": 50
+      "cases": 56
     },
     "北马其顿": {
       "kps": 5,
-      "cases": 49
+      "cases": 54
     },
     "乌拉圭": {
       "kps": 21,
-      "cases": 247
+      "cases": 254
     },
     "巴哈马": {
       "kps": 1,
@@ -11024,7 +11024,7 @@
     },
     "东亚文化圈": {
       "kps": 6,
-      "cases": 57
+      "cases": 69
     },
     "帕劳": {
       "kps": 3,
@@ -13459,6 +13459,42 @@
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
+          "case_id": "case_0d1485bb28b41706",
+          "kp_id": "reczz28kfRzRHym2",
+          "polarity": "negative",
+          "case_category": "负向-公关灾难",
+          "case_title": "星巴克美国门店刷卡小费提示引发顾客与员工争议",
+          "brand_or_entity": "Starbucks",
+          "event_year": "2022",
+          "source_market": "美国",
+          "target_market": "美国",
+          "what_happened": "星巴克在美国符合条件的门店推广信用卡小费功能，支付屏幕提供从1美元到5美元的小费建议。部分员工通过社交媒体反映当面要求顾客操作屏幕令人尴尬，消费者也对新增提示产生明显分歧。",
+          "business_impact": "新功能引发社交媒体争议及媒体报道，部分顾客认可便利性，另一些顾客反感支付压力。",
+          "localization_lesson": "即使在美国也应区分柜台服务与桌边服务，测试小费提示对顾客和收银员造成的压力。",
+          "source_url": "https://www.the-independent.com/life-style/starbucks-tips-screen-card-gratuity-tiktok-b2244046.html",
+          "source_domain": "www.the-independent.com",
+          "source_lang": "英语",
+          "evidence_tier": "T2 权威媒体/具名词条学术"
+        },
+        {
+          "case_id": "case_2e1360e9dd37575f",
+          "kp_id": "reczz28kfRzRHym2",
+          "polarity": "positive",
+          "case_category": "正向-产品成功",
+          "case_title": "Lyft调整高额订单小费界面使司机小费收入提高近13%",
+          "brand_or_entity": "Lyft",
+          "event_year": "2017",
+          "source_market": "美国",
+          "target_market": "美国",
+          "what_happened": "美国网约车平台Lyft根据司机反馈调整应用内的小费支付界面，针对车费超过25美元的订单测试新的小费选项。平台同时披露，司机通过应用内小费功能获得的累计收入已超过2.5亿美元。",
+          "business_impact": "平台初步测试显示，超过25美元的订单中，司机平均小费收入提高近13%。",
+          "localization_lesson": "针对美国市场按订单金额测试小费建议档位，同时保留自主输入和零小费选项。",
+          "source_url": "https://www.lyft.com/hub/posts/highertips",
+          "source_domain": "www.lyft.com",
+          "source_lang": "英语",
+          "evidence_tier": "T1 一手法规/判例/官方公告"
+        },
+        {
           "case_id": "case_28971ae74c921280",
           "kp_id": "reczz28kfRzRHym2",
           "polarity": "positive",
@@ -13475,42 +13511,6 @@
           "source_domain": "www.bfmtv.com",
           "source_lang": "法语",
           "evidence_tier": "T2 权威媒体/具名词条学术"
-        },
-        {
-          "case_id": "case_e1ab357b81acc631",
-          "kp_id": "reczz28kfRzRHym2",
-          "polarity": "negative",
-          "case_category": "负向-法律判例",
-          "case_title": "纽约新银宫餐厅强制服务员与管理层分享小费被判承担责任",
-          "brand_or_entity": "New Silver Palace Restaurant及纽约南区联邦地区法院",
-          "event_year": "2002",
-          "source_market": "美国",
-          "target_market": "美国",
-          "what_happened": "纽约新银宫餐厅要求服务员将部分小费分给拥有企业权益或实际管理权限的人员。服务员提起诉讼，联邦地区法院审查人员持股关系、招聘解雇权限及小费分配制度后，就相关违法责任作出支持员工的简易判决。",
-          "business_impact": "餐厅被判承担违法分配小费的责任，员工获得追偿依据，具体损害赔偿留待后续程序确定。",
-          "localization_lesson": "美国餐饮小费池应校验参与者实际管理权限和所有权关系，防止管理人员通过岗位名称规避限制。",
-          "source_url": "https://law.justia.com/cases/federal/district-courts/FSupp2/246/220/2435328/",
-          "source_domain": "law.justia.com",
-          "source_lang": "英语",
-          "evidence_tier": "T1 一手法规/判例/官方公告"
-        },
-        {
-          "case_id": "case_e59867e0541999f2",
-          "kp_id": "reczz28kfRzRHym2",
-          "polarity": "negative",
-          "case_category": "负向-法律判例",
-          "case_title": "法国最高法院驳回ISS清洁公司以机场旅客小费抵扣工资的上诉",
-          "brand_or_entity": "ISS Propreté及法国最高法院社会庭",
-          "event_year": "2015",
-          "source_market": "丹麦",
-          "target_market": "法国",
-          "what_happened": "ISS旗下法国清洁公司从巴黎奥利机场卫生间工作人员的工资中扣除旅客给予的小费。法国最高法院认定，企业未能证明存在约定的小费处理制度或符合本案要求的保底工资安排，维持对员工有利的裁判。",
-          "business_impact": "企业上诉被驳回，承担原判确定的工资返还责任，并被判另付3000欧元诉讼费用。",
-          "localization_lesson": "法国薪资系统应默认分列固定工资与自愿小费，涉及抵扣时须核验保底工资安排及合同依据。",
-          "source_url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000031652508/",
-          "source_domain": "www.legifrance.gouv.fr",
-          "source_lang": "法语",
-          "evidence_tier": "T1 一手法规/判例/官方公告"
         }
       ],
       "rules": [
@@ -15577,21 +15577,21 @@
       "primary_url": "https://appleinsider.com/articles/20/12/02/apple-forced-to-include-charger-with-iphone-in-sao-paolo",
       "cases": [
         {
-          "case_id": "case_6840d4417dd15930",
+          "case_id": "case_0785cc96a0fad639",
           "kp_id": "reczz28kpYhFKkEx",
           "polarity": "negative",
           "case_category": "负向-法律判例",
-          "case_title": "达能依云矿泉水瓶身碳中和标签在美遭遇集体诉讼指控漂绿",
-          "brand_or_entity": "Danone / Evian",
-          "event_year": "2022",
-          "source_market": "法国",
-          "target_market": "美国 / 欧盟",
-          "what_happened": "法国达能旗下依云矿泉水在其售往美国及欧洲市场的塑料瓶包装上醒目印制碳中和宣称，引发当地消费者权益团体及欧美监管层高度审视。美国消费者据此发起集体诉讼，指控该包装宣称过度依赖碳抵消项目且未充分披露供应链真实排放与塑料瓶影响，误导公众认为产品对环境无害。",
-          "business_impact": "品牌不仅在美国深陷联邦集体诉讼与法律答辩成本，其欧洲环保包装宣称也面临严厉合规审查与口碑损耗。",
-          "localization_lesson": "法国与欧盟包装上的环保减碳标签直接照搬至美国零售市场时，必须逐一核验当地对碳抵消披露与误导宣传的司法判例尺度。",
-          "source_url": "https://www.climatecasechart.com/documents/federal-court-let-consumers-continue-with-claims-that-evian-water-was-misleadingly-marketed-as-carbon-neutral_cf67",
-          "source_domain": "www.climatecasechart.com",
-          "source_lang": "英语",
+          "case_title": "摩托罗拉Edge在法国电磁辐射检测超标被罚7500欧元",
+          "brand_or_entity": "Motorola / 法国国家频率管理局 ANFR",
+          "event_year": "2023",
+          "source_market": "美国",
+          "target_market": "法国",
+          "what_happened": "法国国家频率管理局检测发现Motorola Edge的躯干局部比吸收率超过每千克2瓦的法定上限，要求企业采取整改措施。经过软件更新，复测值降至每千克1.5瓦，监管机构同时作出行政罚款决定。",
+          "business_impact": "摩托罗拉被处以7500欧元行政罚款，并承担已上市设备的软件更新和合规整改工作。",
+          "localization_lesson": "手机进入法国前，应按当地躯干及四肢测试条件分别验证射频功率，并预留远程整改能力。",
+          "source_url": "https://www.anfr.fr/fileadmin/user_upload/CP_DAS_MOTOROLA_EDGE.pdf#page=1",
+          "source_domain": "www.anfr.fr",
+          "source_lang": "法语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
@@ -15649,40 +15649,40 @@
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
-          "case_id": "case_97fab8262be2ae1e",
+          "case_id": "case_32de34c01bc33f65",
           "kp_id": "reczz28kpYhFKkEx",
           "polarity": "positive",
           "case_category": "正向-产品成功",
-          "case_title": "Fairphone模块化手机精准契合法国维修指数跃居市场标杆",
-          "brand_or_entity": "Fairphone",
+          "case_title": "三星Galaxy S21法国版保留AKG有线耳机",
+          "brand_or_entity": "Samsung Electronics",
           "event_year": "2021",
-          "source_market": "荷兰",
-          "target_market": "法国 / 欧盟",
-          "what_happened": "法国于2021年依据AGEC反浪费法率先在零售端强制推行0至10分制电子产品可维修性指数，从拆解难易度、维修文档、备件供应与价格及软件更新等维度公开打分。荷兰手机品牌Fairphone凭借长期深耕的模块化可拆解结构，在法国新规下斩获8至9分的高分评级。",
-          "business_impact": "法国强制分级制度将Fairphone从小众环保品牌转化为官方认可的耐用标杆，显著提升了其在法国主流渠道的信任度与销量。",
-          "localization_lesson": "硬件企业若能提前在结构件模块化与备件供应链上构建优势，就能把东道国最严苛的环保新规转化为排他性护城河。",
-          "source_url": "https://repair.eu/news/the-french-repair-index-challenges-and-opportunities/",
-          "source_domain": "repair.eu",
-          "source_lang": "英语",
+          "source_market": "韩国",
+          "target_market": "法国",
+          "what_happened": "三星推出Galaxy S21时缩减随附配件，法国销售版本仍提供AKG品牌USB-C有线耳机。法国科技媒体对比当地版本与其他欧洲市场后指出，法国版售价略高，同时具备当地销售要求对应的耳机配置。",
+          "business_impact": "三星实现法国市场差异化配件交付，当地售价较部分其他欧洲市场高约10欧元。",
+          "localization_lesson": "制定欧洲统一零售价前，应逐国核对强制配件清单，并将不同版本的包装成本纳入定价。",
+          "source_url": "https://www.phonandroid.com/test-samsung-galaxy-s21.html",
+          "source_domain": "www.phonandroid.com",
+          "source_lang": "法语",
           "evidence_tier": "T2 权威媒体/具名词条学术"
         },
         {
-          "case_id": "case_60d619a7d6a3d91e",
+          "case_id": "case_3d555e059c7f2f78",
           "kp_id": "reczz28kpYhFKkEx",
           "polarity": "negative",
-          "case_category": "负向-公关灾难",
-          "case_title": "Innocent Drinks塑料瓶环保动画广告因漂绿遭禁播引发舆论危机",
-          "brand_or_entity": "Innocent Drinks",
-          "event_year": "2022",
-          "source_market": "英国",
-          "target_market": "英国 / 欧洲",
-          "what_happened": "欧洲饮品品牌Innocent Drinks推出名为小饮品大梦想的动画环保广告，试图塑造购买其果昔即可修复地球生态的绿色形象。环保行动组织随后投诉其产品高度依赖一次性塑料瓶包装，英国广告标准局ASA裁定该广告构成误导性环保宣传并予以禁播，在社媒平台引发猛烈反噬。",
-          "business_impact": "耗资推广的环保品牌战役遭监管强制下架，品牌长期经营的天然绿色人设受损并被贴上漂绿标签。",
-          "localization_lesson": "在环保意识高涨的欧洲市场，若包装材质仍依赖难降解塑料却大肆渲染环保拯救叙事，容易触发监管禁令与公众反感。",
-          "source_url": "https://www.independent.co.uk/climate-change/news/innocent-smoothies-greenwashing-advert-banned-b2020615.html",
-          "source_domain": "www.independent.co.uk",
-          "source_lang": "英语",
-          "evidence_tier": "T2 权威媒体/具名词条学术"
+          "case_category": "负向-商业受挫",
+          "case_title": "TP-Link旗下Neffos手机因法国辐射标准超限撤市召回",
+          "brand_or_entity": "TP-Link / Neffos France",
+          "event_year": "2018",
+          "source_market": "中国",
+          "target_market": "法国",
+          "what_happened": "法国国家频率管理局检测Neffos X1 TP902手机时，测得机身背面的局部比吸收率为每千克2.52瓦，超过每千克2瓦的监管上限。收到整改要求后，Neffos法国公司决定停止销售并召回已售设备。",
+          "business_impact": "企业从法国分销网络撤下该型号，并针对已在法国售出的手机启动召回程序，持续至2018年8月16日。",
+          "localization_lesson": "海外出货前应核对当地最新射频检测距离和限值，并建立可追溯至零售渠道的召回机制。",
+          "source_url": "https://www.anfr.fr/fileadmin/mediatheque/documents/Communiques_Presse/CP_TP_Link_.pdf#page=1",
+          "source_domain": "www.anfr.fr",
+          "source_lang": "法语",
+          "evidence_tier": "T1 一手法规/判例/官方公告"
         }
       ],
       "rules": [
@@ -15786,6 +15786,24 @@
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
+          "case_id": "case_e8677ae5aff73d19",
+          "kp_id": "reczz28kpYlwLOXX",
+          "polarity": "negative",
+          "case_category": "负向-公关灾难",
+          "case_title": "Aigostar智能空气炸锅向中国传输数据遭英国消费者组织曝光",
+          "brand_or_entity": "Aigostar",
+          "event_year": "2024",
+          "source_market": "中国",
+          "target_market": "英国",
+          "what_happened": "英国消费者组织Which?测试智能家电时发现，Aigostar空气炸锅配套应用在注册时询问可选的性别和出生日期，并将用户个人数据发送至中国服务器。该传输已在隐私声明中披露，仍受到公开质疑。",
+          "business_impact": "品牌被英国消费者组织公开点名，调查发布时企业未回应相关问题，未见罚款结论。",
+          "localization_lesson": "智能零售产品应减少非必要注册字段，并在首次联网前清楚解释数据出境目的和用户选择权。",
+          "source_url": "https://www.which.co.uk/policy-and-insight/article/why-is-my-air-fryer-spying-on-me-which-reveals-the-smart-devices-gathering-your-data-and-where-they-send-it-a9Fa24K6gY1c",
+          "source_domain": "www.which.co.uk",
+          "source_lang": "英语",
+          "evidence_tier": "T1 一手法规/判例/官方公告"
+        },
+        {
           "case_id": "case_52064386a3b5f18d",
           "kp_id": "reczz28kpYlwLOXX",
           "polarity": "negative",
@@ -15818,24 +15836,6 @@
           "localization_lesson": "最高等级的数字主权合规要求实现法人主体、运维人员与底层架构的三重彻底本土隔离。",
           "source_url": "https://aws.amazon.com/blogs/security/inside-a-successful-aws-european-sovereign-cloud-exercise-to-demonstrate-independent-operation/",
           "source_domain": "aws.amazon.com",
-          "source_lang": "英语",
-          "evidence_tier": "T1 一手法规/判例/官方公告"
-        },
-        {
-          "case_id": "case_3478f3fdb2eeeb77",
-          "kp_id": "reczz28kpYlwLOXX",
-          "polarity": "positive",
-          "case_category": "正向-产品成功",
-          "case_title": "TikTok斥资百亿欧元建Project Clover欧洲数据飞地",
-          "brand_or_entity": "TikTok / NCC Group",
-          "event_year": "2024",
-          "source_market": "中国",
-          "target_market": "欧洲",
-          "what_happened": "为应对欧洲数据主权质疑，TikTok承诺投入120亿欧元推进Project Clover，在爱尔兰、挪威和芬兰建设欧洲数据飞地存储1.75亿欧洲用户数据，并部署安全网关限制中国员工访问，同时引入欧洲网络安全机构NCC Group全天候独立审计。",
-          "business_impact": "构建起可核查的欧洲本地技术隔离防线，成为TikTok在欧洲市场继续运营与申诉的核心合规筹码。",
-          "localization_lesson": "面对地缘隐私审查，仅发合规声明不够，须用物理本地飞地、访问网关与欧洲第三方审计建立实证信任。",
-          "source_url": "https://newsroom.tiktok.com/en-gb/one-year-of-ncc-group-as-the-independent-security-provider-for-project-clover",
-          "source_domain": "newsroom.tiktok.com",
           "source_lang": "英语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         }
