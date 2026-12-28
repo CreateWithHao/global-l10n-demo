@@ -1,17 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-28 01:16 UTC",
+    "generated_at": "2026-12-28 06:12 UTC",
     "brand": "CreateWithHao · Global Business Expansion Pre-Flight & Strategy Engine",
     "master_db_stats": {
       "total_knowledge_points": 17474,
       "s_tier_knowledge_points": 12312,
-      "unique_canonical_cases": 184032,
-      "unique_canonical_urls": 175201,
-      "total_cases_in_local_db": 205844,
-      "crawled_4quad_cases_in_local_db": 188370,
-      "unique_commercial_brands": 119826,
-      "unique_authoritative_domains": 53717,
-      "total_executable_rules": 32248,
+      "unique_canonical_cases": 187058,
+      "unique_canonical_urls": 178157,
+      "kp_case_links": 209170,
+      "total_cases_in_local_db": 187058,
+      "real_case_rows": 209170,
+      "kps_with_non_seed_cases": 17474,
+      "kps_with_all_four_quadrants": 15320,
+      "canonical_cases_with_t1_evidence": 76611,
+      "crawled_4quad_cases_in_local_db": 191696,
+      "unique_commercial_brands": 122160,
+      "unique_authoritative_domains": 54595,
+      "total_executable_rules": 33042,
       "canonical_regions": 224,
       "canonical_languages_incl_zh": 63,
       "commercial_verticals": 12
@@ -22,7 +27,7 @@
       "flagship_cases": 324,
       "flagship_rules": 102,
       "exposure_ratio_pct": 0.31,
-      "case_exposure_ratio_pct": 0.18
+      "case_exposure_ratio_pct": 0.17
     }
   },
   "carriers": [
@@ -715,7 +720,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 1465,
-        "master_matched_cases": 16452,
+        "master_matched_cases": 16795,
         "active_work_orders": 13
       },
       "verdict": {
@@ -2604,19 +2609,19 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 6258,
-        "master_matched_cases": 67274,
+        "master_matched_cases": 68415,
         "active_work_orders": 13
       },
       "verdict": {
         "code": "BLOCK",
         "label": "BLOCK · 阻断放行",
-        "reason": "检出 6 项未解除的法定合规或封禁硬红线，直接带病上线面临行政重罚、下架或诉讼风险。",
+        "reason": "检出 7 项未解除的法定合规或封禁硬红线，直接带病上线面临行政重罚、下架或诉讼风险。",
         "trap_tag": "高危网红裸奔预警：具备强增长破局抓手，但底线红线未排雷前投流极易暴雷翻车"
       },
       "ledger": {
         "redline_card": {
-          "count": 6,
-          "headline": "命中 6 项合规阻断红线",
+          "count": 7,
+          "headline": "命中 7 项合规阻断红线",
           "benchmarks": [
             "英国Uncles Tea Hut反复销售无标签蛋糕被判处罚款",
             "食品店Babicka未以英文标示致敏原屡教不改遭牛津法院定罪罚款",
@@ -2625,13 +2630,13 @@
         },
         "friction_saver_card": {
           "friction_count": 0,
-          "cost_saver_count": 9,
-          "headline": "堵住 0 处漏斗黑洞 · 省下 9 项伪定制重做",
+          "cost_saver_count": 10,
+          "headline": "堵住 0 处漏斗黑洞 · 省下 10 项伪定制重做",
           "detail": "通过『保持全球统一』与『低成本国家配置开关』拦截过度本地化，避免多套独立代码与无效物料重制烧穿预算。"
         },
         "arbitrage_card": {
-          "count": 6,
-          "headline": "激活 6 项逆向溢价与增长杠杆",
+          "count": 5,
+          "headline": "激活 5 项逆向溢价与增长杠杆",
           "benchmarks": [
             "Marka打造适配英国窄小咖啡馆吧台的PPDS一体打标终端",
             "Tesco凭借Free From食品系列连续两年获年度零售商奖",
@@ -2650,7 +2655,7 @@
         },
         {
           "region": "美国",
-          "redlines": 5,
+          "redlines": 6,
           "frictions": 0,
           "local_rebuilds": 3,
           "arbitrage_ops": 4,
@@ -2660,8 +2665,8 @@
           "region": "沙特阿拉伯",
           "redlines": 1,
           "frictions": 0,
-          "local_rebuilds": 1,
-          "arbitrage_ops": 1,
+          "local_rebuilds": 0,
+          "arbitrage_ops": 0,
           "recommended_pace": "配置过线优先：1–3人天完成合规开关热修后即可准入"
         },
         {
@@ -3943,142 +3948,142 @@
         },
         {
           "order_id": "WO-10",
-          "kp_id": "reczz28kfZLvz5rd",
-          "rule_id": "rule_66fc4bd46a9572b6",
-          "diagnostic_track": "逆向红利",
+          "kp_id": "reczz28mVLzpWHLA",
+          "rule_id": "rule_b12e04e9c42bad0d",
+          "diagnostic_track": "致命红线",
           "severity": "Critical",
-          "triage": "当地独立设计",
-          "cost_saver_badge": "本土仪式升维 · 拉升客单与转化",
-          "role": "品牌与市场推广",
-          "rule_layer": "L3-定位与仪式重构",
+          "triage": "配置化适配",
+          "cost_saver_badge": "低成本开关即可合规 · 勿独立重写",
+          "role": "销售与支付渠道",
+          "rule_layer": "L2-支付契约与售后",
           "regions": [
-            "阿联酋",
-            "沙特阿拉伯"
+            "美国",
+            "日本"
           ],
           "biz_scenes": [
-            "电商与零售",
-            "品牌与公关"
+            "餐饮与文旅",
+            "金融与支付"
           ],
           "mechanisms": [
-            "时间观与履约弹性",
-            "神圣禁忌 vs 世俗边界"
+            "交易习惯、消费契约与互惠礼数",
+            "数字/产品UX与本地化错位"
           ],
-          "kp_summary": "国际电商团队习惯按欧美或东亚作息把秒杀排在白天或晚间黄金档，到了中东斋月却全盘失灵。当地信徒白天禁食养神，直到开斋祈祷后才真正苏醒，阿联酋媒体监测显示约四分之一网购浏览发生在凌晨两点至四点封斋饭前的深夜。",
-          "primary_url": "https://gulfnews.com/business/retail/ramadan-2026-in-uae-how-shopping-screen-time-travel-change-after-iftar-1.500409947",
-          "check_trigger": "海湾地区斋月大促排期、广告投放时段配置、促销限价审批及午夜履约客服上线前",
-          "test_step": "核查定时秒杀与推送调度是否避开日间禁食低谷并覆盖21点至凌晨4点封斋高峰；校验智能客服与物流追踪是否支持凌晨2点至4点实时响应；排查民生必需品折扣是否取得当地经济部或商务部许可并剔除低俗隐喻创意",
-          "acceptance_criteria": "至少70%以上大促预算与弹窗精准落入开斋后至封斋前夜间窗口，凌晨2点至4点客服与骑手运力零中断，全部促销价签附带监管批文且通过当地合家欢文化审查",
-          "execution_routing": "需本土品牌创意 / 空间仪式专项重制",
-          "meeting_line": "周会定调：迪拜Al Aweer果蔬批发市场涉事商户（2024）已因同类问题遭遇法律判例；建议参考 Tamara 的做法，按【当地独立设计】派单闭环，验收达标后放行。",
-          "default_status": "排期采纳",
+          "kp_summary": "美国DoorDash等外卖把小费放在下单前勾选且骑手接单前可见金额，实质沦为抢单竞价，零小费订单常遭拒单变凉；日本UberEats虽留小费入口但零小费仍正常派送，本土龙头出前馆更彻底取消了小费交互模块。",
+          "primary_url": "https://ubamaster.com/tip/",
+          "check_trigger": "外卖、即时零售或配送平台进入美国或日本市场，以及调整小费默认值、支付时机、接单展示、派单排序或配送员结算逻辑时。",
+          "test_step": "分别建立零小费、预付小费、送达后追加小费、小费扣款失败及消费者修改金额五组订单，检查结账页面、配送员接单页面、派单日志和最终到账记录。按美国具体司法辖区核对小费展示要求，在日本验证跳过打赏后能否正常提交并进入派单流程。",
+          "acceptance_criteria": "所有市场均允许消费者明确选择零小费并完成下单。日本零小费订单正常进入派单流程，美国各辖区的小费入口符合当地规定。接单页面清晰区分保证报酬与待确认小费，已收取小费的归属与用户承诺一致，全部测试订单可逐笔完成资金核对。",
+          "execution_routing": "需本地持牌支付网关 / 财税通道协同接入",
+          "meeting_line": "周会定调：Drizly（2024）已因同类问题遭遇法律判例；建议参考 Uber Eats Japan 的做法，按【配置化适配】派单闭环，验收达标后放行。",
+          "default_status": "待裁决",
           "cases": [
             {
-              "case_id": "case_5bcd8dbaab4f71a9",
-              "kp_id": "reczz28kfZLvz5rd",
+              "case_id": "case_6a59cb9b6c6358d2",
+              "kp_id": "reczz28mVLzpWHLA",
               "polarity": "negative",
               "case_category": "负向-法律判例",
-              "case_title": "迪拜Al Aweer批发商户因斋月擅自涨价遭重罚",
-              "brand_or_entity": "迪拜Al Aweer果蔬批发市场涉事商户",
+              "case_title": "Drizly未确保酒类配送小费交付骑手赔偿400万美元",
+              "brand_or_entity": "Drizly",
               "event_year": "2024",
-              "source_market": "阿联酋",
-              "target_market": "阿联酋",
-              "what_happened": "阿联酋经济部将实时价格监测系统接入主流零售与批发渠道，在斋月初期采购高峰期间，迪拜Al Aweer市场多家果蔬批发商户因未经许可对番茄、洋葱等高频斋月食材擅自大幅提价，被监管执法人员现场查处并开出罚单。",
-              "business_impact": "涉事批发摊位与商号被处以五千至十万阿联酋迪拉姆行政罚款，且高频实时比价机制压缩了商家借旺季随意调价的空间。",
-              "localization_lesson": "阿联酋政府在斋月对民生食材实施联网实时价格监控，生鲜零售与供应链商户须提前报备调价且严守限价清单。",
-              "source_url": "https://gulfnews.com/uae/government/two-fruit-and-vegetable-outlets-to-be-fined-for-raising-prices-during-ramadan-1.1052937",
-              "source_domain": "gulfnews.com",
-              "source_lang": "英语",
-              "evidence_tier": "T2 权威媒体/具名词条学术"
-            },
-            {
-              "case_id": "case_62ab66b885e67c97",
-              "kp_id": "reczz28kfZLvz5rd",
-              "polarity": "positive",
-              "case_category": "正向-产品成功",
-              "case_title": "中东先享后付平台Tamara在斋月夜间大促期实现半数以上交易额跃升",
-              "brand_or_entity": "Tamara",
-              "event_year": "2024",
-              "source_market": "沙特阿拉伯",
-              "target_market": "沙特阿拉伯 阿联酋",
-              "what_happened": "沙特金融科技平台Tamara深度嵌入阿联酋与沙特电商平台夜间结账链路，在斋月开斋节备货季为消费电子、家居装饰与节庆服饰提供免息分期支付方案，契合当地用户在凌晨集中为家庭采买大额礼品的资金周转习惯，避免合规分期摩擦。",
-              "business_impact": "斋月初期先享后付交易量常规跃升50%至60%，显著抬高合作电商在深夜购物黄金档的客单价与结账完成率。",
-              "localization_lesson": "节庆消费峰值往往伴随大额集中采买压力，在本地最活跃的深夜结账窗口配套合规免息分期能直接放大GMV。",
-              "source_url": "https://tamara.co/en-ae/blog-post/the-ramadan-2026-playbook-turn-business-insights-into-revenue",
-              "source_domain": "tamara.co",
-              "source_lang": "英语",
-              "evidence_tier": "T2 权威媒体/具名词条学术"
-            },
-            {
-              "case_id": "case_f5cd9efdf3390a52",
-              "kp_id": "reczz28kfZLvz5rd",
-              "polarity": "positive",
-              "case_category": "正向-营销成功",
-              "case_title": "家乐福围绕开斋与封斋餐食推广即时配送",
-              "brand_or_entity": "Carrefour",
-              "event_year": "2023",
-              "source_market": "法国",
-              "target_market": "阿联酋, 沙特阿拉伯",
-              "what_happened": "家乐福针对阿联酋和沙特消费者在斋月准备开斋饭与封斋饭的购物需求，在TikTok开展为期五天的赞助话题挑战，通过餐食场景展示线上杂货采购、丰富商品选择及快速配送能力。",
-              "business_impact": "TikTok公布的品牌提升研究显示，阿联酋购买意向提升20%，沙特提升17%。",
-              "localization_lesson": "围绕当地家庭备餐和夜间补货场景设计广告，并分别测量各市场购买意向与实际成交。",
-              "source_url": "https://ads.tiktok.com/business/library/carrefour.pdf#page=1",
-              "source_domain": "ads.tiktok.com",
+              "source_market": "美国",
+              "target_market": "美国",
+              "what_happened": "纽约州总检察长调查发现，酒类配送平台Drizly向消费者暗示小费将直接交给配送员，实际却将相关款项转给酒类商店经营者自行分配，且没有建立确保配送员实际收到小费的核验机制。",
+              "business_impact": "Drizly同意支付400万美元赔偿，涉及纽约州2453家商店的8300余名配送人员。",
+              "localization_lesson": "平台承诺小费归属时，应贯通商户结算与配送员到账记录，逐笔验证最终收款人。",
+              "source_url": "https://ag.ny.gov/press-release/2024/attorney-general-james-recovers-4-million-drizly-former-delivery-workers",
+              "source_domain": "ag.ny.gov",
               "source_lang": "英语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_aa7c884b294f9646",
-              "kp_id": "reczz28kfZLvz5rd",
-              "polarity": "negative",
-              "case_category": "负向-公关灾难",
-              "case_title": "乳企Juhayna因斋月广告低俗隐喻遭监管停播并引众怒",
-              "brand_or_entity": "Juhayna（儒海纳乳业）",
-              "event_year": "2016",
-              "source_market": "埃及",
-              "target_market": "埃及",
-              "what_happened": "中东知名乳制品品牌Juhayna在2016年斋月黄金档投放电视广告，安排婴儿使用成人声线并带有暧昧暗示台词以制造话题。广告播出后迅速激怒观看斋月合家欢节目的阿拉伯家庭观众，社交平台投诉刷屏并涌向消费保护监管机构。",
-              "business_impact": "消费者保护局正式下令禁播该支广告，品牌被迫紧急撤档止损，前期高昂的斋月黄金时段制作与买量投入付诸东流。",
-              "localization_lesson": "斋月晚间是中东合家团聚与精神净化的敏感场域，任何越界的成人隐喻或恶搞创意都会迅速招致家庭抵制与禁播。",
-              "source_url": "https://thinkmarketingmagazine.com/from-2016-to-2025-10-ramadan-campaigns-that-sparked-backlash-and-what-to-learn/",
-              "source_domain": "thinkmarketingmagazine.com",
-              "source_lang": "英语",
-              "evidence_tier": "T2 权威媒体/具名词条学术"
+              "case_id": "case_5071e9d4aaf28bff",
+              "kp_id": "reczz28mVLzpWHLA",
+              "polarity": "positive",
+              "case_category": "正向-产品成功",
+              "case_title": "Uber Eats日本保留配送完成后的自愿打赏入口",
+              "brand_or_entity": "Uber Eats Japan",
+              "event_year": "2026",
+              "source_market": "美国",
+              "target_market": "日本",
+              "what_happened": "Uber日本官方帮助页面明确说明，Uber Eats消费者可以在配送结束后通过应用自愿支付小费。平台将这项功能作为表达感谢的方式，消费者能够在实际体验配送服务后再决定是否支付。",
+              "business_impact": "日本用户可以在服务完成后自主追加费用，平台保留了配送员获取额外收入的渠道。",
+              "localization_lesson": "进入缺少日常小费习惯的市场时，应提供可跳过的事后打赏入口并明确其自愿性质。",
+              "source_url": "https://www.uber.com/jp/ja/ride/how-it-works/tips/",
+              "source_domain": "www.uber.com",
+              "source_lang": "日语",
+              "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_7bf4429b265496a6",
-              "kp_id": "reczz28kfZLvz5rd",
-              "polarity": "negative",
-              "case_category": "负向-商业受挫",
-              "case_title": "阿联酋商超及食品进口商因斋月违规涨价被强制退赔停业",
-              "brand_or_entity": "阿联酋经济部及受罚大型商超与食品进口商",
-              "event_year": "2024",
-              "source_market": "阿联酋",
-              "target_market": "阿联酋",
-              "what_happened": "在阿联酋斋月消费高峰期间，部分大型超市运营商和食品进口商未取得经济部事先审批，便对食用油、禽肉、大米及食糖等受管控基础食品上调售价，试图以涨价对冲夜间补货与备货成本，结果在专项价格核查中被连续查获。",
-              "business_impact": "涉事零售与进口企业累计收到数百张一万至二十万迪拉姆不等的罚单，重大重犯者遭责令向顾客退赔差价并被暂扣营业执照。",
-              "localization_lesson": "中东斋月供应链成本上涨不能直接转嫁给基础民生单品，零售商须用高毛利礼盒和非限价品对冲刚需品微利。",
-              "source_url": "https://middle-east-online.com/en/uae-fines-food-traders-supermarkets-unjustified-price-rises",
-              "source_domain": "middle-east-online.com",
-              "source_lang": "英语",
-              "evidence_tier": "T2 权威媒体/具名词条学术"
-            },
-            {
-              "case_id": "case_960bc085f67f806d",
-              "kp_id": "reczz28kfZLvz5rd",
+              "case_id": "case_989cb0dd5c243c6f",
+              "kp_id": "reczz28mVLzpWHLA",
               "polarity": "positive",
               "case_category": "正向-营销成功",
-              "case_title": "丝芙兰借夜间礼拜后推送与斋月限定礼盒深耕海湾礼赠市场",
-              "brand_or_entity": "Sephora（丝芙兰）",
+              "case_title": "达美乐向支付配送小费的美国顾客发放复购券",
+              "brand_or_entity": "Domino’s Pizza",
               "event_year": "2024",
-              "source_market": "法国",
-              "target_market": "阿联酋 沙特阿拉伯",
-              "what_happened": "丝芙兰在中东斋月期间顺应家庭互访和节前送礼习俗，在移动端推出应用专享斋月美妆礼盒并联合本地美妆达人做内容种草，避开日间低谷与晚间礼拜时段，将弹窗通知和社媒再营销精确投放在夜间礼拜结束后的活跃窗口，并配套深夜加急达。",
-              "business_impact": "精准承接斋月至开斋节期间爆发的礼赠与悦己消费，与日间泛投相比显著拉升夜间温用户复购投资回报率。",
-              "localization_lesson": "中东斋月营销需避开日间禁食低谷与夜间礼拜空档，用礼赠产品与深夜达履约配合祈祷后的高频刷屏时间。",
-              "source_url": "https://www.appsflyer.com/blog/measurement-analytics/ramadan-2026-gulf-strategy/",
-              "source_domain": "www.appsflyer.com",
+              "source_market": "美国",
+              "target_market": "美国",
+              "what_happened": "达美乐在美国推出You Tip, We Tip促销活动。消费者通过线上渠道订购配送披萨并向配送员支付至少3美元小费，即可获得一张3美元优惠券，用于下一周的线上配送订单。",
+              "business_impact": "活动将3美元打赏门槛与等额复购优惠直接关联，并设置下一周的优惠券使用窗口。",
+              "localization_lesson": "在小费习惯成熟的市场，可通过品牌承担的复购优惠鼓励打赏，同时保留消费者选择权。",
+              "source_url": "https://media.dominos.com/stories/you-tip-we-tip-story/",
+              "source_domain": "media.dominos.com",
               "source_lang": "英语",
-              "evidence_tier": "T2 权威媒体/具名词条学术"
+              "evidence_tier": "T1 一手法规/判例/官方公告"
+            },
+            {
+              "case_id": "case_52576645c238c96e",
+              "kp_id": "reczz28mVLzpWHLA",
+              "polarity": "negative",
+              "case_category": "负向-商业受挫",
+              "case_title": "纽约外卖平台后移小费入口导致配送员小费收入大幅下降",
+              "brand_or_entity": "DoorDash与Uber Eats纽约配送业务",
+              "event_year": "2023",
+              "source_market": "美国",
+              "target_market": "美国",
+              "what_happened": "纽约市消费者和劳工保护局调查发现，2023年12月最低配送报酬规定开始执行时，DoorDash和Uber Eats调整小费交互，将原有结账阶段的小费选择后移。两家平台配送员的平均每单小费随即大幅下降。",
+              "business_impact": "两平台平均每单小费从3.66美元降至0.93美元，市政府后续估算累计损失超过5.5亿美元。",
+              "localization_lesson": "调整小费入口前应开展对照测试，持续监测打赏率、每单收入及当地监管要求。",
+              "source_url": "https://www.nyc.gov/site/dca/news/005-26/dcwp-report-shows-uber-doordash-drove-550-million-delivery-worker-pay-losses",
+              "source_domain": "www.nyc.gov",
+              "source_lang": "英语",
+              "evidence_tier": "T1 一手法规/判例/官方公告"
+            },
+            {
+              "case_id": "case_2c3c8d98387524f5",
+              "kp_id": "reczz28mVLzpWHLA",
+              "polarity": "positive",
+              "case_category": "正向-营销成功",
+              "case_title": "亚马逊在日本连续三年推出平台出资的配送员感谢活动",
+              "brand_or_entity": "Amazon Japan",
+              "event_year": "2026",
+              "source_market": "美国",
+              "target_market": "日本",
+              "what_happened": "亚马逊于2024年首次在美国以外的日本市场推出配送员感谢活动。消费者通过Alexa或购物应用表达感谢，无需自行支付小费，由亚马逊向符合条件的配送伙伴支付每次500日元的奖励，活动随后连续举办三年。",
+              "business_impact": "日本活动延续至第三年，2026年设置50万次感谢奖励额度，全球累计感谢次数超过5100万次。",
+              "localization_lesson": "在缺少日常小费习惯的市场，将消费者付费动作改为免费表达感谢，由平台承担限额奖励并明确资金来源。",
+              "source_url": "https://press.aboutamazon.com/jp/news/operations/2026/11/amazon-launches-thank-my-drivers-campaign",
+              "source_domain": "press.aboutamazon.com",
+              "source_lang": "日语",
+              "evidence_tier": "T1 一手法规/判例/官方公告"
+            },
+            {
+              "case_id": "case_630e841d7d9e2672",
+              "kp_id": "reczz28mVLzpWHLA",
+              "polarity": "positive",
+              "case_category": "正向-产品成功",
+              "case_title": "Lyft按订单金额调整小费档位使高价行程小费提高近13%",
+              "brand_or_entity": "Lyft",
+              "event_year": "2017",
+              "source_market": "美国",
+              "target_market": "美国",
+              "what_happened": "美国网约车平台Lyft根据乘客反馈重新设计小费选择界面，对超过25美元的行程，将原有1美元、2美元和5美元建议档位调整为2美元、5美元和10美元，同时继续允许乘客自主填写其他金额。",
+              "business_impact": "初步测试显示，超过25美元行程的司机平均小费收入提高近13%。",
+              "localization_lesson": "根据当地客单价及支付习惯校准建议小费档位，保留自定义金额，并通过分组试验验证实际收入变化。",
+              "source_url": "https://www.lyft.com/hub/posts/highertips",
+              "source_domain": "www.lyft.com",
+              "source_lang": "英语",
+              "evidence_tier": "T1 一手法规/判例/官方公告"
             }
           ]
         },
@@ -4500,7 +4505,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 1995,
-        "master_matched_cases": 21996,
+        "master_matched_cases": 22413,
         "active_work_orders": 13
       },
       "verdict": {
@@ -6387,7 +6392,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 4469,
-        "master_matched_cases": 47860,
+        "master_matched_cases": 48775,
         "active_work_orders": 13
       },
       "verdict": {
@@ -8282,7 +8287,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 2487,
-        "master_matched_cases": 27315,
+        "master_matched_cases": 27778,
         "active_work_orders": 13
       },
       "verdict": {
@@ -10151,59 +10156,59 @@
   "region_vertical_counts": {
     "马来西亚": {
       "kps": 237,
-      "cases": 2556
+      "cases": 2644
     },
     "沙特阿拉伯": {
       "kps": 485,
-      "cases": 5498
+      "cases": 5581
     },
     "瑞典": {
       "kps": 329,
-      "cases": 3743
+      "cases": 3816
     },
     "澳大利亚": {
       "kps": 612,
-      "cases": 7144
+      "cases": 7278
     },
     "中国": {
       "kps": 2264,
-      "cases": 26661
+      "cases": 27057
     },
     "美国": {
       "kps": 6946,
-      "cases": 82715
+      "cases": 83823
     },
     "法国": {
       "kps": 1441,
-      "cases": 16791
+      "cases": 17137
     },
     "德国": {
       "kps": 1807,
-      "cases": 21552
+      "cases": 21851
     },
     "印度尼西亚": {
       "kps": 370,
-      "cases": 4258
+      "cases": 4348
     },
     "埃及": {
       "kps": 146,
-      "cases": 1621
+      "cases": 1651
     },
     "利比亚": {
       "kps": 3,
-      "cases": 25
+      "cases": 30
     },
     "尼泊尔": {
       "kps": 36,
-      "cases": 379
+      "cases": 386
     },
     "埃塞俄比亚": {
       "kps": 35,
-      "cases": 389
+      "cases": 391
     },
     "苏丹": {
       "kps": 2,
-      "cases": 17
+      "cases": 19
     },
     "密克罗尼西亚": {
       "kps": 1,
@@ -10211,35 +10216,35 @@
     },
     "日本": {
       "kps": 2573,
-      "cases": 29934
+      "cases": 30449
     },
     "尼日利亚": {
       "kps": 109,
-      "cases": 1280
+      "cases": 1294
     },
     "英国": {
       "kps": 2611,
-      "cases": 31149
+      "cases": 31589
     },
     "俄罗斯": {
       "kps": 160,
-      "cases": 1830
+      "cases": 1863
     },
     "萨摩亚": {
       "kps": 21,
-      "cases": 197
+      "cases": 204
     },
     "新西兰": {
       "kps": 160,
-      "cases": 1613
+      "cases": 1676
     },
     "丹麦": {
       "kps": 159,
-      "cases": 1703
+      "cases": 1761
     },
     "巴拿马": {
       "kps": 13,
-      "cases": 121
+      "cases": 124
     },
     "波多黎各": {
       "kps": 5,
@@ -10247,7 +10252,7 @@
     },
     "哥伦比亚": {
       "kps": 89,
-      "cases": 988
+      "cases": 994
     },
     "奥斯曼帝国": {
       "kps": 1,
@@ -10255,7 +10260,7 @@
     },
     "瑞士": {
       "kps": 292,
-      "cases": 3332
+      "cases": 3402
     },
     "俄罗斯帝国": {
       "kps": 1,
@@ -10267,71 +10272,71 @@
     },
     "以色列": {
       "kps": 130,
-      "cases": 1459
+      "cases": 1480
     },
     "巴勒斯坦": {
       "kps": 15,
-      "cases": 134
+      "cases": 141
     },
     "韩国": {
       "kps": 967,
-      "cases": 11224
+      "cases": 11428
     },
     "南非": {
       "kps": 118,
-      "cases": 1364
+      "cases": 1407
     },
     "芬兰": {
       "kps": 104,
-      "cases": 1125
+      "cases": 1166
     },
     "挪威": {
       "kps": 150,
-      "cases": 1653
+      "cases": 1698
     },
     "葡萄牙": {
       "kps": 119,
-      "cases": 1313
+      "cases": 1345
     },
     "北爱尔兰": {
       "kps": 6,
-      "cases": 54
+      "cases": 60
     },
     "印度": {
       "kps": 756,
-      "cases": 8866
+      "cases": 8998
     },
     "巴基斯坦": {
       "kps": 64,
-      "cases": 660
+      "cases": 673
     },
     "墨西哥": {
       "kps": 401,
-      "cases": 4654
+      "cases": 4686
     },
     "约旦": {
       "kps": 37,
-      "cases": 374
+      "cases": 383
     },
     "黎巴嫩": {
       "kps": 32,
-      "cases": 331
+      "cases": 337
     },
     "叙利亚": {
       "kps": 23,
-      "cases": 211
+      "cases": 210
     },
     "伊拉克": {
       "kps": 28,
-      "cases": 286
+      "cases": 287
     },
     "孟加拉国": {
       "kps": 55,
-      "cases": 563
+      "cases": 587
     },
     "加拿大": {
       "kps": 376,
-      "cases": 4227
+      "cases": 4313
     },
     "格陵兰": {
       "kps": 6,
@@ -10339,39 +10344,39 @@
     },
     "尼日尔": {
       "kps": 5,
-      "cases": 43
+      "cases": 47
     },
     "土耳其": {
       "kps": 156,
-      "cases": 1728
+      "cases": 1778
     },
     "泰国": {
       "kps": 249,
-      "cases": 2921
+      "cases": 2974
     },
     "菲律宾": {
       "kps": 122,
-      "cases": 1415
+      "cases": 1432
     },
     "比利时": {
       "kps": 161,
-      "cases": 1791
+      "cases": 1841
     },
     "阿尔及利亚": {
       "kps": 23,
-      "cases": 215
+      "cases": 218
     },
     "科特迪瓦": {
       "kps": 23,
-      "cases": 262
+      "cases": 264
     },
     "伊朗": {
       "kps": 74,
-      "cases": 747
+      "cases": 767
     },
     "摩洛哥": {
       "kps": 85,
-      "cases": 933
+      "cases": 940
     },
     "东帝汶": {
       "kps": 2,
@@ -10379,23 +10384,23 @@
     },
     "意大利": {
       "kps": 531,
-      "cases": 6094
+      "cases": 6227
     },
     "西班牙": {
       "kps": 526,
-      "cases": 6049
+      "cases": 6159
     },
     "缅甸": {
       "kps": 22,
-      "cases": 235
+      "cases": 234
     },
     "古巴": {
       "kps": 21,
-      "cases": 209
+      "cases": 211
     },
     "保加利亚": {
       "kps": 20,
-      "cases": 190
+      "cases": 201
     },
     "塞拉利昂": {
       "kps": 2,
@@ -10403,55 +10408,55 @@
     },
     "新加坡": {
       "kps": 296,
-      "cases": 3614
+      "cases": 3633
     },
     "中国台湾": {
       "kps": 105,
-      "cases": 1140
+      "cases": 1177
     },
     "阿联酋": {
       "kps": 456,
-      "cases": 5264
+      "cases": 5353
     },
     "爱尔兰": {
       "kps": 150,
-      "cases": 1716
+      "cases": 1747
     },
     "肯尼亚": {
       "kps": 84,
-      "cases": 1040
+      "cases": 1058
     },
     "奥地利": {
       "kps": 128,
-      "cases": 1392
+      "cases": 1431
     },
     "波兰": {
       "kps": 127,
-      "cases": 1497
+      "cases": 1514
     },
     "荷兰": {
       "kps": 365,
-      "cases": 4144
+      "cases": 4200
     },
     "立陶宛": {
       "kps": 16,
-      "cases": 162
+      "cases": 172
     },
     "阿根廷": {
       "kps": 155,
-      "cases": 1860
+      "cases": 1877
     },
     "苏格兰": {
       "kps": 14,
-      "cases": 138
+      "cases": 141
     },
     "赞比亚": {
       "kps": 7,
-      "cases": 75
+      "cases": 77
     },
     "吉尔吉斯斯坦": {
       "kps": 13,
-      "cases": 109
+      "cases": 114
     },
     "斐济": {
       "kps": 15,
@@ -10459,7 +10464,7 @@
     },
     "乌克兰": {
       "kps": 53,
-      "cases": 541
+      "cases": 566
     },
     "老挝": {
       "kps": 15,
@@ -10467,11 +10472,11 @@
     },
     "布隆迪": {
       "kps": 2,
-      "cases": 20
+      "cases": 19
     },
     "卢旺达": {
       "kps": 13,
-      "cases": 154
+      "cases": 159
     },
     "冈比亚": {
       "kps": 3,
@@ -10479,15 +10484,15 @@
     },
     "卢森堡": {
       "kps": 15,
-      "cases": 170
+      "cases": 174
     },
     "佛得角": {
       "kps": 7,
-      "cases": 61
+      "cases": 65
     },
     "梵蒂冈": {
       "kps": 6,
-      "cases": 48
+      "cases": 53
     },
     "克罗地亚": {
       "kps": 21,
@@ -10495,19 +10500,19 @@
     },
     "塞内加尔": {
       "kps": 24,
-      "cases": 264
+      "cases": 268
     },
     "罗马尼亚": {
       "kps": 21,
-      "cases": 232
+      "cases": 231
     },
     "希腊": {
       "kps": 70,
-      "cases": 789
+      "cases": 797
     },
     "欧盟": {
       "kps": 910,
-      "cases": 12275
+      "cases": 12362
     },
     "文莱": {
       "kps": 7,
@@ -10519,7 +10524,7 @@
     },
     "阿曼": {
       "kps": 18,
-      "cases": 194
+      "cases": 196
     },
     "根西岛": {
       "kps": 1,
@@ -10527,7 +10532,7 @@
     },
     "厄瓜多尔": {
       "kps": 14,
-      "cases": 151
+      "cases": 155
     },
     "加纳": {
       "kps": 47,
@@ -10535,11 +10540,11 @@
     },
     "北美": {
       "kps": 3,
-      "cases": 31
+      "cases": 35
     },
     "巴西": {
       "kps": 474,
-      "cases": 5742
+      "cases": 5804
     },
     "贝宁": {
       "kps": 9,
@@ -10547,11 +10552,11 @@
     },
     "特立尼达和多巴哥": {
       "kps": 8,
-      "cases": 57
+      "cases": 63
     },
     "中国香港": {
       "kps": 104,
-      "cases": 1188
+      "cases": 1192
     },
     "英格兰": {
       "kps": 26,
@@ -10559,7 +10564,7 @@
     },
     "阿富汗": {
       "kps": 22,
-      "cases": 211
+      "cases": 218
     },
     "南斯拉夫": {
       "kps": 2,
@@ -10567,15 +10572,15 @@
     },
     "欧洲": {
       "kps": 331,
-      "cases": 3804
+      "cases": 3898
     },
     "卡塔尔": {
       "kps": 66,
-      "cases": 756
+      "cases": 767
     },
     "越南": {
       "kps": 173,
-      "cases": 1996
+      "cases": 2020
     },
     "百慕大": {
       "kps": 1,
@@ -10583,11 +10588,11 @@
     },
     "苏联": {
       "kps": 5,
-      "cases": 34
+      "cases": 41
     },
     "格鲁吉亚": {
       "kps": 13,
-      "cases": 153
+      "cases": 158
     },
     "圣文森特和格林纳丁斯": {
       "kps": 1,
@@ -10599,19 +10604,19 @@
     },
     "冰岛": {
       "kps": 33,
-      "cases": 320
+      "cases": 332
     },
     "索马里": {
       "kps": 14,
-      "cases": 126
+      "cases": 131
     },
     "乌干达": {
       "kps": 16,
-      "cases": 187
+      "cases": 192
     },
     "坦桑尼亚": {
       "kps": 21,
-      "cases": 230
+      "cases": 233
     },
     "巴拉圭": {
       "kps": 7,
@@ -10619,7 +10624,7 @@
     },
     "牙买加": {
       "kps": 17,
-      "cases": 146
+      "cases": 160
     },
     "尼加拉瓜": {
       "kps": 1,
@@ -10627,7 +10632,7 @@
     },
     "玻利维亚": {
       "kps": 9,
-      "cases": 79
+      "cases": 81
     },
     "柬埔寨": {
       "kps": 19,
@@ -10643,27 +10648,27 @@
     },
     "捷克": {
       "kps": 60,
-      "cases": 698
+      "cases": 699
     },
     "智利": {
       "kps": 75,
-      "cases": 866
+      "cases": 887
     },
     "秘鲁": {
       "kps": 54,
-      "cases": 593
+      "cases": 612
     },
     "匈牙利": {
       "kps": 60,
-      "cases": 739
+      "cases": 750
     },
     "全球": {
       "kps": 706,
-      "cases": 8318
+      "cases": 8400
     },
     "危地马拉": {
       "kps": 12,
-      "cases": 116
+      "cases": 123
     },
     "布基纳法索": {
       "kps": 5,
@@ -10687,11 +10692,11 @@
     },
     "阿尔巴尼亚": {
       "kps": 8,
-      "cases": 81
+      "cases": 86
     },
     "马尔代夫": {
       "kps": 7,
-      "cases": 69
+      "cases": 68
     },
     "津巴布韦": {
       "kps": 7,
@@ -10703,11 +10708,11 @@
     },
     "斯里兰卡": {
       "kps": 31,
-      "cases": 325
+      "cases": 336
     },
     "蒙古": {
       "kps": 14,
-      "cases": 121
+      "cases": 128
     },
     "中国澳门": {
       "kps": 4,
@@ -10715,7 +10720,7 @@
     },
     "加蓬": {
       "kps": 4,
-      "cases": 35
+      "cases": 40
     },
     "南苏丹": {
       "kps": 2,
@@ -10727,7 +10732,7 @@
     },
     "刚果（金）": {
       "kps": 12,
-      "cases": 123
+      "cases": 128
     },
     "爱沙尼亚": {
       "kps": 29,
@@ -10735,31 +10740,31 @@
     },
     "拉脱维亚": {
       "kps": 13,
-      "cases": 151
+      "cases": 157
     },
     "海地": {
       "kps": 10,
-      "cases": 93
+      "cases": 96
     },
     "塞尔维亚": {
       "kps": 28,
-      "cases": 311
+      "cases": 321
     },
     "科索沃": {
       "kps": 3,
-      "cases": 23
+      "cases": 29
     },
     "吉布提": {
       "kps": 3,
-      "cases": 32
+      "cases": 34
     },
     "塔吉克斯坦": {
       "kps": 12,
-      "cases": 115
+      "cases": 119
     },
     "巴林": {
       "kps": 21,
-      "cases": 213
+      "cases": 215
     },
     "魁北克": {
       "kps": 3,
@@ -10767,7 +10772,7 @@
     },
     "阿塞拜疆": {
       "kps": 25,
-      "cases": 271
+      "cases": 275
     },
     "亚美尼亚": {
       "kps": 6,
@@ -10775,7 +10780,7 @@
     },
     "哈萨克斯坦": {
       "kps": 44,
-      "cases": 522
+      "cases": 532
     },
     "博茨瓦纳": {
       "kps": 6,
@@ -10783,7 +10788,7 @@
     },
     "委内瑞拉": {
       "kps": 11,
-      "cases": 92
+      "cases": 94
     },
     "泽西岛": {
       "kps": 2,
@@ -10799,7 +10804,7 @@
     },
     "所罗门群岛": {
       "kps": 4,
-      "cases": 49
+      "cases": 48
     },
     "马绍尔群岛": {
       "kps": 1,
@@ -10807,11 +10812,11 @@
     },
     "中东": {
       "kps": 32,
-      "cases": 355
+      "cases": 364
     },
     "安道尔": {
       "kps": 1,
-      "cases": 4
+      "cases": 8
     },
     "威尔士": {
       "kps": 11,
@@ -10831,15 +10836,15 @@
     },
     "瓦努阿图": {
       "kps": 5,
-      "cases": 59
+      "cases": 58
     },
     "纽埃": {
       "kps": 2,
-      "cases": 24
+      "cases": 23
     },
     "乌兹别克斯坦": {
       "kps": 32,
-      "cases": 384
+      "cases": 386
     },
     "东南亚": {
       "kps": 10,
@@ -10851,7 +10856,7 @@
     },
     "基里巴斯": {
       "kps": 2,
-      "cases": 20
+      "cases": 19
     },
     "马达加斯加": {
       "kps": 4,
@@ -10883,7 +10888,7 @@
     },
     "汤加": {
       "kps": 9,
-      "cases": 89
+      "cases": 90
     },
     "法属波利尼西亚": {
       "kps": 2,
@@ -10891,11 +10896,11 @@
     },
     "斯洛文尼亚": {
       "kps": 5,
-      "cases": 52
+      "cases": 57
     },
     "波黑": {
       "kps": 7,
-      "cases": 54
+      "cases": 60
     },
     "摩尔多瓦": {
       "kps": 1,
@@ -10919,7 +10924,7 @@
     },
     "纳米比亚": {
       "kps": 4,
-      "cases": 33
+      "cases": 35
     },
     "马约特": {
       "kps": 2,
@@ -10935,11 +10940,11 @@
     },
     "赤道几内亚": {
       "kps": 2,
-      "cases": 16
+      "cases": 17
     },
     "塞浦路斯": {
       "kps": 11,
-      "cases": 119
+      "cases": 118
     },
     "圣皮埃尔和密克隆": {
       "kps": 1,
@@ -10947,7 +10952,7 @@
     },
     "厄立特里亚": {
       "kps": 1,
-      "cases": 6
+      "cases": 5
     },
     "利比里亚": {
       "kps": 2,
@@ -10959,7 +10964,7 @@
     },
     "马耳他": {
       "kps": 6,
-      "cases": 57
+      "cases": 72
     },
     "查戈斯群岛": {
       "kps": 1,
@@ -10967,7 +10972,7 @@
     },
     "西非": {
       "kps": 3,
-      "cases": 26
+      "cases": 36
     },
     "美属维尔京群岛": {
       "kps": 1,
@@ -10979,19 +10984,19 @@
     },
     "哥斯达黎加": {
       "kps": 12,
-      "cases": 136
+      "cases": 140
     },
     "多米尼加": {
       "kps": 5,
-      "cases": 49
+      "cases": 50
     },
     "北马其顿": {
       "kps": 5,
-      "cases": 46
+      "cases": 49
     },
     "乌拉圭": {
       "kps": 21,
-      "cases": 245
+      "cases": 247
     },
     "巴哈马": {
       "kps": 1,
@@ -11011,7 +11016,7 @@
     },
     "北欧": {
       "kps": 7,
-      "cases": 81
+      "cases": 86
     },
     "斯洛伐克": {
       "kps": 13,
@@ -11043,7 +11048,7 @@
     },
     "拉美": {
       "kps": 4,
-      "cases": 46
+      "cases": 51
     }
   },
   "items": [
@@ -14309,162 +14314,6 @@
           "acceptance_criteria": "无信用卡用户可通过合规分期渠道完成高客单价下单，Pix定价仅允许折扣不可加价，术语禁用未经央行允许的误导命名。",
           "triage_default": "配置化适配",
           "severity": "Critical"
-        }
-      ]
-    },
-    {
-      "kp_id": "reczz28kfZLvz5rd",
-      "summary": "国际电商团队习惯按欧美或东亚作息把秒杀排在白天或晚间黄金档，到了中东斋月却全盘失灵。当地信徒白天禁食养神，直到开斋祈祷后才真正苏醒，阿联酋媒体监测显示约四分之一网购浏览发生在凌晨两点至四点封斋饭前的深夜。",
-      "tier": "S 标杆必知",
-      "impact_score": 100,
-      "theme": "F 节日与婚丧",
-      "regions": [
-        "阿联酋",
-        "沙特阿拉伯"
-      ],
-      "biz_scenes": [
-        "电商与零售",
-        "品牌与公关"
-      ],
-      "mechanisms": [
-        "时间观与履约弹性",
-        "神圣禁忌 vs 世俗边界"
-      ],
-      "source_lang": "英语",
-      "evidence_tier": "T2 权威媒体/具名词条学术",
-      "primary_url": "https://gulfnews.com/business/retail/ramadan-2026-in-uae-how-shopping-screen-time-travel-change-after-iftar-1.500409947",
-      "cases": [
-        {
-          "case_id": "case_5bcd8dbaab4f71a9",
-          "kp_id": "reczz28kfZLvz5rd",
-          "polarity": "negative",
-          "case_category": "负向-法律判例",
-          "case_title": "迪拜Al Aweer批发商户因斋月擅自涨价遭重罚",
-          "brand_or_entity": "迪拜Al Aweer果蔬批发市场涉事商户",
-          "event_year": "2024",
-          "source_market": "阿联酋",
-          "target_market": "阿联酋",
-          "what_happened": "阿联酋经济部将实时价格监测系统接入主流零售与批发渠道，在斋月初期采购高峰期间，迪拜Al Aweer市场多家果蔬批发商户因未经许可对番茄、洋葱等高频斋月食材擅自大幅提价，被监管执法人员现场查处并开出罚单。",
-          "business_impact": "涉事批发摊位与商号被处以五千至十万阿联酋迪拉姆行政罚款，且高频实时比价机制压缩了商家借旺季随意调价的空间。",
-          "localization_lesson": "阿联酋政府在斋月对民生食材实施联网实时价格监控，生鲜零售与供应链商户须提前报备调价且严守限价清单。",
-          "source_url": "https://gulfnews.com/uae/government/two-fruit-and-vegetable-outlets-to-be-fined-for-raising-prices-during-ramadan-1.1052937",
-          "source_domain": "gulfnews.com",
-          "source_lang": "英语",
-          "evidence_tier": "T2 权威媒体/具名词条学术"
-        },
-        {
-          "case_id": "case_62ab66b885e67c97",
-          "kp_id": "reczz28kfZLvz5rd",
-          "polarity": "positive",
-          "case_category": "正向-产品成功",
-          "case_title": "中东先享后付平台Tamara在斋月夜间大促期实现半数以上交易额跃升",
-          "brand_or_entity": "Tamara",
-          "event_year": "2024",
-          "source_market": "沙特阿拉伯",
-          "target_market": "沙特阿拉伯 阿联酋",
-          "what_happened": "沙特金融科技平台Tamara深度嵌入阿联酋与沙特电商平台夜间结账链路，在斋月开斋节备货季为消费电子、家居装饰与节庆服饰提供免息分期支付方案，契合当地用户在凌晨集中为家庭采买大额礼品的资金周转习惯，避免合规分期摩擦。",
-          "business_impact": "斋月初期先享后付交易量常规跃升50%至60%，显著抬高合作电商在深夜购物黄金档的客单价与结账完成率。",
-          "localization_lesson": "节庆消费峰值往往伴随大额集中采买压力，在本地最活跃的深夜结账窗口配套合规免息分期能直接放大GMV。",
-          "source_url": "https://tamara.co/en-ae/blog-post/the-ramadan-2026-playbook-turn-business-insights-into-revenue",
-          "source_domain": "tamara.co",
-          "source_lang": "英语",
-          "evidence_tier": "T2 权威媒体/具名词条学术"
-        },
-        {
-          "case_id": "case_f5cd9efdf3390a52",
-          "kp_id": "reczz28kfZLvz5rd",
-          "polarity": "positive",
-          "case_category": "正向-营销成功",
-          "case_title": "家乐福围绕开斋与封斋餐食推广即时配送",
-          "brand_or_entity": "Carrefour",
-          "event_year": "2023",
-          "source_market": "法国",
-          "target_market": "阿联酋, 沙特阿拉伯",
-          "what_happened": "家乐福针对阿联酋和沙特消费者在斋月准备开斋饭与封斋饭的购物需求，在TikTok开展为期五天的赞助话题挑战，通过餐食场景展示线上杂货采购、丰富商品选择及快速配送能力。",
-          "business_impact": "TikTok公布的品牌提升研究显示，阿联酋购买意向提升20%，沙特提升17%。",
-          "localization_lesson": "围绕当地家庭备餐和夜间补货场景设计广告，并分别测量各市场购买意向与实际成交。",
-          "source_url": "https://ads.tiktok.com/business/library/carrefour.pdf#page=1",
-          "source_domain": "ads.tiktok.com",
-          "source_lang": "英语",
-          "evidence_tier": "T1 一手法规/判例/官方公告"
-        },
-        {
-          "case_id": "case_aa7c884b294f9646",
-          "kp_id": "reczz28kfZLvz5rd",
-          "polarity": "negative",
-          "case_category": "负向-公关灾难",
-          "case_title": "乳企Juhayna因斋月广告低俗隐喻遭监管停播并引众怒",
-          "brand_or_entity": "Juhayna（儒海纳乳业）",
-          "event_year": "2016",
-          "source_market": "埃及",
-          "target_market": "埃及",
-          "what_happened": "中东知名乳制品品牌Juhayna在2016年斋月黄金档投放电视广告，安排婴儿使用成人声线并带有暧昧暗示台词以制造话题。广告播出后迅速激怒观看斋月合家欢节目的阿拉伯家庭观众，社交平台投诉刷屏并涌向消费保护监管机构。",
-          "business_impact": "消费者保护局正式下令禁播该支广告，品牌被迫紧急撤档止损，前期高昂的斋月黄金时段制作与买量投入付诸东流。",
-          "localization_lesson": "斋月晚间是中东合家团聚与精神净化的敏感场域，任何越界的成人隐喻或恶搞创意都会迅速招致家庭抵制与禁播。",
-          "source_url": "https://thinkmarketingmagazine.com/from-2016-to-2025-10-ramadan-campaigns-that-sparked-backlash-and-what-to-learn/",
-          "source_domain": "thinkmarketingmagazine.com",
-          "source_lang": "英语",
-          "evidence_tier": "T2 权威媒体/具名词条学术"
-        },
-        {
-          "case_id": "case_7bf4429b265496a6",
-          "kp_id": "reczz28kfZLvz5rd",
-          "polarity": "negative",
-          "case_category": "负向-商业受挫",
-          "case_title": "阿联酋商超及食品进口商因斋月违规涨价被强制退赔停业",
-          "brand_or_entity": "阿联酋经济部及受罚大型商超与食品进口商",
-          "event_year": "2024",
-          "source_market": "阿联酋",
-          "target_market": "阿联酋",
-          "what_happened": "在阿联酋斋月消费高峰期间，部分大型超市运营商和食品进口商未取得经济部事先审批，便对食用油、禽肉、大米及食糖等受管控基础食品上调售价，试图以涨价对冲夜间补货与备货成本，结果在专项价格核查中被连续查获。",
-          "business_impact": "涉事零售与进口企业累计收到数百张一万至二十万迪拉姆不等的罚单，重大重犯者遭责令向顾客退赔差价并被暂扣营业执照。",
-          "localization_lesson": "中东斋月供应链成本上涨不能直接转嫁给基础民生单品，零售商须用高毛利礼盒和非限价品对冲刚需品微利。",
-          "source_url": "https://middle-east-online.com/en/uae-fines-food-traders-supermarkets-unjustified-price-rises",
-          "source_domain": "middle-east-online.com",
-          "source_lang": "英语",
-          "evidence_tier": "T2 权威媒体/具名词条学术"
-        },
-        {
-          "case_id": "case_960bc085f67f806d",
-          "kp_id": "reczz28kfZLvz5rd",
-          "polarity": "positive",
-          "case_category": "正向-营销成功",
-          "case_title": "丝芙兰借夜间礼拜后推送与斋月限定礼盒深耕海湾礼赠市场",
-          "brand_or_entity": "Sephora（丝芙兰）",
-          "event_year": "2024",
-          "source_market": "法国",
-          "target_market": "阿联酋 沙特阿拉伯",
-          "what_happened": "丝芙兰在中东斋月期间顺应家庭互访和节前送礼习俗，在移动端推出应用专享斋月美妆礼盒并联合本地美妆达人做内容种草，避开日间低谷与晚间礼拜时段，将弹窗通知和社媒再营销精确投放在夜间礼拜结束后的活跃窗口，并配套深夜加急达。",
-          "business_impact": "精准承接斋月至开斋节期间爆发的礼赠与悦己消费，与日间泛投相比显著拉升夜间温用户复购投资回报率。",
-          "localization_lesson": "中东斋月营销需避开日间禁食低谷与夜间礼拜空档，用礼赠产品与深夜达履约配合祈祷后的高频刷屏时间。",
-          "source_url": "https://www.appsflyer.com/blog/measurement-analytics/ramadan-2026-gulf-strategy/",
-          "source_domain": "www.appsflyer.com",
-          "source_lang": "英语",
-          "evidence_tier": "T2 权威媒体/具名词条学术"
-        }
-      ],
-      "rules": [
-        {
-          "rule_id": "rule_66fc4bd46a9572b6",
-          "rule_layer": "L3-定位与仪式重构",
-          "target_markets": "阿联酋 沙特阿拉伯",
-          "applicable_vertical": "电商与零售 品牌与公关 本地生活外卖",
-          "check_trigger": "海湾地区斋月大促排期、广告投放时段配置、促销限价审批及午夜履约客服上线前",
-          "test_step": "核查定时秒杀与推送调度是否避开日间禁食低谷并覆盖21点至凌晨4点封斋高峰；校验智能客服与物流追踪是否支持凌晨2点至4点实时响应；排查民生必需品折扣是否取得当地经济部或商务部许可并剔除低俗隐喻创意",
-          "acceptance_criteria": "至少70%以上大促预算与弹窗精准落入开斋后至封斋前夜间窗口，凌晨2点至4点客服与骑手运力零中断，全部促销价签附带监管批文且通过当地合家欢文化审查",
-          "triage_default": "当地独立设计",
-          "severity": "Critical"
-        },
-        {
-          "rule_id": "rule_406567e04a20a656",
-          "rule_layer": "L3-定位与仪式重构",
-          "target_markets": "阿联酋 沙特阿拉伯 中东海湾国家",
-          "applicable_vertical": "电商与零售 即时配送 金融科技",
-          "check_trigger": "在斋月及开斋节档期配置中东电商促销排期、消息推送与履约班次",
-          "test_step": "检查闪购高峰与App推送是否切换至开斋后至凌晨三点封斋饭时段，核验夜间客服、仓配班次及免息分期支付稳定性，并完成全量营销创意的宗教与社会敏感度审查。",
-          "acceptance_criteria": "核心大促流量窗口覆盖晚上10点至凌晨3点，通宵履约产能匹配峰值且零宗教文化越界物料上线。",
-          "triage_default": "配置化适配",
-          "severity": "High"
         }
       ]
     },
@@ -17853,6 +17702,162 @@
           "acceptance_criteria": "所有商品均有可追溯的法规适用性记录。英国适用PPDS要求的实物标签完整率达到100%，不得仅依赖电子菜单。美国适用标签要求的商品过敏原漏标数为零，豁免商品保存判定依据。配方与标签版本不一致或必要标签无法打印时禁止上架。",
           "triage_default": "配置化适配",
           "severity": "Critical"
+        }
+      ]
+    },
+    {
+      "kp_id": "reczz28mVLzpWHLA",
+      "summary": "美国DoorDash等外卖把小费放在下单前勾选且骑手接单前可见金额，实质沦为抢单竞价，零小费订单常遭拒单变凉；日本UberEats虽留小费入口但零小费仍正常派送，本土龙头出前馆更彻底取消了小费交互模块。",
+      "tier": "S 标杆必知",
+      "impact_score": 90,
+      "theme": "E 礼尚往来",
+      "regions": [
+        "美国",
+        "日本"
+      ],
+      "biz_scenes": [
+        "餐饮与文旅",
+        "金融与支付"
+      ],
+      "mechanisms": [
+        "交易习惯、消费契约与互惠礼数",
+        "数字/产品UX与本地化错位"
+      ],
+      "source_lang": "日语",
+      "evidence_tier": "T2 权威媒体/具名词条学术",
+      "primary_url": "https://ubamaster.com/tip/",
+      "cases": [
+        {
+          "case_id": "case_6a59cb9b6c6358d2",
+          "kp_id": "reczz28mVLzpWHLA",
+          "polarity": "negative",
+          "case_category": "负向-法律判例",
+          "case_title": "Drizly未确保酒类配送小费交付骑手赔偿400万美元",
+          "brand_or_entity": "Drizly",
+          "event_year": "2024",
+          "source_market": "美国",
+          "target_market": "美国",
+          "what_happened": "纽约州总检察长调查发现，酒类配送平台Drizly向消费者暗示小费将直接交给配送员，实际却将相关款项转给酒类商店经营者自行分配，且没有建立确保配送员实际收到小费的核验机制。",
+          "business_impact": "Drizly同意支付400万美元赔偿，涉及纽约州2453家商店的8300余名配送人员。",
+          "localization_lesson": "平台承诺小费归属时，应贯通商户结算与配送员到账记录，逐笔验证最终收款人。",
+          "source_url": "https://ag.ny.gov/press-release/2024/attorney-general-james-recovers-4-million-drizly-former-delivery-workers",
+          "source_domain": "ag.ny.gov",
+          "source_lang": "英语",
+          "evidence_tier": "T1 一手法规/判例/官方公告"
+        },
+        {
+          "case_id": "case_5071e9d4aaf28bff",
+          "kp_id": "reczz28mVLzpWHLA",
+          "polarity": "positive",
+          "case_category": "正向-产品成功",
+          "case_title": "Uber Eats日本保留配送完成后的自愿打赏入口",
+          "brand_or_entity": "Uber Eats Japan",
+          "event_year": "2026",
+          "source_market": "美国",
+          "target_market": "日本",
+          "what_happened": "Uber日本官方帮助页面明确说明，Uber Eats消费者可以在配送结束后通过应用自愿支付小费。平台将这项功能作为表达感谢的方式，消费者能够在实际体验配送服务后再决定是否支付。",
+          "business_impact": "日本用户可以在服务完成后自主追加费用，平台保留了配送员获取额外收入的渠道。",
+          "localization_lesson": "进入缺少日常小费习惯的市场时，应提供可跳过的事后打赏入口并明确其自愿性质。",
+          "source_url": "https://www.uber.com/jp/ja/ride/how-it-works/tips/",
+          "source_domain": "www.uber.com",
+          "source_lang": "日语",
+          "evidence_tier": "T1 一手法规/判例/官方公告"
+        },
+        {
+          "case_id": "case_989cb0dd5c243c6f",
+          "kp_id": "reczz28mVLzpWHLA",
+          "polarity": "positive",
+          "case_category": "正向-营销成功",
+          "case_title": "达美乐向支付配送小费的美国顾客发放复购券",
+          "brand_or_entity": "Domino’s Pizza",
+          "event_year": "2024",
+          "source_market": "美国",
+          "target_market": "美国",
+          "what_happened": "达美乐在美国推出You Tip, We Tip促销活动。消费者通过线上渠道订购配送披萨并向配送员支付至少3美元小费，即可获得一张3美元优惠券，用于下一周的线上配送订单。",
+          "business_impact": "活动将3美元打赏门槛与等额复购优惠直接关联，并设置下一周的优惠券使用窗口。",
+          "localization_lesson": "在小费习惯成熟的市场，可通过品牌承担的复购优惠鼓励打赏，同时保留消费者选择权。",
+          "source_url": "https://media.dominos.com/stories/you-tip-we-tip-story/",
+          "source_domain": "media.dominos.com",
+          "source_lang": "英语",
+          "evidence_tier": "T1 一手法规/判例/官方公告"
+        },
+        {
+          "case_id": "case_52576645c238c96e",
+          "kp_id": "reczz28mVLzpWHLA",
+          "polarity": "negative",
+          "case_category": "负向-商业受挫",
+          "case_title": "纽约外卖平台后移小费入口导致配送员小费收入大幅下降",
+          "brand_or_entity": "DoorDash与Uber Eats纽约配送业务",
+          "event_year": "2023",
+          "source_market": "美国",
+          "target_market": "美国",
+          "what_happened": "纽约市消费者和劳工保护局调查发现，2023年12月最低配送报酬规定开始执行时，DoorDash和Uber Eats调整小费交互，将原有结账阶段的小费选择后移。两家平台配送员的平均每单小费随即大幅下降。",
+          "business_impact": "两平台平均每单小费从3.66美元降至0.93美元，市政府后续估算累计损失超过5.5亿美元。",
+          "localization_lesson": "调整小费入口前应开展对照测试，持续监测打赏率、每单收入及当地监管要求。",
+          "source_url": "https://www.nyc.gov/site/dca/news/005-26/dcwp-report-shows-uber-doordash-drove-550-million-delivery-worker-pay-losses",
+          "source_domain": "www.nyc.gov",
+          "source_lang": "英语",
+          "evidence_tier": "T1 一手法规/判例/官方公告"
+        },
+        {
+          "case_id": "case_2c3c8d98387524f5",
+          "kp_id": "reczz28mVLzpWHLA",
+          "polarity": "positive",
+          "case_category": "正向-营销成功",
+          "case_title": "亚马逊在日本连续三年推出平台出资的配送员感谢活动",
+          "brand_or_entity": "Amazon Japan",
+          "event_year": "2026",
+          "source_market": "美国",
+          "target_market": "日本",
+          "what_happened": "亚马逊于2024年首次在美国以外的日本市场推出配送员感谢活动。消费者通过Alexa或购物应用表达感谢，无需自行支付小费，由亚马逊向符合条件的配送伙伴支付每次500日元的奖励，活动随后连续举办三年。",
+          "business_impact": "日本活动延续至第三年，2026年设置50万次感谢奖励额度，全球累计感谢次数超过5100万次。",
+          "localization_lesson": "在缺少日常小费习惯的市场，将消费者付费动作改为免费表达感谢，由平台承担限额奖励并明确资金来源。",
+          "source_url": "https://press.aboutamazon.com/jp/news/operations/2026/11/amazon-launches-thank-my-drivers-campaign",
+          "source_domain": "press.aboutamazon.com",
+          "source_lang": "日语",
+          "evidence_tier": "T1 一手法规/判例/官方公告"
+        },
+        {
+          "case_id": "case_630e841d7d9e2672",
+          "kp_id": "reczz28mVLzpWHLA",
+          "polarity": "positive",
+          "case_category": "正向-产品成功",
+          "case_title": "Lyft按订单金额调整小费档位使高价行程小费提高近13%",
+          "brand_or_entity": "Lyft",
+          "event_year": "2017",
+          "source_market": "美国",
+          "target_market": "美国",
+          "what_happened": "美国网约车平台Lyft根据乘客反馈重新设计小费选择界面，对超过25美元的行程，将原有1美元、2美元和5美元建议档位调整为2美元、5美元和10美元，同时继续允许乘客自主填写其他金额。",
+          "business_impact": "初步测试显示，超过25美元行程的司机平均小费收入提高近13%。",
+          "localization_lesson": "根据当地客单价及支付习惯校准建议小费档位，保留自定义金额，并通过分组试验验证实际收入变化。",
+          "source_url": "https://www.lyft.com/hub/posts/highertips",
+          "source_domain": "www.lyft.com",
+          "source_lang": "英语",
+          "evidence_tier": "T1 一手法规/判例/官方公告"
+        }
+      ],
+      "rules": [
+        {
+          "rule_id": "rule_b12e04e9c42bad0d",
+          "rule_layer": "L2-支付契约与售后",
+          "target_markets": "美国, 日本",
+          "applicable_vertical": "餐饮与文旅, 金融与支付",
+          "check_trigger": "外卖、即时零售或配送平台进入美国或日本市场，以及调整小费默认值、支付时机、接单展示、派单排序或配送员结算逻辑时。",
+          "test_step": "分别建立零小费、预付小费、送达后追加小费、小费扣款失败及消费者修改金额五组订单，检查结账页面、配送员接单页面、派单日志和最终到账记录。按美国具体司法辖区核对小费展示要求，在日本验证跳过打赏后能否正常提交并进入派单流程。",
+          "acceptance_criteria": "所有市场均允许消费者明确选择零小费并完成下单。日本零小费订单正常进入派单流程，美国各辖区的小费入口符合当地规定。接单页面清晰区分保证报酬与待确认小费，已收取小费的归属与用户承诺一致，全部测试订单可逐笔完成资金核对。",
+          "triage_default": "配置化适配",
+          "severity": "Critical"
+        },
+        {
+          "rule_id": "rule_bea2b3e4654812f5",
+          "rule_layer": "L2-支付契约与售后",
+          "target_markets": "美国, 日本",
+          "applicable_vertical": "餐饮与文旅, 金融与支付, 即时配送, 网约车",
+          "check_trigger": "上线或调整小费入口、预设金额、服务费、骑手接单报价、配送排序、最低收入保障、履约后评价及感谢奖励功能时。",
+          "test_step": "分别使用美国和日本账户创建零小费、建议小费及自定义小费订单，在相同距离、时段和供需条件下检查结账界面、接单端信息、派单策略和最终账单。模拟五星评价、追加小费、取消及退款，逐单核对平台基础报酬和服务人员实收金额。日本市场额外测试关闭前置小费后能否完成全部履约流程。",
+          "acceptance_criteria": "美国市场明确区分自愿小费、强制服务费及平台基础报酬，允许零小费和自定义金额，小费不得抵扣平台承诺的基础报酬。日本市场默认不预选正额小费，不以支付小费作为正常派单条件，零小费订单可完整履约。平台出资奖励须明确资金来源，所有市场的支付展示、退款规则与实际结算一致。",
+          "triage_default": "配置化适配",
+          "severity": "High"
         }
       ]
     },
