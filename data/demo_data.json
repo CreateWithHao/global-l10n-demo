@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-28 18:58 UTC",
+    "generated_at": "2026-12-29 02:06 UTC",
     "brand": "CreateWithHao · Global Business Expansion Pre-Flight & Strategy Engine",
     "master_db_stats": {
       "total_knowledge_points": 17474,
       "s_tier_knowledge_points": 12312,
-      "unique_canonical_cases": 196081,
-      "unique_canonical_urls": 187024,
-      "kp_case_links": 219523,
-      "total_cases_in_local_db": 196081,
-      "real_case_rows": 219523,
+      "unique_canonical_cases": 198075,
+      "unique_canonical_urls": 189038,
+      "kp_case_links": 221887,
+      "total_cases_in_local_db": 198075,
+      "real_case_rows": 221887,
       "kps_with_non_seed_cases": 17474,
-      "kps_with_all_four_quadrants": 15975,
-      "canonical_cases_with_t1_evidence": 81261,
-      "crawled_4quad_cases_in_local_db": 202049,
-      "unique_commercial_brands": 129259,
-      "unique_authoritative_domains": 57090,
-      "total_executable_rules": 35438,
+      "kps_with_all_four_quadrants": 16042,
+      "canonical_cases_with_t1_evidence": 82456,
+      "crawled_4quad_cases_in_local_db": 204413,
+      "unique_commercial_brands": 130987,
+      "unique_authoritative_domains": 57736,
+      "total_executable_rules": 36038,
       "canonical_regions": 224,
       "canonical_languages_incl_zh": 63,
       "commercial_verticals": 12
@@ -25,9 +25,9 @@
       "flagship_playbooks": 5,
       "flagship_kps": 54,
       "flagship_cases": 324,
-      "flagship_rules": 102,
+      "flagship_rules": 103,
       "exposure_ratio_pct": 0.31,
-      "case_exposure_ratio_pct": 0.17
+      "case_exposure_ratio_pct": 0.16
     }
   },
   "carriers": [
@@ -720,7 +720,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 1465,
-        "master_matched_cases": 17420,
+        "master_matched_cases": 17664,
         "active_work_orders": 13
       },
       "verdict": {
@@ -1310,22 +1310,22 @@
               "evidence_tier": "T2 权威媒体/具名词条学术"
             },
             {
-              "case_id": "case_513a6a3acafb08d9",
+              "case_id": "case_b4b933e3cb18f5f0",
               "kp_id": "reczz28kUY343LJV",
               "polarity": "negative",
               "case_category": "负向-商业受挫",
-              "case_title": "微软Xbox 360三红故障迫使全球保修延长至三年",
-              "brand_or_entity": "Microsoft Xbox",
-              "event_year": "2007",
-              "source_market": "美国",
-              "target_market": "全球市场",
-              "what_happened": "微软发现Xbox 360游戏主机出现由三个红色指示灯闪烁所代表的硬件故障问题后，宣布扩大保修范围。全球消费者自购买之日起三年内遇到该类故障，可以获得免费维修或更换，相关运输费用也由微软承担。",
-              "business_impact": "微软宣布为扩大保修及相关硬件问题计提10.5亿至11.5亿美元税前费用。",
-              "localization_lesson": "游戏硬件上市后按地区持续监测故障率，提前测算延保、运输、维修及已付费用户补偿的总成本。",
-              "source_url": "https://news.microsoft.com/source/2007/07/05/microsoft-expands-xbox-360-warranty-coverage",
-              "source_domain": "news.microsoft.com",
-              "source_lang": "英语",
-              "evidence_tier": "T1 一手法规/判例/官方公告"
+              "case_title": "罗技游戏鼠标微动开关双击损耗与维修缺口在法国引发玩家差评",
+              "brand_or_entity": "罗技（Logitech）",
+              "event_year": "2021–2024",
+              "source_market": "法国",
+              "target_market": "法国",
+              "what_happened": "在法国PC与游戏硬件社群中，罗技多款热门鼠标因机械微动开关耐用度不足在常规使用后频发双击误触故障；由于缺少便捷的模块化微动替换件与官方维修拆解指引，微末元件损耗往往迫使玩家整只废弃换新，引发集中差评。",
+              "business_impact": "外设产品早期易损件故障推高质保期内退换货成本，并在法国倡导维修权与耐用消费的硬件玩家群体中削弱产品溢价。",
+              "localization_lesson": "游戏外设进入注重耐用度与可维修性的法国市场，应在微动、摇杆等高频磨损部件上采用易替换模块化设计并开放备件。",
+              "source_url": "https://www.comptoir-hardware.com/actus/peripheriques/37100-le-mulot-g502-de-logitech-evolue-et-devient-hero.html",
+              "source_domain": "www.comptoir-hardware.com",
+              "source_lang": "法语",
+              "evidence_tier": "T2 权威媒体/具名词条学术"
             },
             {
               "case_id": "case_516be7e5fd4fe6b3",
@@ -2032,22 +2032,22 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_c0fdc1f871759e0a",
+              "case_id": "case_17fc0d92a021f69b",
               "kp_id": "reczz28kpYbtzhDK",
-              "polarity": "positive",
-              "case_category": "正向-产品成功",
-              "case_title": "奔驰DRIVE PILOT在德国获批将自动驾驶速度提升至95公里",
-              "brand_or_entity": "Mercedes-Benz",
-              "event_year": "2024",
-              "source_market": "德国",
-              "target_market": "德国",
-              "what_happened": "奔驰更新DRIVE PILOT有条件自动驾驶系统，并于2024年12月宣布获得德国联邦机动车运输管理局批准。升级版本允许车辆在符合规定的高速公路条件下以最高每小时95公里运行，适用于S级和EQS车型。",
-              "business_impact": "新版系统取得德国监管批准，为2025年春季在当地销售相关车型选装功能扫清准入障碍。",
-              "localization_lesson": "智能驾驶功能应按目标国批准的道路、速度和使用条件配置，取得许可后再开放销售。",
-              "source_url": "https://group.mercedes-benz.com/technologie/autonomes-fahren/fahren/drive-pilot-95-kmh.html?trk=article-ssr-frontend-pulse_little-text-block",
-              "source_domain": "group.mercedes-benz.com",
-              "source_lang": "德语",
-              "evidence_tier": "T1 一手法规/判例/官方公告"
+              "polarity": "negative",
+              "case_category": "负向-法律判例",
+              "case_title": "斯特兰蒂斯因车门与仪表软件缺陷在德国KBA备案召回",
+              "brand_or_entity": "Stellantis N.V.（斯特兰蒂斯集团）",
+              "event_year": "2024-2025",
+              "source_market": "欧洲",
+              "target_market": "德国及欧洲",
+              "what_happened": "欧洲主流车企集团斯特兰蒂斯因车辆安全模块车门把手控制软件漏洞及电子仪表盘显示异常问题，在德国联邦机动车运输管理局KBA监督下发布正式软件召回通报，按欧盟车辆型式认证法规强制推进合规修复。",
+              "business_impact": "即便传统欧洲本土巨头也须为座舱与控制软件缺陷承担法定召回与售后整改成本。",
+              "localization_lesson": "欧盟KBA与联合国法规对软件更新管控趋严，跨国车企必须建立完整可追溯的软件升级审计链。",
+              "source_url": "https://gaga.ba/en/blog/stellantis-opoziv-vrata-peugeot-opel-citroen-2026",
+              "source_domain": "gaga.ba",
+              "source_lang": "波斯尼亚语",
+              "evidence_tier": "T2 权威媒体/具名词条学术"
             }
           ]
         },
@@ -2609,19 +2609,19 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 6258,
-        "master_matched_cases": 72161,
+        "master_matched_cases": 73195,
         "active_work_orders": 13
       },
       "verdict": {
         "code": "BLOCK",
         "label": "BLOCK · 阻断放行",
-        "reason": "检出 7 项未解除的法定合规或封禁硬红线，直接带病上线面临行政重罚、下架或诉讼风险。",
+        "reason": "检出 6 项未解除的法定合规或封禁硬红线，直接带病上线面临行政重罚、下架或诉讼风险。",
         "trap_tag": "高危网红裸奔预警：具备强增长破局抓手，但底线红线未排雷前投流极易暴雷翻车"
       },
       "ledger": {
         "redline_card": {
-          "count": 7,
-          "headline": "命中 7 项合规阻断红线",
+          "count": 6,
+          "headline": "命中 6 项合规阻断红线",
           "benchmarks": [
             "英国Uncles Tea Hut反复销售无标签蛋糕被判处罚款",
             "食品店Babicka未以英文标示致敏原屡教不改遭牛津法院定罪罚款",
@@ -2629,9 +2629,9 @@
           ]
         },
         "friction_saver_card": {
-          "friction_count": 0,
+          "friction_count": 1,
           "cost_saver_count": 10,
-          "headline": "堵住 0 处漏斗黑洞 · 省下 10 项伪定制重做",
+          "headline": "堵住 1 处漏斗黑洞 · 省下 10 项伪定制重做",
           "detail": "通过『保持全球统一』与『低成本国家配置开关』拦截过度本地化，避免多套独立代码与无效物料重制烧穿预算。"
         },
         "arbitrage_card": {
@@ -2655,8 +2655,8 @@
         },
         {
           "region": "美国",
-          "redlines": 6,
-          "frictions": 0,
+          "redlines": 5,
+          "frictions": 1,
           "local_rebuilds": 3,
           "arbitrage_ops": 4,
           "recommended_pace": "高监管壁垒：须先完成合规隔离与本土专项改造再放量"
@@ -3129,24 +3129,42 @@
           "test_step": "针对相同订单分别输入零小费、固定金额小费及不同比例小费，逐笔核对消费者账单、平台收入、配送员基础报酬和到账明细。测试取消打赏、退款及拒绝打赏后的服务流程。在韩国分别针对外卖、出租车和餐饮场景开展本地用户测试，对比无打赏、免费感谢及自愿打赏三种方案。",
           "acceptance_criteria": "小费与服务费分别展示收款主体和金额。承诺全额归配送员的小费须全额到账，增加小费不得减少平台承诺的基础报酬。零小费用户可正常完成交易。韩国各业务场景须独立验证消费者接受度，未通过当地验证前关闭默认打赏入口，禁止将单一行业调查结果推广至全部服务行业。",
           "execution_routing": "需本地持牌支付网关 / 财税通道协同接入",
-          "meeting_line": "周会定调：Grubhub / 美国联邦贸易委员会与伊利诺伊州总检察长办公室（2024）已因同类问题遭遇法律判例；建议参考 Amazon 的做法，按【配置化适配】派单闭环，验收达标后放行。",
+          "meeting_line": "周会定调：Walmart Spark Driver（2026）已因同类问题遭遇法律判例；建议参考 Lyft 的做法，按【配置化适配】派单闭环，验收达标后放行。",
           "default_status": "待裁决",
           "cases": [
             {
-              "case_id": "case_d2d9508439127d2c",
+              "case_id": "case_e0f9ed39de599f11",
               "kp_id": "reczz28mVLzpT5VV",
               "polarity": "negative",
               "case_category": "负向-法律判例",
-              "case_title": "Grubhub隐形配送费与虚标骑手收入遭FTC重罚2500万美元",
-              "brand_or_entity": "Grubhub / 美国联邦贸易委员会与伊利诺伊州总检察长办公室",
-              "event_year": "2024",
+              "case_title": "Spark配送报酬与小费披露争议引发1亿美元和解",
+              "brand_or_entity": "Walmart Spark Driver",
+              "event_year": "2026",
               "source_market": "美国",
               "target_market": "美国",
-              "what_happened": "美国外卖平台Grubhub在订单结算页隐藏多项附加费、虚构会员权益并夸大骑手宣传时薪，同时在未获餐厅授权的情况下擅自上架商家菜单。美国联邦贸易委员会与伊利诺伊州总检察长联合起诉其涉嫌欺诈性收费与误导劳工。",
-              "business_impact": "Grubhub最终达成2500万美元和解协议，用于向受损消费者与骑手发放赔款，品牌公信力受损。",
-              "localization_lesson": "本地收费与薪酬披露须严格对齐消费者直觉与监管口径，任何隐形加价或夸大收益都将触发重罚。",
-              "source_url": "https://www.ftc.gov/news-events/news/press-releases/2024/12/ftc-illinois-attorney-general-take-action-against-grubhub-harming-diners-workers-small-businesses",
-              "source_domain": "www.ftc.gov",
+              "what_happened": "美国联邦贸易委员会及多州总检察长指控Walmart在Spark配送项目中误导司机和顾客，部分订单未将承诺的小费全额转给司机，接单界面展示的预估报酬也存在争议。双方于2026年达成和解。",
+              "business_impact": "全国和解金额达1亿美元，包括最高7900万美元司机补偿，并要求实施收入核验及十年年度报告。",
+              "localization_lesson": "接单预估、顾客付款和司机实收必须逐单核对，所有小费变更均需留存可追溯记录。",
+              "source_url": "https://coag.gov/press-releases/weiser-ftc-reach-100m-nationwide-settlement-with-walmart/",
+              "source_domain": "coag.gov",
+              "source_lang": "英语",
+              "evidence_tier": "T1 一手法规/判例/官方公告"
+            },
+            {
+              "case_id": "case_52bb53ac0c50248a",
+              "kp_id": "reczz28mVLzpT5VV",
+              "polarity": "positive",
+              "case_category": "正向-产品成功",
+              "case_title": "Lyft通过自主设置默认小费提升司机打赏收入",
+              "brand_or_entity": "Lyft",
+              "event_year": "2025",
+              "source_market": "美国",
+              "target_market": "美国",
+              "what_happened": "Lyft针对乘客容易忘记打赏的问题开展分组实验，分别测试不发送通知、普通小费提醒以及包含当地其他乘客打赏数据的提醒，并允许乘客自主设置每次行程的默认小费。",
+              "business_impact": "两周实验后，设置默认小费的乘客人数增长4000%，收到提醒的乘客比对照组多支付6美元小费。",
+              "localization_lesson": "在有打赏习惯的市场允许用户主动设置默认小费，通过对照实验验证提醒效果。",
+              "source_url": "https://www.lyft.com/blog/posts/lyft-tipping-how-much-increase-earnings",
+              "source_domain": "www.lyft.com",
               "source_lang": "英语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
@@ -3205,38 +3223,20 @@
               "evidence_tier": "T2 权威媒体/具名词条学术"
             },
             {
-              "case_id": "case_ff968b6ac5c29997",
+              "case_id": "case_d2d9508439127d2c",
               "kp_id": "reczz28mVLzpT5VV",
               "polarity": "negative",
               "case_category": "负向-法律判例",
-              "case_title": "DoorDash以消费者小费抵扣保底报酬达成1675万美元和解",
-              "brand_or_entity": "DoorDash / 纽约州总检察长办公室",
-              "event_year": "2025",
+              "case_title": "Grubhub隐形配送费与虚标骑手收入遭FTC重罚2500万美元",
+              "brand_or_entity": "Grubhub / 美国联邦贸易委员会与伊利诺伊州总检察长办公室",
+              "event_year": "2024",
               "source_market": "美国",
               "target_market": "美国",
-              "what_happened": "纽约州总检察长调查发现，DoorDash在2017年5月至2019年9月期间采用保底报酬机制，将消费者支付的小费用于补足承诺给配送员的收入，消费者增加小费后平台自身承担的支付金额随之减少。",
-              "business_impact": "DoorDash达成1675万美元和解，超过6万名纽约州配送员可能符合补偿资格。",
-              "localization_lesson": "小费必须与平台承诺的基础报酬分别核算，测试增加小费是否导致平台应付金额下降。",
-              "source_url": "https://ag.ny.gov/press-release/2025/attorney-general-james-secures-1675-million-doordash-cheating-delivery-workers",
-              "source_domain": "ag.ny.gov",
-              "source_lang": "英语",
-              "evidence_tier": "T1 一手法规/判例/官方公告"
-            },
-            {
-              "case_id": "case_463edb62a2902003",
-              "kp_id": "reczz28mVLzpT5VV",
-              "polarity": "negative",
-              "case_category": "负向-法律判例",
-              "case_title": "Instacart以默认服务费替代小费引发消费者欺骗诉讼",
-              "brand_or_entity": "Instacart / 华盛顿哥伦比亚特区总检察长办公室",
-              "event_year": "2022",
-              "source_market": "美国",
-              "target_market": "美国",
-              "what_happened": "Instacart于2016年将原本的小费选项替换为默认比例同为10%的可调整服务费。华盛顿哥伦比亚特区总检察长指控该设计误导消费者以为费用归配送人员所有，实际资金由平台收取。",
-              "business_impact": "和解总额约254万美元，其中180万美元处理消费者欺骗指控，另约73.9万美元涉及税款。",
-              "localization_lesson": "结算页面必须分别标明服务费与小费的收款主体、计算方式及用途，避免沿用误导性默认值。",
-              "source_url": "https://oag.dc.gov/release/ag-racine-announces-instacart-must-pay-254-million",
-              "source_domain": "oag.dc.gov",
+              "what_happened": "美国外卖平台Grubhub在订单结算页隐藏多项附加费、虚构会员权益并夸大骑手宣传时薪，同时在未获餐厅授权的情况下擅自上架商家菜单。美国联邦贸易委员会与伊利诺伊州总检察长联合起诉其涉嫌欺诈性收费与误导劳工。",
+              "business_impact": "Grubhub最终达成2500万美元和解协议，用于向受损消费者与骑手发放赔款，品牌公信力受损。",
+              "localization_lesson": "本地收费与薪酬披露须严格对齐消费者直觉与监管口径，任何隐形加价或夸大收益都将触发重罚。",
+              "source_url": "https://www.ftc.gov/news-events/news/press-releases/2024/12/ftc-illinois-attorney-general-take-action-against-grubhub-harming-diners-workers-small-businesses",
+              "source_domain": "www.ftc.gov",
               "source_lang": "英语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             }
@@ -3833,9 +3833,27 @@
           "test_step": "第一步，在目标城市选择商务区、住宅区和旅游区各两家当地竞品，分早晚高峰记录顾客停留时间、结伴比例、点餐渠道和取餐耗时。第二步，招募至少120名当地消费者，随机分为传统堂食、数字快取、数字快取搭配当地风味三组，每组至少40人。第三步，连续试运营四周，记录下单完成率、取餐时间、实际复购率、单杯贡献毛利及社交空间需求。第四步，测试当地支付方式、币种展示、最终价格和无智能手机顾客的备用点餐路径。",
           "acceptance_criteria": "建议试点验收门槛为数字快取组取餐时间中位数较传统组缩短至少30%，下单完成率达到90%，四周复购率不低于传统组，单杯贡献毛利为正。当地风味组复购率较普通快取组提升至少5个百分点方可扩大特色菜单。全部测试订单币种及强制费用展示准确，无智能手机顾客能够独立完成购买。未达标项目保留原有渠道并重新验证。",
           "execution_routing": "需本地持牌支付网关 / 财税通道协同接入",
-          "meeting_line": "周会定调：蜜雪冰城（Mixue Malaysia）（2024）已因同类问题遭遇公关灾难；建议参考 百胜中国／肯悦咖啡 的做法，按【配置化适配】派单闭环，验收达标后放行。",
+          "meeting_line": "周会定调：Spize Concepts Pte Ltd（2019）已因同类问题遭遇法律判例；建议参考 百胜中国／肯悦咖啡 的做法，按【配置化适配】派单闭环，验收达标后放行。",
           "default_status": "排期采纳",
           "cases": [
+            {
+              "case_id": "case_bbcecd5dac378621",
+              "kp_id": "reczz28kfZWCcKLu",
+              "polarity": "negative",
+              "case_category": "负向-法律判例",
+              "case_title": "Spize网络点餐后台暴露顾客资料被罚两万新元",
+              "brand_or_entity": "Spize Concepts Pte Ltd",
+              "event_year": "2019",
+              "source_market": "新加坡",
+              "target_market": "新加坡",
+              "what_happened": "新加坡餐饮连锁Spize通过线上门户接受餐饮订单。公众发现网站中的呼叫中心链接可以进入订单管理界面，查看约148名顾客的个人资料。新加坡个人资料保护委员会调查后作出行政处罚决定。",
+              "business_impact": "监管机构责令企业在30日内缴纳20000新元罚款，线上订单系统的数据保护缺陷形成直接合规成本。",
+              "localization_lesson": "上线数字点餐系统前，以匿名用户和普通顾客身份测试订单后台，确保无法访问其他消费者资料。",
+              "source_url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/commissions-decisions/grounds-of-decision---spize-concepts-pte-ltd---040719.pdf#page=11",
+              "source_domain": "www.pdpc.gov.sg",
+              "source_lang": "英语",
+              "evidence_tier": "T1 一手法规/判例/官方公告"
+            },
             {
               "case_id": "case_bfdcb3933eedc9d1",
               "kp_id": "reczz28kfZWCcKLu",
@@ -3855,22 +3873,22 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_412b4ad8e16217e2",
+              "case_id": "case_fa44fae41b1e341e",
               "kp_id": "reczz28kfZWCcKLu",
               "polarity": "positive",
               "case_category": "正向-营销成功",
-              "case_title": "Kenangan Coffee 以免排队积分体系本地化落地新马咖啡市场",
-              "brand_or_entity": "Kenangan Coffee（Kopi Kenangan）",
-              "event_year": "2024",
-              "source_market": "印度尼西亚",
-              "target_market": "新加坡 马来西亚",
-              "what_happened": "印尼咖啡独角兽 Kopi Kenangan 以 Kenangan Coffee 品牌落地新加坡、马来西亚及台湾市场，通过手机应用打造免排队预先下单与糖度冰量小料客制化体验，并深度绑定 Kenangan 积分返现会员生态提升日常复购率。",
-              "business_impact": "成功将印尼新零售咖啡模式跨国复制至新加坡与马来西亚，建立高频私域会员复购池。",
-              "localization_lesson": "跨国饮品拓展须把点单应用、本土甜度偏好与积分返现三者打通，形成低摩擦日常习惯。",
-              "source_url": "https://kenanganglobal.com/id/en/download",
-              "source_domain": "kenanganglobal.com",
+              "case_title": "麦当劳将新加坡椰浆饭改造成限时汉堡并售罄",
+              "brand_or_entity": "McDonalds Singapore",
+              "event_year": "2017",
+              "source_market": "美国",
+              "target_market": "新加坡",
+              "what_happened": "麦当劳新加坡于七月推出椰浆饭汉堡，将当地消费者熟悉的传统餐食风味转化为连锁快餐的便携产品，以限时新品形式进入市场。该产品此后多次回归新加坡菜单。",
+              "business_impact": "《海峡时报》报道，椰浆饭汉堡首次上市两周内售罄，品牌后来再次推出该产品。",
+              "localization_lesson": "选择当地已有消费认知的代表性食物，将其改造成适配品牌出餐和携带方式的限时新品。",
+              "source_url": "https://www.straitstimes.com/life/food/rice-to-the-occasion-bold-new-twists-on-nasi-lemak-with-familiar-tastes",
+              "source_domain": "www.straitstimes.com",
               "source_lang": "英语",
-              "evidence_tier": "T1 一手法规/判例/官方公告"
+              "evidence_tier": "T2 权威媒体/具名词条学术"
             },
             {
               "case_id": "case_f3e0069de88af729",
@@ -3925,24 +3943,6 @@
               "source_domain": "ir.timschina.com",
               "source_lang": "英语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
-            },
-            {
-              "case_id": "case_008df53dc90311de",
-              "kp_id": "reczz28kfZWCcKLu",
-              "polarity": "negative",
-              "case_category": "负向-公关灾难",
-              "case_title": "面包新语新加坡瓶装豆浆贴牌现制风波遭消协警告",
-              "brand_or_entity": "面包新语（BreadTalk）",
-              "event_year": "2015",
-              "source_market": "新加坡",
-              "target_market": "新加坡",
-              "what_happened": "二零一五年八月，新加坡面包新语被曝光将市售杨协成盒装豆浆重新灌装进门店瓶子，标榜为现制饮品加价销售。事件引发当地消费者抵制情绪及新加坡消费者协会警告，品牌随即下架该产品、公开道歉并赠送免费肉松面包致歉。",
-              "business_impact": "涉事饮品全面下架，品牌诚信与定价公信力受损，并招致消协公开警告与危机公关成本。",
-              "localization_lesson": "餐饮宣传中现制与工艺宣称必须与真实供应链严格一致，高透明度市场对包装欺诈零容忍。",
-              "source_url": "https://www.channelnewsasia.com/singapore/breadtalk-give-away-50000-pork-floss-buns-after-soya-bean-milk-saga-5819231",
-              "source_domain": "www.channelnewsasia.com",
-              "source_lang": "英语",
-              "evidence_tier": "T2 权威媒体/具名词条学术"
             }
           ]
         },
@@ -3950,10 +3950,10 @@
           "order_id": "WO-10",
           "kp_id": "reczz28mVLzpWHLA",
           "rule_id": "rule_b12e04e9c42bad0d",
-          "diagnostic_track": "致命红线",
+          "diagnostic_track": "漏斗黑洞",
           "severity": "Critical",
           "triage": "配置化适配",
-          "cost_saver_badge": "低成本开关即可合规 · 勿独立重写",
+          "cost_saver_badge": "配置开关即可 · 省去独立开发",
           "role": "销售与支付渠道",
           "rule_layer": "L2-支付契约与售后",
           "regions": [
@@ -3974,27 +3974,9 @@
           "test_step": "分别建立零小费、预付小费、送达后追加小费、小费扣款失败及消费者修改金额五组订单，检查结账页面、配送员接单页面、派单日志和最终到账记录。按美国具体司法辖区核对小费展示要求，在日本验证跳过打赏后能否正常提交并进入派单流程。",
           "acceptance_criteria": "所有市场均允许消费者明确选择零小费并完成下单。日本零小费订单正常进入派单流程，美国各辖区的小费入口符合当地规定。接单页面清晰区分保证报酬与待确认小费，已收取小费的归属与用户承诺一致，全部测试订单可逐笔完成资金核对。",
           "execution_routing": "需本地持牌支付网关 / 财税通道协同接入",
-          "meeting_line": "周会定调：Drizly（2024）已因同类问题遭遇法律判例；建议参考 Uber Eats Japan 的做法，按【配置化适配】派单闭环，验收达标后放行。",
+          "meeting_line": "周会定调：DoorDash与Uber Eats纽约配送业务（2023）已因同类问题遭遇商业受挫；建议参考 Uber Eats Japan 的做法，按【配置化适配】派单闭环，验收达标后放行。",
           "default_status": "待裁决",
           "cases": [
-            {
-              "case_id": "case_6a59cb9b6c6358d2",
-              "kp_id": "reczz28mVLzpWHLA",
-              "polarity": "negative",
-              "case_category": "负向-法律判例",
-              "case_title": "Drizly未确保酒类配送小费交付骑手赔偿400万美元",
-              "brand_or_entity": "Drizly",
-              "event_year": "2024",
-              "source_market": "美国",
-              "target_market": "美国",
-              "what_happened": "纽约州总检察长调查发现，酒类配送平台Drizly向消费者暗示小费将直接交给配送员，实际却将相关款项转给酒类商店经营者自行分配，且没有建立确保配送员实际收到小费的核验机制。",
-              "business_impact": "Drizly同意支付400万美元赔偿，涉及纽约州2453家商店的8300余名配送人员。",
-              "localization_lesson": "平台承诺小费归属时，应贯通商户结算与配送员到账记录，逐笔验证最终收款人。",
-              "source_url": "https://ag.ny.gov/press-release/2024/attorney-general-james-recovers-4-million-drizly-former-delivery-workers",
-              "source_domain": "ag.ny.gov",
-              "source_lang": "英语",
-              "evidence_tier": "T1 一手法规/判例/官方公告"
-            },
             {
               "case_id": "case_5071e9d4aaf28bff",
               "kp_id": "reczz28mVLzpWHLA",
@@ -4082,6 +4064,24 @@
               "localization_lesson": "根据当地客单价及支付习惯校准建议小费档位，保留自定义金额，并通过分组试验验证实际收入变化。",
               "source_url": "https://www.lyft.com/hub/posts/highertips",
               "source_domain": "www.lyft.com",
+              "source_lang": "英语",
+              "evidence_tier": "T1 一手法规/判例/官方公告"
+            },
+            {
+              "case_id": "case_3e39069d39604f6e",
+              "kp_id": "reczz28mVLzpWHLA",
+              "polarity": "positive",
+              "case_category": "正向-产品成功",
+              "case_title": "Instacart五星评价后追加小费提示使合资格订单小费提高6%",
+              "brand_or_entity": "Instacart",
+              "event_year": "2022",
+              "source_market": "美国",
+              "target_market": "美国",
+              "what_happened": "美国生鲜配送平台Instacart调整消费者应用中的小费交互，在顾客为购物配送员给出五星评价后，提示顾客考虑追加小费。平台先通过数月试点观察符合条件订单的小费变化，再公布产品调整及测试结果。",
+              "business_impact": "平台公布的试点数据显示，符合条件订单的配送员小费收入提高6%。",
+              "localization_lesson": "将追加小费提示与履约后的满意度评价关联，分别测量配送员收入、用户跳过率及重复消费变化。",
+              "source_url": "https://company.instacart.com/shopper-community/encouraging-higher-tips",
+              "source_domain": "company.instacart.com",
               "source_lang": "英语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             }
@@ -4505,7 +4505,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 1995,
-        "master_matched_cases": 23338,
+        "master_matched_cases": 23707,
         "active_work_orders": 13
       },
       "verdict": {
@@ -6144,25 +6144,25 @@
           "test_step": "分别制作分类与卖点直接可见版本及分步展开版本，保持价格、商品和流量来源一致。在日本和美国分别测试查找商品、比较方案、确认费用及完成购买任务，记录首次点击正确率、任务耗时、跳出率、转化率和误购率，并检查移动端小字及折叠区域。",
           "acceptance_criteria": "各市场独立确定优胜版本，核心任务完成率不低于95%，关键费用和续订条件在确认购买前直接可见，测试中无误扣款。改版后的购买转化率和访问率不得出现统计显著下降，未达到样本量要求时保留原版。",
           "execution_routing": "内部产研/运营参数开关配置（预计 1–3 人天）",
-          "meeting_line": "周会定调：Adobe（2026）已因同类问题遭遇法律判例；建议参考 Rakuten / Yahoo! Japan 的做法，按【配置化适配】派单闭环，验收达标后放行。",
+          "meeting_line": "周会定调：日本消费者厅（Consumer Affairs Agency）（2022）已因同类问题遭遇法律判例；建议参考 Rakuten / Yahoo! Japan 的做法，按【配置化适配】派单闭环，验收达标后放行。",
           "default_status": "待裁决",
           "cases": [
             {
-              "case_id": "case_f668a9ec63406850",
+              "case_id": "case_86dcd4843aadbfa7",
               "kp_id": "reczz28kUYO4amqU",
               "polarity": "negative",
               "case_category": "负向-法律判例",
-              "case_title": "Adobe以小字和隐蔽链接展示提前解约费用引发诉讼",
-              "brand_or_entity": "Adobe",
-              "event_year": "2026",
-              "source_market": "美国",
-              "target_market": "美国",
-              "what_happened": "美国司法部指控Adobe在订阅购买过程中通过小字及不显眼的超链接隐藏提前终止费用等重要信息，使消费者难以理解年度合约的真实成本。Adobe于2026年同意以和解及禁令处理相关指控。",
-              "business_impact": "和解总额达1.5亿美元，包括民事罚款和免费服务，并须改善提前解约费用披露。",
-              "localization_lesson": "订阅页面即使采用紧凑布局，也须在消费者确认购买前直接展示合约期限和提前解约费用。",
-              "source_url": "https://www.justice.gov/opa/pr/adobe-agrees-150-million-settlement-and-injunction-resolve-alleged-violations-restore-online?trk=article-ssr-frontend-pulse_little-text-block",
-              "source_domain": "www.justice.gov",
-              "source_lang": "英语",
+              "case_title": "日本消费者厅依法严格规制电商最终确认页小字误导并下达停业令",
+              "brand_or_entity": "日本消费者厅（Consumer Affairs Agency）",
+              "event_year": "2022",
+              "source_market": "日本",
+              "target_market": "日本",
+              "what_happened": "针对日本电商常以密集首屏促销吸引首单、却把定期续费总额与解约限制缩在微小字号或折叠链接中的乱象，日本消费者厅自2022年实施改正《特定商取引法》，强制下单前最终确认画面清晰标注六大核心要素，并对违规企业下达业务停止命令。",
+              "business_impact": "违规企业面临停业整顿与消费者法定撤销权索赔，迫使在日电商与订阅SaaS全面重构结账确认页。",
+              "localization_lesson": "高信息密度不等于合法隐藏风险，日本法规明确要求最终下单页须把续费总额与解约条件置于显眼位置。",
+              "source_url": "https://www.no-trouble.caa.go.jp/pdf/20230628ac01.pdf",
+              "source_domain": "www.no-trouble.caa.go.jp",
+              "source_lang": "日语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
@@ -6392,7 +6392,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 4469,
-        "master_matched_cases": 51423,
+        "master_matched_cases": 52158,
         "active_work_orders": 13
       },
       "verdict": {
@@ -8287,7 +8287,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 2487,
-        "master_matched_cases": 29036,
+        "master_matched_cases": 29407,
         "active_work_orders": 13
       },
       "verdict": {
@@ -9229,25 +9229,25 @@
           "test_step": "分别制作分类与卖点直接可见版本及分步展开版本，保持价格、商品和流量来源一致。在日本和美国分别测试查找商品、比较方案、确认费用及完成购买任务，记录首次点击正确率、任务耗时、跳出率、转化率和误购率，并检查移动端小字及折叠区域。",
           "acceptance_criteria": "各市场独立确定优胜版本，核心任务完成率不低于95%，关键费用和续订条件在确认购买前直接可见，测试中无误扣款。改版后的购买转化率和访问率不得出现统计显著下降，未达到样本量要求时保留原版。",
           "execution_routing": "内部产研/运营参数开关配置（预计 1–3 人天）",
-          "meeting_line": "周会定调：Adobe（2026）已因同类问题遭遇法律判例；建议参考 Rakuten / Yahoo! Japan 的做法，按【配置化适配】派单闭环，验收达标后放行。",
+          "meeting_line": "周会定调：日本消费者厅（Consumer Affairs Agency）（2022）已因同类问题遭遇法律判例；建议参考 Rakuten / Yahoo! Japan 的做法，按【配置化适配】派单闭环，验收达标后放行。",
           "default_status": "待裁决",
           "cases": [
             {
-              "case_id": "case_f668a9ec63406850",
+              "case_id": "case_86dcd4843aadbfa7",
               "kp_id": "reczz28kUYO4amqU",
               "polarity": "negative",
               "case_category": "负向-法律判例",
-              "case_title": "Adobe以小字和隐蔽链接展示提前解约费用引发诉讼",
-              "brand_or_entity": "Adobe",
-              "event_year": "2026",
-              "source_market": "美国",
-              "target_market": "美国",
-              "what_happened": "美国司法部指控Adobe在订阅购买过程中通过小字及不显眼的超链接隐藏提前终止费用等重要信息，使消费者难以理解年度合约的真实成本。Adobe于2026年同意以和解及禁令处理相关指控。",
-              "business_impact": "和解总额达1.5亿美元，包括民事罚款和免费服务，并须改善提前解约费用披露。",
-              "localization_lesson": "订阅页面即使采用紧凑布局，也须在消费者确认购买前直接展示合约期限和提前解约费用。",
-              "source_url": "https://www.justice.gov/opa/pr/adobe-agrees-150-million-settlement-and-injunction-resolve-alleged-violations-restore-online?trk=article-ssr-frontend-pulse_little-text-block",
-              "source_domain": "www.justice.gov",
-              "source_lang": "英语",
+              "case_title": "日本消费者厅依法严格规制电商最终确认页小字误导并下达停业令",
+              "brand_or_entity": "日本消费者厅（Consumer Affairs Agency）",
+              "event_year": "2022",
+              "source_market": "日本",
+              "target_market": "日本",
+              "what_happened": "针对日本电商常以密集首屏促销吸引首单、却把定期续费总额与解约限制缩在微小字号或折叠链接中的乱象，日本消费者厅自2022年实施改正《特定商取引法》，强制下单前最终确认画面清晰标注六大核心要素，并对违规企业下达业务停止命令。",
+              "business_impact": "违规企业面临停业整顿与消费者法定撤销权索赔，迫使在日电商与订阅SaaS全面重构结账确认页。",
+              "localization_lesson": "高信息密度不等于合法隐藏风险，日本法规明确要求最终下单页须把续费总额与解约条件置于显眼位置。",
+              "source_url": "https://www.no-trouble.caa.go.jp/pdf/20230628ac01.pdf",
+              "source_domain": "www.no-trouble.caa.go.jp",
+              "source_lang": "日语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
@@ -10156,59 +10156,59 @@
   "region_vertical_counts": {
     "马来西亚": {
       "kps": 237,
-      "cases": 2871
+      "cases": 2891
     },
     "沙特阿拉伯": {
       "kps": 485,
-      "cases": 5912
+      "cases": 5976
     },
     "瑞典": {
       "kps": 329,
-      "cases": 4096
+      "cases": 4138
     },
     "澳大利亚": {
       "kps": 612,
-      "cases": 7733
+      "cases": 7818
     },
     "中国": {
       "kps": 2264,
-      "cases": 28492
+      "cases": 28898
     },
     "美国": {
       "kps": 6946,
-      "cases": 87792
+      "cases": 88846
     },
     "法国": {
       "kps": 1441,
-      "cases": 17938
+      "cases": 18197
     },
     "德国": {
       "kps": 1807,
-      "cases": 22746
+      "cases": 23050
     },
     "印度尼西亚": {
       "kps": 370,
-      "cases": 4574
+      "cases": 4639
     },
     "埃及": {
       "kps": 146,
-      "cases": 1754
+      "cases": 1769
     },
     "利比亚": {
       "kps": 3,
-      "cases": 34
+      "cases": 35
     },
     "尼泊尔": {
       "kps": 36,
-      "cases": 413
+      "cases": 424
     },
     "埃塞俄比亚": {
       "kps": 35,
-      "cases": 427
+      "cases": 429
     },
     "苏丹": {
       "kps": 2,
-      "cases": 19
+      "cases": 20
     },
     "密克罗尼西亚": {
       "kps": 1,
@@ -10216,43 +10216,43 @@
     },
     "日本": {
       "kps": 2573,
-      "cases": 32098
+      "cases": 32478
     },
     "尼日利亚": {
       "kps": 109,
-      "cases": 1348
+      "cases": 1353
     },
     "英国": {
       "kps": 2611,
-      "cases": 33111
+      "cases": 33528
     },
     "俄罗斯": {
       "kps": 160,
-      "cases": 1960
+      "cases": 1973
     },
     "萨摩亚": {
       "kps": 21,
-      "cases": 221
+      "cases": 225
     },
     "新西兰": {
       "kps": 160,
-      "cases": 1869
+      "cases": 1888
     },
     "丹麦": {
       "kps": 159,
-      "cases": 1887
+      "cases": 1898
     },
     "巴拿马": {
       "kps": 13,
-      "cases": 151
+      "cases": 155
     },
     "波多黎各": {
       "kps": 5,
-      "cases": 57
+      "cases": 56
     },
     "哥伦比亚": {
       "kps": 89,
-      "cases": 1065
+      "cases": 1066
     },
     "奥斯曼帝国": {
       "kps": 1,
@@ -10260,7 +10260,7 @@
     },
     "瑞士": {
       "kps": 292,
-      "cases": 3612
+      "cases": 3641
     },
     "俄罗斯帝国": {
       "kps": 1,
@@ -10272,47 +10272,47 @@
     },
     "以色列": {
       "kps": 130,
-      "cases": 1581
+      "cases": 1590
     },
     "巴勒斯坦": {
       "kps": 15,
-      "cases": 162
+      "cases": 169
     },
     "韩国": {
       "kps": 967,
-      "cases": 12041
+      "cases": 12194
     },
     "南非": {
       "kps": 118,
-      "cases": 1470
+      "cases": 1487
     },
     "芬兰": {
       "kps": 104,
-      "cases": 1252
+      "cases": 1281
     },
     "挪威": {
       "kps": 150,
-      "cases": 1818
+      "cases": 1822
     },
     "葡萄牙": {
       "kps": 119,
-      "cases": 1415
+      "cases": 1432
     },
     "北爱尔兰": {
       "kps": 6,
-      "cases": 62
+      "cases": 65
     },
     "印度": {
       "kps": 756,
-      "cases": 9479
+      "cases": 9518
     },
     "巴基斯坦": {
       "kps": 64,
-      "cases": 741
+      "cases": 753
     },
     "墨西哥": {
       "kps": 401,
-      "cases": 4926
+      "cases": 4990
     },
     "约旦": {
       "kps": 37,
@@ -10320,23 +10320,23 @@
     },
     "黎巴嫩": {
       "kps": 32,
-      "cases": 356
+      "cases": 351
     },
     "叙利亚": {
       "kps": 23,
-      "cases": 246
+      "cases": 249
     },
     "伊拉克": {
       "kps": 28,
-      "cases": 310
+      "cases": 319
     },
     "孟加拉国": {
       "kps": 55,
-      "cases": 640
+      "cases": 645
     },
     "加拿大": {
       "kps": 376,
-      "cases": 4625
+      "cases": 4679
     },
     "格陵兰": {
       "kps": 6,
@@ -10344,27 +10344,27 @@
     },
     "尼日尔": {
       "kps": 5,
-      "cases": 52
+      "cases": 51
     },
     "土耳其": {
       "kps": 156,
-      "cases": 1873
+      "cases": 1886
     },
     "泰国": {
       "kps": 249,
-      "cases": 3130
+      "cases": 3154
     },
     "菲律宾": {
       "kps": 122,
-      "cases": 1508
+      "cases": 1530
     },
     "比利时": {
       "kps": 161,
-      "cases": 1937
+      "cases": 1962
     },
     "阿尔及利亚": {
       "kps": 23,
-      "cases": 248
+      "cases": 247
     },
     "科特迪瓦": {
       "kps": 23,
@@ -10372,11 +10372,11 @@
     },
     "伊朗": {
       "kps": 74,
-      "cases": 851
+      "cases": 864
     },
     "摩洛哥": {
       "kps": 85,
-      "cases": 1032
+      "cases": 1038
     },
     "东帝汶": {
       "kps": 2,
@@ -10384,11 +10384,11 @@
     },
     "意大利": {
       "kps": 531,
-      "cases": 6643
+      "cases": 6715
     },
     "西班牙": {
       "kps": 526,
-      "cases": 6480
+      "cases": 6537
     },
     "缅甸": {
       "kps": 22,
@@ -10396,11 +10396,11 @@
     },
     "古巴": {
       "kps": 21,
-      "cases": 237
+      "cases": 233
     },
     "保加利亚": {
       "kps": 20,
-      "cases": 221
+      "cases": 227
     },
     "塞拉利昂": {
       "kps": 2,
@@ -10408,43 +10408,43 @@
     },
     "新加坡": {
       "kps": 296,
-      "cases": 3766
+      "cases": 3814
     },
     "中国台湾": {
       "kps": 105,
-      "cases": 1256
+      "cases": 1268
     },
     "阿联酋": {
       "kps": 456,
-      "cases": 5635
+      "cases": 5703
     },
     "爱尔兰": {
       "kps": 150,
-      "cases": 1837
+      "cases": 1860
     },
     "肯尼亚": {
       "kps": 84,
-      "cases": 1107
+      "cases": 1105
     },
     "奥地利": {
       "kps": 128,
-      "cases": 1513
+      "cases": 1527
     },
     "波兰": {
       "kps": 127,
-      "cases": 1598
+      "cases": 1608
     },
     "荷兰": {
       "kps": 365,
-      "cases": 4473
+      "cases": 4510
     },
     "立陶宛": {
       "kps": 16,
-      "cases": 173
+      "cases": 172
     },
     "阿根廷": {
       "kps": 155,
-      "cases": 1948
+      "cases": 1959
     },
     "苏格兰": {
       "kps": 14,
@@ -10456,15 +10456,15 @@
     },
     "吉尔吉斯斯坦": {
       "kps": 13,
-      "cases": 130
+      "cases": 131
     },
     "斐济": {
       "kps": 15,
-      "cases": 174
+      "cases": 176
     },
     "乌克兰": {
       "kps": 53,
-      "cases": 635
+      "cases": 639
     },
     "老挝": {
       "kps": 15,
@@ -10472,11 +10472,11 @@
     },
     "布隆迪": {
       "kps": 2,
-      "cases": 19
+      "cases": 18
     },
     "卢旺达": {
       "kps": 13,
-      "cases": 165
+      "cases": 164
     },
     "冈比亚": {
       "kps": 3,
@@ -10484,7 +10484,7 @@
     },
     "卢森堡": {
       "kps": 15,
-      "cases": 186
+      "cases": 188
     },
     "佛得角": {
       "kps": 7,
@@ -10492,7 +10492,7 @@
     },
     "梵蒂冈": {
       "kps": 6,
-      "cases": 52
+      "cases": 55
     },
     "克罗地亚": {
       "kps": 21,
@@ -10500,19 +10500,19 @@
     },
     "塞内加尔": {
       "kps": 24,
-      "cases": 287
+      "cases": 288
     },
     "罗马尼亚": {
       "kps": 21,
-      "cases": 250
+      "cases": 256
     },
     "希腊": {
       "kps": 70,
-      "cases": 869
+      "cases": 877
     },
     "欧盟": {
       "kps": 910,
-      "cases": 12554
+      "cases": 12617
     },
     "文莱": {
       "kps": 7,
@@ -10520,7 +10520,7 @@
     },
     "科威特": {
       "kps": 38,
-      "cases": 473
+      "cases": 480
     },
     "阿曼": {
       "kps": 18,
@@ -10536,7 +10536,7 @@
     },
     "加纳": {
       "kps": 47,
-      "cases": 549
+      "cases": 562
     },
     "北美": {
       "kps": 3,
@@ -10544,7 +10544,7 @@
     },
     "巴西": {
       "kps": 474,
-      "cases": 6045
+      "cases": 6127
     },
     "贝宁": {
       "kps": 9,
@@ -10552,15 +10552,15 @@
     },
     "特立尼达和多巴哥": {
       "kps": 8,
-      "cases": 69
+      "cases": 71
     },
     "中国香港": {
       "kps": 104,
-      "cases": 1289
+      "cases": 1293
     },
     "英格兰": {
       "kps": 26,
-      "cases": 288
+      "cases": 287
     },
     "阿富汗": {
       "kps": 22,
@@ -10572,15 +10572,15 @@
     },
     "欧洲": {
       "kps": 331,
-      "cases": 4090
+      "cases": 4183
     },
     "卡塔尔": {
       "kps": 66,
-      "cases": 802
+      "cases": 824
     },
     "越南": {
       "kps": 173,
-      "cases": 2133
+      "cases": 2151
     },
     "百慕大": {
       "kps": 1,
@@ -10600,15 +10600,15 @@
     },
     "也门": {
       "kps": 3,
-      "cases": 34
+      "cases": 38
     },
     "冰岛": {
       "kps": 33,
-      "cases": 372
+      "cases": 379
     },
     "索马里": {
       "kps": 14,
-      "cases": 140
+      "cases": 145
     },
     "乌干达": {
       "kps": 16,
@@ -10616,7 +10616,7 @@
     },
     "坦桑尼亚": {
       "kps": 21,
-      "cases": 244
+      "cases": 246
     },
     "巴拉圭": {
       "kps": 7,
@@ -10624,7 +10624,7 @@
     },
     "牙买加": {
       "kps": 17,
-      "cases": 190
+      "cases": 196
     },
     "尼加拉瓜": {
       "kps": 1,
@@ -10636,7 +10636,7 @@
     },
     "柬埔寨": {
       "kps": 19,
-      "cases": 254
+      "cases": 261
     },
     "美属萨摩亚": {
       "kps": 1,
@@ -10644,27 +10644,27 @@
     },
     "毛里塔尼亚": {
       "kps": 1,
-      "cases": 9
+      "cases": 10
     },
     "捷克": {
       "kps": 60,
-      "cases": 730
+      "cases": 731
     },
     "智利": {
       "kps": 75,
-      "cases": 921
+      "cases": 933
     },
     "秘鲁": {
       "kps": 54,
-      "cases": 664
+      "cases": 672
     },
     "匈牙利": {
       "kps": 60,
-      "cases": 780
+      "cases": 784
     },
     "全球": {
       "kps": 706,
-      "cases": 8843
+      "cases": 8971
     },
     "危地马拉": {
       "kps": 12,
@@ -10704,15 +10704,15 @@
     },
     "朝鲜": {
       "kps": 7,
-      "cases": 76
+      "cases": 82
     },
     "斯里兰卡": {
       "kps": 31,
-      "cases": 362
+      "cases": 361
     },
     "蒙古": {
       "kps": 14,
-      "cases": 153
+      "cases": 154
     },
     "中国澳门": {
       "kps": 4,
@@ -10732,11 +10732,11 @@
     },
     "刚果（金）": {
       "kps": 12,
-      "cases": 138
+      "cases": 142
     },
     "爱沙尼亚": {
       "kps": 29,
-      "cases": 385
+      "cases": 383
     },
     "拉脱维亚": {
       "kps": 13,
@@ -10744,11 +10744,11 @@
     },
     "海地": {
       "kps": 10,
-      "cases": 110
+      "cases": 109
     },
     "塞尔维亚": {
       "kps": 28,
-      "cases": 341
+      "cases": 339
     },
     "科索沃": {
       "kps": 3,
@@ -10760,11 +10760,11 @@
     },
     "塔吉克斯坦": {
       "kps": 12,
-      "cases": 126
+      "cases": 125
     },
     "巴林": {
       "kps": 21,
-      "cases": 238
+      "cases": 242
     },
     "魁北克": {
       "kps": 3,
@@ -10772,15 +10772,15 @@
     },
     "阿塞拜疆": {
       "kps": 25,
-      "cases": 290
+      "cases": 292
     },
     "亚美尼亚": {
       "kps": 6,
-      "cases": 64
+      "cases": 66
     },
     "哈萨克斯坦": {
       "kps": 44,
-      "cases": 554
+      "cases": 563
     },
     "博茨瓦纳": {
       "kps": 6,
@@ -10812,7 +10812,7 @@
     },
     "中东": {
       "kps": 32,
-      "cases": 400
+      "cases": 402
     },
     "安道尔": {
       "kps": 1,
@@ -10820,7 +10820,7 @@
     },
     "威尔士": {
       "kps": 11,
-      "cases": 117
+      "cases": 122
     },
     "几内亚比绍": {
       "kps": 1,
@@ -10836,7 +10836,7 @@
     },
     "瓦努阿图": {
       "kps": 5,
-      "cases": 59
+      "cases": 58
     },
     "纽埃": {
       "kps": 2,
@@ -10844,7 +10844,7 @@
     },
     "乌兹别克斯坦": {
       "kps": 32,
-      "cases": 409
+      "cases": 414
     },
     "东南亚": {
       "kps": 10,
@@ -10860,7 +10860,7 @@
     },
     "马达加斯加": {
       "kps": 4,
-      "cases": 38
+      "cases": 37
     },
     "不丹": {
       "kps": 7,
@@ -10884,11 +10884,11 @@
     },
     "突尼斯": {
       "kps": 14,
-      "cases": 159
+      "cases": 162
     },
     "汤加": {
       "kps": 9,
-      "cases": 103
+      "cases": 109
     },
     "法属波利尼西亚": {
       "kps": 2,
@@ -10900,7 +10900,7 @@
     },
     "波黑": {
       "kps": 7,
-      "cases": 70
+      "cases": 69
     },
     "摩尔多瓦": {
       "kps": 1,
@@ -10964,7 +10964,7 @@
     },
     "马耳他": {
       "kps": 6,
-      "cases": 72
+      "cases": 73
     },
     "查戈斯群岛": {
       "kps": 1,
@@ -10992,11 +10992,11 @@
     },
     "北马其顿": {
       "kps": 5,
-      "cases": 54
+      "cases": 55
     },
     "乌拉圭": {
       "kps": 21,
-      "cases": 260
+      "cases": 261
     },
     "巴哈马": {
       "kps": 1,
@@ -11024,7 +11024,7 @@
     },
     "东亚文化圈": {
       "kps": 6,
-      "cases": 68
+      "cases": 67
     },
     "帕劳": {
       "kps": 3,
@@ -11032,7 +11032,7 @@
     },
     "摩纳哥": {
       "kps": 1,
-      "cases": 9
+      "cases": 15
     },
     "格林纳达": {
       "kps": 1,
@@ -11459,22 +11459,22 @@
           "evidence_tier": "T2 权威媒体/具名词条学术"
         },
         {
-          "case_id": "case_513a6a3acafb08d9",
+          "case_id": "case_b4b933e3cb18f5f0",
           "kp_id": "reczz28kUY343LJV",
           "polarity": "negative",
           "case_category": "负向-商业受挫",
-          "case_title": "微软Xbox 360三红故障迫使全球保修延长至三年",
-          "brand_or_entity": "Microsoft Xbox",
-          "event_year": "2007",
-          "source_market": "美国",
-          "target_market": "全球市场",
-          "what_happened": "微软发现Xbox 360游戏主机出现由三个红色指示灯闪烁所代表的硬件故障问题后，宣布扩大保修范围。全球消费者自购买之日起三年内遇到该类故障，可以获得免费维修或更换，相关运输费用也由微软承担。",
-          "business_impact": "微软宣布为扩大保修及相关硬件问题计提10.5亿至11.5亿美元税前费用。",
-          "localization_lesson": "游戏硬件上市后按地区持续监测故障率，提前测算延保、运输、维修及已付费用户补偿的总成本。",
-          "source_url": "https://news.microsoft.com/source/2007/07/05/microsoft-expands-xbox-360-warranty-coverage",
-          "source_domain": "news.microsoft.com",
-          "source_lang": "英语",
-          "evidence_tier": "T1 一手法规/判例/官方公告"
+          "case_title": "罗技游戏鼠标微动开关双击损耗与维修缺口在法国引发玩家差评",
+          "brand_or_entity": "罗技（Logitech）",
+          "event_year": "2021–2024",
+          "source_market": "法国",
+          "target_market": "法国",
+          "what_happened": "在法国PC与游戏硬件社群中，罗技多款热门鼠标因机械微动开关耐用度不足在常规使用后频发双击误触故障；由于缺少便捷的模块化微动替换件与官方维修拆解指引，微末元件损耗往往迫使玩家整只废弃换新，引发集中差评。",
+          "business_impact": "外设产品早期易损件故障推高质保期内退换货成本，并在法国倡导维修权与耐用消费的硬件玩家群体中削弱产品溢价。",
+          "localization_lesson": "游戏外设进入注重耐用度与可维修性的法国市场，应在微动、摇杆等高频磨损部件上采用易替换模块化设计并开放备件。",
+          "source_url": "https://www.comptoir-hardware.com/actus/peripheriques/37100-le-mulot-g502-de-logitech-evolue-et-devient-hero.html",
+          "source_domain": "www.comptoir-hardware.com",
+          "source_lang": "法语",
+          "evidence_tier": "T2 权威媒体/具名词条学术"
         },
         {
           "case_id": "case_516be7e5fd4fe6b3",
@@ -12157,21 +12157,21 @@
       "primary_url": "https://www.japantimes.co.jp/life/2025/12/15/style-design/japan-internet-web-design/",
       "cases": [
         {
-          "case_id": "case_f668a9ec63406850",
+          "case_id": "case_86dcd4843aadbfa7",
           "kp_id": "reczz28kUYO4amqU",
           "polarity": "negative",
           "case_category": "负向-法律判例",
-          "case_title": "Adobe以小字和隐蔽链接展示提前解约费用引发诉讼",
-          "brand_or_entity": "Adobe",
-          "event_year": "2026",
-          "source_market": "美国",
-          "target_market": "美国",
-          "what_happened": "美国司法部指控Adobe在订阅购买过程中通过小字及不显眼的超链接隐藏提前终止费用等重要信息，使消费者难以理解年度合约的真实成本。Adobe于2026年同意以和解及禁令处理相关指控。",
-          "business_impact": "和解总额达1.5亿美元，包括民事罚款和免费服务，并须改善提前解约费用披露。",
-          "localization_lesson": "订阅页面即使采用紧凑布局，也须在消费者确认购买前直接展示合约期限和提前解约费用。",
-          "source_url": "https://www.justice.gov/opa/pr/adobe-agrees-150-million-settlement-and-injunction-resolve-alleged-violations-restore-online?trk=article-ssr-frontend-pulse_little-text-block",
-          "source_domain": "www.justice.gov",
-          "source_lang": "英语",
+          "case_title": "日本消费者厅依法严格规制电商最终确认页小字误导并下达停业令",
+          "brand_or_entity": "日本消费者厅（Consumer Affairs Agency）",
+          "event_year": "2022",
+          "source_market": "日本",
+          "target_market": "日本",
+          "what_happened": "针对日本电商常以密集首屏促销吸引首单、却把定期续费总额与解约限制缩在微小字号或折叠链接中的乱象，日本消费者厅自2022年实施改正《特定商取引法》，强制下单前最终确认画面清晰标注六大核心要素，并对违规企业下达业务停止命令。",
+          "business_impact": "违规企业面临停业整顿与消费者法定撤销权索赔，迫使在日电商与订阅SaaS全面重构结账确认页。",
+          "localization_lesson": "高信息密度不等于合法隐藏风险，日本法规明确要求最终下单页须把续费总额与解约条件置于显眼位置。",
+          "source_url": "https://www.no-trouble.caa.go.jp/pdf/20230628ac01.pdf",
+          "source_domain": "www.no-trouble.caa.go.jp",
+          "source_lang": "日语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
@@ -14954,6 +14954,24 @@
       "primary_url": "https://www.straitstimes.com/paid-press-releases/luckin-coffee-celebrates-100-stores-in-singapore-20260928",
       "cases": [
         {
+          "case_id": "case_bbcecd5dac378621",
+          "kp_id": "reczz28kfZWCcKLu",
+          "polarity": "negative",
+          "case_category": "负向-法律判例",
+          "case_title": "Spize网络点餐后台暴露顾客资料被罚两万新元",
+          "brand_or_entity": "Spize Concepts Pte Ltd",
+          "event_year": "2019",
+          "source_market": "新加坡",
+          "target_market": "新加坡",
+          "what_happened": "新加坡餐饮连锁Spize通过线上门户接受餐饮订单。公众发现网站中的呼叫中心链接可以进入订单管理界面，查看约148名顾客的个人资料。新加坡个人资料保护委员会调查后作出行政处罚决定。",
+          "business_impact": "监管机构责令企业在30日内缴纳20000新元罚款，线上订单系统的数据保护缺陷形成直接合规成本。",
+          "localization_lesson": "上线数字点餐系统前，以匿名用户和普通顾客身份测试订单后台，确保无法访问其他消费者资料。",
+          "source_url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/commissions-decisions/grounds-of-decision---spize-concepts-pte-ltd---040719.pdf#page=11",
+          "source_domain": "www.pdpc.gov.sg",
+          "source_lang": "英语",
+          "evidence_tier": "T1 一手法规/判例/官方公告"
+        },
+        {
           "case_id": "case_bfdcb3933eedc9d1",
           "kp_id": "reczz28kfZWCcKLu",
           "polarity": "positive",
@@ -14972,22 +14990,22 @@
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
-          "case_id": "case_412b4ad8e16217e2",
+          "case_id": "case_fa44fae41b1e341e",
           "kp_id": "reczz28kfZWCcKLu",
           "polarity": "positive",
           "case_category": "正向-营销成功",
-          "case_title": "Kenangan Coffee 以免排队积分体系本地化落地新马咖啡市场",
-          "brand_or_entity": "Kenangan Coffee（Kopi Kenangan）",
-          "event_year": "2024",
-          "source_market": "印度尼西亚",
-          "target_market": "新加坡 马来西亚",
-          "what_happened": "印尼咖啡独角兽 Kopi Kenangan 以 Kenangan Coffee 品牌落地新加坡、马来西亚及台湾市场，通过手机应用打造免排队预先下单与糖度冰量小料客制化体验，并深度绑定 Kenangan 积分返现会员生态提升日常复购率。",
-          "business_impact": "成功将印尼新零售咖啡模式跨国复制至新加坡与马来西亚，建立高频私域会员复购池。",
-          "localization_lesson": "跨国饮品拓展须把点单应用、本土甜度偏好与积分返现三者打通，形成低摩擦日常习惯。",
-          "source_url": "https://kenanganglobal.com/id/en/download",
-          "source_domain": "kenanganglobal.com",
+          "case_title": "麦当劳将新加坡椰浆饭改造成限时汉堡并售罄",
+          "brand_or_entity": "McDonalds Singapore",
+          "event_year": "2017",
+          "source_market": "美国",
+          "target_market": "新加坡",
+          "what_happened": "麦当劳新加坡于七月推出椰浆饭汉堡，将当地消费者熟悉的传统餐食风味转化为连锁快餐的便携产品，以限时新品形式进入市场。该产品此后多次回归新加坡菜单。",
+          "business_impact": "《海峡时报》报道，椰浆饭汉堡首次上市两周内售罄，品牌后来再次推出该产品。",
+          "localization_lesson": "选择当地已有消费认知的代表性食物，将其改造成适配品牌出餐和携带方式的限时新品。",
+          "source_url": "https://www.straitstimes.com/life/food/rice-to-the-occasion-bold-new-twists-on-nasi-lemak-with-familiar-tastes",
+          "source_domain": "www.straitstimes.com",
           "source_lang": "英语",
-          "evidence_tier": "T1 一手法规/判例/官方公告"
+          "evidence_tier": "T2 权威媒体/具名词条学术"
         },
         {
           "case_id": "case_f3e0069de88af729",
@@ -15042,24 +15060,6 @@
           "source_domain": "ir.timschina.com",
           "source_lang": "英语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
-        },
-        {
-          "case_id": "case_008df53dc90311de",
-          "kp_id": "reczz28kfZWCcKLu",
-          "polarity": "negative",
-          "case_category": "负向-公关灾难",
-          "case_title": "面包新语新加坡瓶装豆浆贴牌现制风波遭消协警告",
-          "brand_or_entity": "面包新语（BreadTalk）",
-          "event_year": "2015",
-          "source_market": "新加坡",
-          "target_market": "新加坡",
-          "what_happened": "二零一五年八月，新加坡面包新语被曝光将市售杨协成盒装豆浆重新灌装进门店瓶子，标榜为现制饮品加价销售。事件引发当地消费者抵制情绪及新加坡消费者协会警告，品牌随即下架该产品、公开道歉并赠送免费肉松面包致歉。",
-          "business_impact": "涉事饮品全面下架，品牌诚信与定价公信力受损，并招致消协公开警告与危机公关成本。",
-          "localization_lesson": "餐饮宣传中现制与工艺宣称必须与真实供应链严格一致，高透明度市场对包装欺诈零容忍。",
-          "source_url": "https://www.channelnewsasia.com/singapore/breadtalk-give-away-50000-pork-floss-buns-after-soya-bean-milk-saga-5819231",
-          "source_domain": "www.channelnewsasia.com",
-          "source_lang": "英语",
-          "evidence_tier": "T2 权威媒体/具名词条学术"
         }
       ],
       "rules": [
@@ -15512,22 +15512,22 @@
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
-          "case_id": "case_c0fdc1f871759e0a",
+          "case_id": "case_17fc0d92a021f69b",
           "kp_id": "reczz28kpYbtzhDK",
-          "polarity": "positive",
-          "case_category": "正向-产品成功",
-          "case_title": "奔驰DRIVE PILOT在德国获批将自动驾驶速度提升至95公里",
-          "brand_or_entity": "Mercedes-Benz",
-          "event_year": "2024",
-          "source_market": "德国",
-          "target_market": "德国",
-          "what_happened": "奔驰更新DRIVE PILOT有条件自动驾驶系统，并于2024年12月宣布获得德国联邦机动车运输管理局批准。升级版本允许车辆在符合规定的高速公路条件下以最高每小时95公里运行，适用于S级和EQS车型。",
-          "business_impact": "新版系统取得德国监管批准，为2025年春季在当地销售相关车型选装功能扫清准入障碍。",
-          "localization_lesson": "智能驾驶功能应按目标国批准的道路、速度和使用条件配置，取得许可后再开放销售。",
-          "source_url": "https://group.mercedes-benz.com/technologie/autonomes-fahren/fahren/drive-pilot-95-kmh.html?trk=article-ssr-frontend-pulse_little-text-block",
-          "source_domain": "group.mercedes-benz.com",
-          "source_lang": "德语",
-          "evidence_tier": "T1 一手法规/判例/官方公告"
+          "polarity": "negative",
+          "case_category": "负向-法律判例",
+          "case_title": "斯特兰蒂斯因车门与仪表软件缺陷在德国KBA备案召回",
+          "brand_or_entity": "Stellantis N.V.（斯特兰蒂斯集团）",
+          "event_year": "2024-2025",
+          "source_market": "欧洲",
+          "target_market": "德国及欧洲",
+          "what_happened": "欧洲主流车企集团斯特兰蒂斯因车辆安全模块车门把手控制软件漏洞及电子仪表盘显示异常问题，在德国联邦机动车运输管理局KBA监督下发布正式软件召回通报，按欧盟车辆型式认证法规强制推进合规修复。",
+          "business_impact": "即便传统欧洲本土巨头也须为座舱与控制软件缺陷承担法定召回与售后整改成本。",
+          "localization_lesson": "欧盟KBA与联合国法规对软件更新管控趋严，跨国车企必须建立完整可追溯的软件升级审计链。",
+          "source_url": "https://gaga.ba/en/blog/stellantis-opoziv-vrata-peugeot-opel-citroen-2026",
+          "source_domain": "gaga.ba",
+          "source_lang": "波斯尼亚语",
+          "evidence_tier": "T2 权威媒体/具名词条学术"
         }
       ],
       "rules": [
@@ -17427,20 +17427,38 @@
       "primary_url": "https://ag.ny.gov/attorney-general-james-secures-1675-million-doordash-cheating-delivery-workers-out-tips",
       "cases": [
         {
-          "case_id": "case_d2d9508439127d2c",
+          "case_id": "case_e0f9ed39de599f11",
           "kp_id": "reczz28mVLzpT5VV",
           "polarity": "negative",
           "case_category": "负向-法律判例",
-          "case_title": "Grubhub隐形配送费与虚标骑手收入遭FTC重罚2500万美元",
-          "brand_or_entity": "Grubhub / 美国联邦贸易委员会与伊利诺伊州总检察长办公室",
-          "event_year": "2024",
+          "case_title": "Spark配送报酬与小费披露争议引发1亿美元和解",
+          "brand_or_entity": "Walmart Spark Driver",
+          "event_year": "2026",
           "source_market": "美国",
           "target_market": "美国",
-          "what_happened": "美国外卖平台Grubhub在订单结算页隐藏多项附加费、虚构会员权益并夸大骑手宣传时薪，同时在未获餐厅授权的情况下擅自上架商家菜单。美国联邦贸易委员会与伊利诺伊州总检察长联合起诉其涉嫌欺诈性收费与误导劳工。",
-          "business_impact": "Grubhub最终达成2500万美元和解协议，用于向受损消费者与骑手发放赔款，品牌公信力受损。",
-          "localization_lesson": "本地收费与薪酬披露须严格对齐消费者直觉与监管口径，任何隐形加价或夸大收益都将触发重罚。",
-          "source_url": "https://www.ftc.gov/news-events/news/press-releases/2024/12/ftc-illinois-attorney-general-take-action-against-grubhub-harming-diners-workers-small-businesses",
-          "source_domain": "www.ftc.gov",
+          "what_happened": "美国联邦贸易委员会及多州总检察长指控Walmart在Spark配送项目中误导司机和顾客，部分订单未将承诺的小费全额转给司机，接单界面展示的预估报酬也存在争议。双方于2026年达成和解。",
+          "business_impact": "全国和解金额达1亿美元，包括最高7900万美元司机补偿，并要求实施收入核验及十年年度报告。",
+          "localization_lesson": "接单预估、顾客付款和司机实收必须逐单核对，所有小费变更均需留存可追溯记录。",
+          "source_url": "https://coag.gov/press-releases/weiser-ftc-reach-100m-nationwide-settlement-with-walmart/",
+          "source_domain": "coag.gov",
+          "source_lang": "英语",
+          "evidence_tier": "T1 一手法规/判例/官方公告"
+        },
+        {
+          "case_id": "case_52bb53ac0c50248a",
+          "kp_id": "reczz28mVLzpT5VV",
+          "polarity": "positive",
+          "case_category": "正向-产品成功",
+          "case_title": "Lyft通过自主设置默认小费提升司机打赏收入",
+          "brand_or_entity": "Lyft",
+          "event_year": "2025",
+          "source_market": "美国",
+          "target_market": "美国",
+          "what_happened": "Lyft针对乘客容易忘记打赏的问题开展分组实验，分别测试不发送通知、普通小费提醒以及包含当地其他乘客打赏数据的提醒，并允许乘客自主设置每次行程的默认小费。",
+          "business_impact": "两周实验后，设置默认小费的乘客人数增长4000%，收到提醒的乘客比对照组多支付6美元小费。",
+          "localization_lesson": "在有打赏习惯的市场允许用户主动设置默认小费，通过对照实验验证提醒效果。",
+          "source_url": "https://www.lyft.com/blog/posts/lyft-tipping-how-much-increase-earnings",
+          "source_domain": "www.lyft.com",
           "source_lang": "英语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
@@ -17499,38 +17517,20 @@
           "evidence_tier": "T2 权威媒体/具名词条学术"
         },
         {
-          "case_id": "case_ff968b6ac5c29997",
+          "case_id": "case_d2d9508439127d2c",
           "kp_id": "reczz28mVLzpT5VV",
           "polarity": "negative",
           "case_category": "负向-法律判例",
-          "case_title": "DoorDash以消费者小费抵扣保底报酬达成1675万美元和解",
-          "brand_or_entity": "DoorDash / 纽约州总检察长办公室",
-          "event_year": "2025",
+          "case_title": "Grubhub隐形配送费与虚标骑手收入遭FTC重罚2500万美元",
+          "brand_or_entity": "Grubhub / 美国联邦贸易委员会与伊利诺伊州总检察长办公室",
+          "event_year": "2024",
           "source_market": "美国",
           "target_market": "美国",
-          "what_happened": "纽约州总检察长调查发现，DoorDash在2017年5月至2019年9月期间采用保底报酬机制，将消费者支付的小费用于补足承诺给配送员的收入，消费者增加小费后平台自身承担的支付金额随之减少。",
-          "business_impact": "DoorDash达成1675万美元和解，超过6万名纽约州配送员可能符合补偿资格。",
-          "localization_lesson": "小费必须与平台承诺的基础报酬分别核算，测试增加小费是否导致平台应付金额下降。",
-          "source_url": "https://ag.ny.gov/press-release/2025/attorney-general-james-secures-1675-million-doordash-cheating-delivery-workers",
-          "source_domain": "ag.ny.gov",
-          "source_lang": "英语",
-          "evidence_tier": "T1 一手法规/判例/官方公告"
-        },
-        {
-          "case_id": "case_463edb62a2902003",
-          "kp_id": "reczz28mVLzpT5VV",
-          "polarity": "negative",
-          "case_category": "负向-法律判例",
-          "case_title": "Instacart以默认服务费替代小费引发消费者欺骗诉讼",
-          "brand_or_entity": "Instacart / 华盛顿哥伦比亚特区总检察长办公室",
-          "event_year": "2022",
-          "source_market": "美国",
-          "target_market": "美国",
-          "what_happened": "Instacart于2016年将原本的小费选项替换为默认比例同为10%的可调整服务费。华盛顿哥伦比亚特区总检察长指控该设计误导消费者以为费用归配送人员所有，实际资金由平台收取。",
-          "business_impact": "和解总额约254万美元，其中180万美元处理消费者欺骗指控，另约73.9万美元涉及税款。",
-          "localization_lesson": "结算页面必须分别标明服务费与小费的收款主体、计算方式及用途，避免沿用误导性默认值。",
-          "source_url": "https://oag.dc.gov/release/ag-racine-announces-instacart-must-pay-254-million",
-          "source_domain": "oag.dc.gov",
+          "what_happened": "美国外卖平台Grubhub在订单结算页隐藏多项附加费、虚构会员权益并夸大骑手宣传时薪，同时在未获餐厅授权的情况下擅自上架商家菜单。美国联邦贸易委员会与伊利诺伊州总检察长联合起诉其涉嫌欺诈性收费与误导劳工。",
+          "business_impact": "Grubhub最终达成2500万美元和解协议，用于向受损消费者与骑手发放赔款，品牌公信力受损。",
+          "localization_lesson": "本地收费与薪酬披露须严格对齐消费者直觉与监管口径，任何隐形加价或夸大收益都将触发重罚。",
+          "source_url": "https://www.ftc.gov/news-events/news/press-releases/2024/12/ftc-illinois-attorney-general-take-action-against-grubhub-harming-diners-workers-small-businesses",
+          "source_domain": "www.ftc.gov",
           "source_lang": "英语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         }
@@ -17544,6 +17544,17 @@
           "check_trigger": "新增配送或出行市场、上线打赏功能、调整默认小费比例、服务费名称、骑手保底报酬或结算算法时。",
           "test_step": "针对相同订单分别输入零小费、固定金额小费及不同比例小费，逐笔核对消费者账单、平台收入、配送员基础报酬和到账明细。测试取消打赏、退款及拒绝打赏后的服务流程。在韩国分别针对外卖、出租车和餐饮场景开展本地用户测试，对比无打赏、免费感谢及自愿打赏三种方案。",
           "acceptance_criteria": "小费与服务费分别展示收款主体和金额。承诺全额归配送员的小费须全额到账，增加小费不得减少平台承诺的基础报酬。零小费用户可正常完成交易。韩国各业务场景须独立验证消费者接受度，未通过当地验证前关闭默认打赏入口，禁止将单一行业调查结果推广至全部服务行业。",
+          "triage_default": "配置化适配",
+          "severity": "Critical"
+        },
+        {
+          "rule_id": "rule_feeb9fe4521b276a",
+          "rule_layer": "L2-支付契约与售后",
+          "target_markets": "美国, 韩国",
+          "applicable_vertical": "餐饮与文旅, 金融与支付, 即时配送, 网约车",
+          "check_trigger": "新增小费入口、默认打赏金额、配送保底报酬、第三方商户代收或订单结算算法变更时",
+          "test_step": "分别在美国和韩国创建同路线同金额的零小费与有小费订单，核对顾客付款页、接单预估、平台基础报酬和服务人员实收。追加退款、改派、多人履约及商户代收测试，逐笔追踪资金流向。",
+          "acceptance_criteria": "美国订单中承诺归服务人员的小费全额可追溯，平台不得通过未披露的基础报酬调整抵扣。韩国默认不预选小费，零打赏可以正常下单和履约。所有市场的费用说明、实际扣款与最终结算完全一致。",
           "triage_default": "配置化适配",
           "severity": "Critical"
         }
@@ -17728,24 +17739,6 @@
       "primary_url": "https://ubamaster.com/tip/",
       "cases": [
         {
-          "case_id": "case_6a59cb9b6c6358d2",
-          "kp_id": "reczz28mVLzpWHLA",
-          "polarity": "negative",
-          "case_category": "负向-法律判例",
-          "case_title": "Drizly未确保酒类配送小费交付骑手赔偿400万美元",
-          "brand_or_entity": "Drizly",
-          "event_year": "2024",
-          "source_market": "美国",
-          "target_market": "美国",
-          "what_happened": "纽约州总检察长调查发现，酒类配送平台Drizly向消费者暗示小费将直接交给配送员，实际却将相关款项转给酒类商店经营者自行分配，且没有建立确保配送员实际收到小费的核验机制。",
-          "business_impact": "Drizly同意支付400万美元赔偿，涉及纽约州2453家商店的8300余名配送人员。",
-          "localization_lesson": "平台承诺小费归属时，应贯通商户结算与配送员到账记录，逐笔验证最终收款人。",
-          "source_url": "https://ag.ny.gov/press-release/2024/attorney-general-james-recovers-4-million-drizly-former-delivery-workers",
-          "source_domain": "ag.ny.gov",
-          "source_lang": "英语",
-          "evidence_tier": "T1 一手法规/判例/官方公告"
-        },
-        {
           "case_id": "case_5071e9d4aaf28bff",
           "kp_id": "reczz28mVLzpWHLA",
           "polarity": "positive",
@@ -17832,6 +17825,24 @@
           "localization_lesson": "根据当地客单价及支付习惯校准建议小费档位，保留自定义金额，并通过分组试验验证实际收入变化。",
           "source_url": "https://www.lyft.com/hub/posts/highertips",
           "source_domain": "www.lyft.com",
+          "source_lang": "英语",
+          "evidence_tier": "T1 一手法规/判例/官方公告"
+        },
+        {
+          "case_id": "case_3e39069d39604f6e",
+          "kp_id": "reczz28mVLzpWHLA",
+          "polarity": "positive",
+          "case_category": "正向-产品成功",
+          "case_title": "Instacart五星评价后追加小费提示使合资格订单小费提高6%",
+          "brand_or_entity": "Instacart",
+          "event_year": "2022",
+          "source_market": "美国",
+          "target_market": "美国",
+          "what_happened": "美国生鲜配送平台Instacart调整消费者应用中的小费交互，在顾客为购物配送员给出五星评价后，提示顾客考虑追加小费。平台先通过数月试点观察符合条件订单的小费变化，再公布产品调整及测试结果。",
+          "business_impact": "平台公布的试点数据显示，符合条件订单的配送员小费收入提高6%。",
+          "localization_lesson": "将追加小费提示与履约后的满意度评价关联，分别测量配送员收入、用户跳过率及重复消费变化。",
+          "source_url": "https://company.instacart.com/shopper-community/encouraging-higher-tips",
+          "source_domain": "company.instacart.com",
           "source_lang": "英语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         }
