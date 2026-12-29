@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-29 02:06 UTC",
+    "generated_at": "2026-12-29 06:58 UTC",
     "brand": "CreateWithHao · Global Business Expansion Pre-Flight & Strategy Engine",
     "master_db_stats": {
       "total_knowledge_points": 17474,
       "s_tier_knowledge_points": 12312,
-      "unique_canonical_cases": 198075,
-      "unique_canonical_urls": 189038,
-      "kp_case_links": 221887,
-      "total_cases_in_local_db": 198075,
-      "real_case_rows": 221887,
+      "unique_canonical_cases": 199934,
+      "unique_canonical_urls": 190941,
+      "kp_case_links": 223943,
+      "total_cases_in_local_db": 199934,
+      "real_case_rows": 223943,
       "kps_with_non_seed_cases": 17474,
-      "kps_with_all_four_quadrants": 16042,
-      "canonical_cases_with_t1_evidence": 82456,
-      "crawled_4quad_cases_in_local_db": 204413,
-      "unique_commercial_brands": 130987,
-      "unique_authoritative_domains": 57736,
-      "total_executable_rules": 36038,
+      "kps_with_all_four_quadrants": 16068,
+      "canonical_cases_with_t1_evidence": 83654,
+      "crawled_4quad_cases_in_local_db": 206469,
+      "unique_commercial_brands": 132689,
+      "unique_authoritative_domains": 58403,
+      "total_executable_rules": 36634,
       "canonical_regions": 224,
       "canonical_languages_incl_zh": 63,
       "commercial_verticals": 12
@@ -720,7 +720,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 1465,
-        "master_matched_cases": 17664,
+        "master_matched_cases": 17789,
         "active_work_orders": 13
       },
       "verdict": {
@@ -2609,7 +2609,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 6258,
-        "master_matched_cases": 73195,
+        "master_matched_cases": 73872,
         "active_work_orders": 13
       },
       "verdict": {
@@ -4505,7 +4505,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 1995,
-        "master_matched_cases": 23707,
+        "master_matched_cases": 23895,
         "active_work_orders": 13
       },
       "verdict": {
@@ -6392,7 +6392,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 4469,
-        "master_matched_cases": 52158,
+        "master_matched_cases": 52577,
         "active_work_orders": 13
       },
       "verdict": {
@@ -6688,24 +6688,6 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_6f23018eecdf068f",
-              "kp_id": "reczz28mUqzMCDX1",
-              "polarity": "negative",
-              "case_category": "负向-商业受挫",
-              "case_title": "任天堂两款抽卡手游因比利时反开箱赌博法彻底下架停服",
-              "brand_or_entity": "Nintendo",
-              "event_year": "2019",
-              "source_market": "日本",
-              "target_market": "比利时",
-              "what_happened": "自2018年比利时博彩监管机构将游戏内付费随机抽卡宝箱定性为违法赌博后，任天堂评估旗下手游《动物森友会：口袋露营广场》与《火焰之纹章 英雄》核心变现高度依赖随机抽卡，未选择重做无抽卡版本，于2019年主动从比利时停服下架。",
-              "business_impact": "两款主力手游彻底退出比利时应用商店，直接损失该国存量玩家活跃与长期游戏内购商业营收。",
-              "localization_lesson": "欧洲部分国家将付费随机开箱纳入赌博监管，全球化手游应预留按地区切换直购商城的机制开关。",
-              "source_url": "https://www.gamedeveloper.com/business/nintendo-is-pulling-two-mobile-games-from-belgium-over-loot-box-laws",
-              "source_domain": "www.gamedeveloper.com",
-              "source_lang": "英语",
-              "evidence_tier": "T2 权威媒体/具名词条学术"
-            },
-            {
               "case_id": "case_09ae17538e4264cf",
               "kp_id": "reczz28mUqzMCDX1",
               "polarity": "negative",
@@ -6740,6 +6722,24 @@
               "source_domain": "www.stateagreport.com",
               "source_lang": "英语",
               "evidence_tier": "T2 权威媒体/具名词条学术"
+            },
+            {
+              "case_id": "case_e3f113e92ebddaf3",
+              "kp_id": "reczz28mUqzMCDX1",
+              "polarity": "negative",
+              "case_category": "负向-法律判例",
+              "case_title": "Tilting Point《海绵宝宝》手游因误配广告SDK与年龄门禁被罚",
+              "brand_or_entity": "Tilting Point Media",
+              "event_year": "2024",
+              "source_market": "美国",
+              "target_market": "美国",
+              "what_happened": "2024年加州总检察长与洛杉矶检察官指控游戏发行商Tilting Point在《海绵宝宝》手游中明知有儿童玩家，仍未正确配置第三方广告追踪SDK导致非法共享儿童数据，且年龄校验默认填写早年出生年份诱导跳过审核。",
+              "business_impact": "公司支付50万美元和解金，并被勒令全面排查第三方广告SDK合规配置及重构年龄门禁弹窗。",
+              "localization_lesson": "年龄选择弹窗若预设成年出生年份会被认定为暗黑引导，且发行商须对第三方广告SDK合规负全责。",
+              "source_url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-la-city-attorney-feldstein-soto-announce-500000",
+              "source_domain": "oag.ca.gov",
+              "source_lang": "英语",
+              "evidence_tier": "T1 一手法规/判例/官方公告"
             }
           ]
         },
@@ -6770,26 +6770,26 @@
           "test_step": "使用法国地区测试账户完整执行充值、随机结果生成、购买确认、放弃购买、再次抽取及物品转让流程。逐项记录真实货币成本、结果确定时间、概率披露、奖励可变现性和未成年人访问限制。分别核查赌博监管、可货币化数字物品游戏制度及消费者保护要求，并测试固定价格销售、购买前预览及关闭随机付费三种备选方案。",
           "acceptance_criteria": "所有随机付费功能均具有可追溯的法国适用法规分类和合规审查记录。购买前完整展示应披露的价格、概率及限制条件。采用预览方案时，实际交付物必须与预览一致，放弃购买不得自动扣款。涉及强制领取、可变现奖励或连续付费的机制须单独通过审查。不得将预览功能本身视为监管豁免依据，未通过审查的功能禁止在法国开放。",
           "execution_routing": "内部产研/运营参数开关配置（预计 1–3 人天）",
-          "meeting_line": "周会定调：Cognosphere (HoYoverse) / 美国联邦贸易委员会（2025）已因同类问题遭遇法律判例；建议参考 Psyonix 的做法，按【配置化适配】派单闭环，验收达标后放行。",
+          "meeting_line": "周会定调：Sony Interactive Entertainment / 奥地利最高法院（2024）已因同类问题遭遇法律判例；建议参考 Psyonix 的做法，按【配置化适配】派单闭环，验收达标后放行。",
           "default_status": "排期采纳",
           "cases": [
             {
-              "case_id": "case_f9d57446de79e733",
+              "case_id": "case_896d02b7ca28e49c",
               "kp_id": "reczz28mUr2ErHiq",
               "polarity": "negative",
               "case_category": "负向-法律判例",
-              "case_title": "米哈游海外主体因《原神》儿童隐私及不透明抽卡设计遭FTC重罚",
-              "brand_or_entity": "Cognosphere (HoYoverse) / 美国联邦贸易委员会",
-              "event_year": "2025",
-              "source_market": "中国",
-              "target_market": "美国",
-              "what_happened": "美国联邦贸易委员会指控《原神》海外发行主体Cognosphere未获父母同意即收集13岁以下儿童个人数据，同时通过多层虚拟货币换算与随机抽卡机制向未成年玩家模糊展示真实消费成本与中奖概率，误导青少年非理性氪金。",
-              "business_impact": "企业同意支付2000万美元民事和解金，并在美国区强制增设年龄验证及16岁以下玩家购买须家长同意的硬性限制。",
-              "localization_lesson": "跨境发行抽卡类产品须严守目标市场未成年人隐私法与明码标价规则，不可借多层代币掩盖真实单次抽取成本。",
-              "source_url": "https://www.ftc.gov/business-guidance/blog/2025/01/level-tips-businesses-ftcs-settlement-genshin-impact-developer-hoyoverse",
-              "source_domain": "www.ftc.gov",
+              "case_title": "索尼PlayStation商店因涉足球游戏卡包开箱在奥地利遭遇多年连环退款诉讼",
+              "brand_or_entity": "Sony Interactive Entertainment / 奥地利最高法院",
+              "event_year": "2024",
+              "source_market": "日本",
+              "target_market": "奥地利",
+              "what_happened": "在奥地利诉讼融资机构支持下，多名玩家将PlayStation商店运营方索尼告上法庭，主张平台上热销的随机球员卡包构成无牌网络赌博。维也纳等地方法院一审曾判令索尼向玩家全额退款，案件历经多年拉锯直至奥地利最高法院终审认定其属技巧混合型玩法才推翻退款令。",
+              "business_impact": "虽终审免于大规模赔付，但索尼及主机渠道在奥地利背负多年巨额诉讼费与监管不确定性，冲击欧洲主营收市场预期。",
+              "localization_lesson": "欧洲各国对随机卡包是否构成赌博的司法口径差异明显，渠道方与发行方须提前为高频消费模式准备区域隔离预案。",
+              "source_url": "https://www.gamesmarket.global/austrian-supreme-court-lootboxes-are-not-always-gambling/",
+              "source_domain": "www.gamesmarket.global",
               "source_lang": "英语",
-              "evidence_tier": "T1 一手法规/判例/官方公告"
+              "evidence_tier": "T2 权威媒体/具名词条学术"
             },
             {
               "case_id": "case_ef5a685e2970da1b",
@@ -6864,20 +6864,20 @@
               "evidence_tier": "T2 权威媒体/具名词条学术"
             },
             {
-              "case_id": "case_896d02b7ca28e49c",
+              "case_id": "case_8811861ee7608636",
               "kp_id": "reczz28mUr2ErHiq",
               "polarity": "negative",
               "case_category": "负向-法律判例",
-              "case_title": "索尼PlayStation商店因涉足球游戏卡包开箱在奥地利遭遇多年连环退款诉讼",
-              "brand_or_entity": "Sony Interactive Entertainment / 奥地利最高法院",
+              "case_title": "比利时安特卫普法院裁定苹果应用商店须对违规开箱游戏承担平台责任",
+              "brand_or_entity": "Apple / 比利时安特卫普企业法院",
               "event_year": "2024",
-              "source_market": "日本",
-              "target_market": "奥地利",
-              "what_happened": "在奥地利诉讼融资机构支持下，多名玩家将PlayStation商店运营方索尼告上法庭，主张平台上热销的随机球员卡包构成无牌网络赌博。维也纳等地方法院一审曾判令索尼向玩家全额退款，案件历经多年拉锯直至奥地利最高法院终审认定其属技巧混合型玩法才推翻退款令。",
-              "business_impact": "虽终审免于大规模赔付，但索尼及主机渠道在奥地利背负多年巨额诉讼费与监管不确定性，冲击欧洲主营收市场预期。",
-              "localization_lesson": "欧洲各国对随机卡包是否构成赌博的司法口径差异明显，渠道方与发行方须提前为高频消费模式准备区域隔离预案。",
-              "source_url": "https://www.gamesmarket.global/austrian-supreme-court-lootboxes-are-not-always-gambling/",
-              "source_domain": "www.gamesmarket.global",
+              "source_market": "美国",
+              "target_market": "比利时",
+              "what_happened": "比利时早在2018年即将付费随机开箱定性为非法赌博，此后安特卫普企业法院在LS诉Apple案中进一步审查数字应用商店的分发责任，明确平台方在当地上架并抽成含有未获许可付费随机战利品箱的第三方应用时，同样面临违法分发与连带合规追责风险。",
+              "business_impact": "倒逼应用商店收紧比利时区含付费随机机制游戏的审核与下架机制，显著抬高应用分发平台的本地合规审查成本。",
+              "localization_lesson": "在将付费开箱认定为刑事赌博的司法辖区，不仅游戏研发商，连分发平台与渠道方也须配置区域性功能屏蔽门禁。",
+              "source_url": "https://www.taylorwessing.com/zh-hant/insights-and-events/insights/2025/03/an-iphone-a-gambling-problem-and-the-loot-box-debate",
+              "source_domain": "www.taylorwessing.com",
               "source_lang": "英语",
               "evidence_tier": "T2 权威媒体/具名词条学术"
             }
@@ -6969,24 +6969,6 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_91057daa3c0776ef",
-              "kp_id": "reczz28kfYp14nV3",
-              "polarity": "negative",
-              "case_category": "负向-公关灾难",
-              "case_title": "微软因韩国宵禁法将《我的世界》划为19岁成人专用引爆抗议并催生修法",
-              "brand_or_entity": "Microsoft（微软 Xbox 韩国区 /《我的世界》）",
-              "event_year": "2021",
-              "source_market": "美国",
-              "target_market": "韩国",
-              "what_happened": "2021年微软强制将《我的世界》账号并入Xbox体系。因不愿为韩国青少年午夜宵禁法单独开发分时验证模块，微软直接把韩国区Xbox账号设为19岁以上专用，使合家欢游戏突变成人限制级，引爆韩国玩家请愿抗议并促使国会同年废除宵禁法。",
-              "business_impact": "品牌在韩口碑受挫且青少年用户流失风险剧增，同时直接倒逼韩国数字游戏监管转向家长自律。",
-              "localization_lesson": "用全球一刀切的高龄门槛规避本地复杂未成年合规，在青少年主力品类中容易引爆舆论反噬。",
-              "source_url": "https://www.koreaherald.com/article/2647258",
-              "source_domain": "www.koreaherald.com",
-              "source_lang": "英语",
-              "evidence_tier": "T2 权威媒体/具名词条学术"
-            },
-            {
               "case_id": "case_44f490262b2c42d0",
               "kp_id": "reczz28kfYp14nV3",
               "polarity": "negative",
@@ -7020,6 +7002,24 @@
               "source_url": "https://www.koreaherald.com/article/12184",
               "source_domain": "www.koreaherald.com",
               "source_lang": "英语",
+              "evidence_tier": "T2 权威媒体/具名词条学术"
+            },
+            {
+              "case_id": "case_b0be50f7633dbec7",
+              "kp_id": "reczz28kfYp14nV3",
+              "polarity": "negative",
+              "case_category": "负向-商业受挫",
+              "case_title": "索尼为适配韩国游戏时间选择制度暂停PS3网络服务",
+              "brand_or_entity": "Sony Computer Entertainment Korea",
+              "event_year": "2012",
+              "source_market": "日本",
+              "target_market": "韩国",
+              "what_happened": "索尼韩国公司为适配允许监护人选择未成年人游戏时间的制度，于2012年6月29日临时中止PS3平台的PlayStation Network服务。此次调整同时影响成年用户，部分其他设备的商店仍可使用。",
+              "business_impact": "PS3多人游戏、网络连接和商店购买暂时中断，成年人也无法正常使用相关服务。",
+              "localization_lesson": "将年龄限制与地区、设备及服务权限分离，部署前验证成年账户及非受限交易能够持续运行。",
+              "source_url": "https://zdnet.co.kr/view/?no=20120629141501",
+              "source_domain": "zdnet.co.kr",
+              "source_lang": "韩语",
               "evidence_tier": "T2 权威媒体/具名词条学术"
             }
           ]
@@ -8185,22 +8185,22 @@
           "default_status": "排期采纳",
           "cases": [
             {
-              "case_id": "case_f9d57446de79e733",
+              "case_id": "case_896d02b7ca28e49c",
               "kp_id": "reczz28mUr2ErHiq",
               "polarity": "negative",
               "case_category": "负向-法律判例",
-              "case_title": "米哈游海外主体因《原神》儿童隐私及不透明抽卡设计遭FTC重罚",
-              "brand_or_entity": "Cognosphere (HoYoverse) / 美国联邦贸易委员会",
-              "event_year": "2025",
-              "source_market": "中国",
-              "target_market": "美国",
-              "what_happened": "美国联邦贸易委员会指控《原神》海外发行主体Cognosphere未获父母同意即收集13岁以下儿童个人数据，同时通过多层虚拟货币换算与随机抽卡机制向未成年玩家模糊展示真实消费成本与中奖概率，误导青少年非理性氪金。",
-              "business_impact": "企业同意支付2000万美元民事和解金，并在美国区强制增设年龄验证及16岁以下玩家购买须家长同意的硬性限制。",
-              "localization_lesson": "跨境发行抽卡类产品须严守目标市场未成年人隐私法与明码标价规则，不可借多层代币掩盖真实单次抽取成本。",
-              "source_url": "https://www.ftc.gov/business-guidance/blog/2025/01/level-tips-businesses-ftcs-settlement-genshin-impact-developer-hoyoverse",
-              "source_domain": "www.ftc.gov",
+              "case_title": "索尼PlayStation商店因涉足球游戏卡包开箱在奥地利遭遇多年连环退款诉讼",
+              "brand_or_entity": "Sony Interactive Entertainment / 奥地利最高法院",
+              "event_year": "2024",
+              "source_market": "日本",
+              "target_market": "奥地利",
+              "what_happened": "在奥地利诉讼融资机构支持下，多名玩家将PlayStation商店运营方索尼告上法庭，主张平台上热销的随机球员卡包构成无牌网络赌博。维也纳等地方法院一审曾判令索尼向玩家全额退款，案件历经多年拉锯直至奥地利最高法院终审认定其属技巧混合型玩法才推翻退款令。",
+              "business_impact": "虽终审免于大规模赔付，但索尼及主机渠道在奥地利背负多年巨额诉讼费与监管不确定性，冲击欧洲主营收市场预期。",
+              "localization_lesson": "欧洲各国对随机卡包是否构成赌博的司法口径差异明显，渠道方与发行方须提前为高频消费模式准备区域隔离预案。",
+              "source_url": "https://www.gamesmarket.global/austrian-supreme-court-lootboxes-are-not-always-gambling/",
+              "source_domain": "www.gamesmarket.global",
               "source_lang": "英语",
-              "evidence_tier": "T1 一手法规/判例/官方公告"
+              "evidence_tier": "T2 权威媒体/具名词条学术"
             },
             {
               "case_id": "case_ef5a685e2970da1b",
@@ -8287,7 +8287,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 2487,
-        "master_matched_cases": 29407,
+        "master_matched_cases": 29781,
         "active_work_orders": 13
       },
       "verdict": {
@@ -10156,43 +10156,43 @@
   "region_vertical_counts": {
     "马来西亚": {
       "kps": 237,
-      "cases": 2891
+      "cases": 2897
     },
     "沙特阿拉伯": {
       "kps": 485,
-      "cases": 5976
+      "cases": 6024
     },
     "瑞典": {
       "kps": 329,
-      "cases": 4138
+      "cases": 4193
     },
     "澳大利亚": {
       "kps": 612,
-      "cases": 7818
+      "cases": 7914
     },
     "中国": {
       "kps": 2264,
-      "cases": 28898
+      "cases": 29230
     },
     "美国": {
       "kps": 6946,
-      "cases": 88846
+      "cases": 89525
     },
     "法国": {
       "kps": 1441,
-      "cases": 18197
+      "cases": 18329
     },
     "德国": {
       "kps": 1807,
-      "cases": 23050
+      "cases": 23286
     },
     "印度尼西亚": {
       "kps": 370,
-      "cases": 4639
+      "cases": 4679
     },
     "埃及": {
       "kps": 146,
-      "cases": 1769
+      "cases": 1792
     },
     "利比亚": {
       "kps": 3,
@@ -10200,11 +10200,11 @@
     },
     "尼泊尔": {
       "kps": 36,
-      "cases": 424
+      "cases": 436
     },
     "埃塞俄比亚": {
       "kps": 35,
-      "cases": 429
+      "cases": 431
     },
     "苏丹": {
       "kps": 2,
@@ -10216,43 +10216,43 @@
     },
     "日本": {
       "kps": 2573,
-      "cases": 32478
+      "cases": 32888
     },
     "尼日利亚": {
       "kps": 109,
-      "cases": 1353
+      "cases": 1364
     },
     "英国": {
       "kps": 2611,
-      "cases": 33528
+      "cases": 33800
     },
     "俄罗斯": {
       "kps": 160,
-      "cases": 1973
+      "cases": 1984
     },
     "萨摩亚": {
       "kps": 21,
-      "cases": 225
+      "cases": 231
     },
     "新西兰": {
       "kps": 160,
-      "cases": 1888
+      "cases": 1921
     },
     "丹麦": {
       "kps": 159,
-      "cases": 1898
+      "cases": 1905
     },
     "巴拿马": {
       "kps": 13,
-      "cases": 155
+      "cases": 152
     },
     "波多黎各": {
       "kps": 5,
-      "cases": 56
+      "cases": 55
     },
     "哥伦比亚": {
       "kps": 89,
-      "cases": 1066
+      "cases": 1091
     },
     "奥斯曼帝国": {
       "kps": 1,
@@ -10260,7 +10260,7 @@
     },
     "瑞士": {
       "kps": 292,
-      "cases": 3641
+      "cases": 3699
     },
     "俄罗斯帝国": {
       "kps": 1,
@@ -10272,31 +10272,31 @@
     },
     "以色列": {
       "kps": 130,
-      "cases": 1590
+      "cases": 1610
     },
     "巴勒斯坦": {
       "kps": 15,
-      "cases": 169
+      "cases": 168
     },
     "韩国": {
       "kps": 967,
-      "cases": 12194
+      "cases": 12299
     },
     "南非": {
       "kps": 118,
-      "cases": 1487
+      "cases": 1503
     },
     "芬兰": {
       "kps": 104,
-      "cases": 1281
+      "cases": 1302
     },
     "挪威": {
       "kps": 150,
-      "cases": 1822
+      "cases": 1853
     },
     "葡萄牙": {
       "kps": 119,
-      "cases": 1432
+      "cases": 1458
     },
     "北爱尔兰": {
       "kps": 6,
@@ -10304,39 +10304,39 @@
     },
     "印度": {
       "kps": 756,
-      "cases": 9518
+      "cases": 9645
     },
     "巴基斯坦": {
       "kps": 64,
-      "cases": 753
+      "cases": 764
     },
     "墨西哥": {
       "kps": 401,
-      "cases": 4990
+      "cases": 5038
     },
     "约旦": {
       "kps": 37,
-      "cases": 412
+      "cases": 429
     },
     "黎巴嫩": {
       "kps": 32,
-      "cases": 351
+      "cases": 359
     },
     "叙利亚": {
       "kps": 23,
-      "cases": 249
+      "cases": 255
     },
     "伊拉克": {
       "kps": 28,
-      "cases": 319
+      "cases": 321
     },
     "孟加拉国": {
       "kps": 55,
-      "cases": 645
+      "cases": 655
     },
     "加拿大": {
       "kps": 376,
-      "cases": 4679
+      "cases": 4704
     },
     "格陵兰": {
       "kps": 6,
@@ -10348,35 +10348,35 @@
     },
     "土耳其": {
       "kps": 156,
-      "cases": 1886
+      "cases": 1926
     },
     "泰国": {
       "kps": 249,
-      "cases": 3154
+      "cases": 3182
     },
     "菲律宾": {
       "kps": 122,
-      "cases": 1530
+      "cases": 1541
     },
     "比利时": {
       "kps": 161,
-      "cases": 1962
+      "cases": 1956
     },
     "阿尔及利亚": {
       "kps": 23,
-      "cases": 247
+      "cases": 250
     },
     "科特迪瓦": {
       "kps": 23,
-      "cases": 281
+      "cases": 289
     },
     "伊朗": {
       "kps": 74,
-      "cases": 864
+      "cases": 873
     },
     "摩洛哥": {
       "kps": 85,
-      "cases": 1038
+      "cases": 1045
     },
     "东帝汶": {
       "kps": 2,
@@ -10384,19 +10384,19 @@
     },
     "意大利": {
       "kps": 531,
-      "cases": 6715
+      "cases": 6768
     },
     "西班牙": {
       "kps": 526,
-      "cases": 6537
+      "cases": 6606
     },
     "缅甸": {
       "kps": 22,
-      "cases": 262
+      "cases": 265
     },
     "古巴": {
       "kps": 21,
-      "cases": 233
+      "cases": 239
     },
     "保加利亚": {
       "kps": 20,
@@ -10408,43 +10408,43 @@
     },
     "新加坡": {
       "kps": 296,
-      "cases": 3814
+      "cases": 3846
     },
     "中国台湾": {
       "kps": 105,
-      "cases": 1268
+      "cases": 1298
     },
     "阿联酋": {
       "kps": 456,
-      "cases": 5703
+      "cases": 5743
     },
     "爱尔兰": {
       "kps": 150,
-      "cases": 1860
+      "cases": 1880
     },
     "肯尼亚": {
       "kps": 84,
-      "cases": 1105
+      "cases": 1112
     },
     "奥地利": {
       "kps": 128,
-      "cases": 1527
+      "cases": 1553
     },
     "波兰": {
       "kps": 127,
-      "cases": 1608
+      "cases": 1624
     },
     "荷兰": {
       "kps": 365,
-      "cases": 4510
+      "cases": 4573
     },
     "立陶宛": {
       "kps": 16,
-      "cases": 172
+      "cases": 174
     },
     "阿根廷": {
       "kps": 155,
-      "cases": 1959
+      "cases": 1981
     },
     "苏格兰": {
       "kps": 14,
@@ -10464,7 +10464,7 @@
     },
     "乌克兰": {
       "kps": 53,
-      "cases": 639
+      "cases": 653
     },
     "老挝": {
       "kps": 15,
@@ -10472,11 +10472,11 @@
     },
     "布隆迪": {
       "kps": 2,
-      "cases": 18
+      "cases": 23
     },
     "卢旺达": {
       "kps": 13,
-      "cases": 164
+      "cases": 165
     },
     "冈比亚": {
       "kps": 3,
@@ -10496,23 +10496,23 @@
     },
     "克罗地亚": {
       "kps": 21,
-      "cases": 251
+      "cases": 261
     },
     "塞内加尔": {
       "kps": 24,
-      "cases": 288
+      "cases": 290
     },
     "罗马尼亚": {
       "kps": 21,
-      "cases": 256
+      "cases": 265
     },
     "希腊": {
       "kps": 70,
-      "cases": 877
+      "cases": 884
     },
     "欧盟": {
       "kps": 910,
-      "cases": 12617
+      "cases": 12603
     },
     "文莱": {
       "kps": 7,
@@ -10524,7 +10524,7 @@
     },
     "阿曼": {
       "kps": 18,
-      "cases": 203
+      "cases": 207
     },
     "根西岛": {
       "kps": 1,
@@ -10532,11 +10532,11 @@
     },
     "厄瓜多尔": {
       "kps": 14,
-      "cases": 167
+      "cases": 172
     },
     "加纳": {
       "kps": 47,
-      "cases": 562
+      "cases": 564
     },
     "北美": {
       "kps": 3,
@@ -10544,7 +10544,7 @@
     },
     "巴西": {
       "kps": 474,
-      "cases": 6127
+      "cases": 6208
     },
     "贝宁": {
       "kps": 9,
@@ -10556,7 +10556,7 @@
     },
     "中国香港": {
       "kps": 104,
-      "cases": 1293
+      "cases": 1327
     },
     "英格兰": {
       "kps": 26,
@@ -10564,7 +10564,7 @@
     },
     "阿富汗": {
       "kps": 22,
-      "cases": 245
+      "cases": 246
     },
     "南斯拉夫": {
       "kps": 2,
@@ -10572,15 +10572,15 @@
     },
     "欧洲": {
       "kps": 331,
-      "cases": 4183
+      "cases": 4254
     },
     "卡塔尔": {
       "kps": 66,
-      "cases": 824
+      "cases": 827
     },
     "越南": {
       "kps": 173,
-      "cases": 2151
+      "cases": 2188
     },
     "百慕大": {
       "kps": 1,
@@ -10588,7 +10588,7 @@
     },
     "苏联": {
       "kps": 5,
-      "cases": 46
+      "cases": 49
     },
     "格鲁吉亚": {
       "kps": 13,
@@ -10604,23 +10604,23 @@
     },
     "冰岛": {
       "kps": 33,
-      "cases": 379
+      "cases": 386
     },
     "索马里": {
       "kps": 14,
-      "cases": 145
+      "cases": 155
     },
     "乌干达": {
       "kps": 16,
-      "cases": 205
+      "cases": 211
     },
     "坦桑尼亚": {
       "kps": 21,
-      "cases": 246
+      "cases": 252
     },
     "巴拉圭": {
       "kps": 7,
-      "cases": 77
+      "cases": 76
     },
     "牙买加": {
       "kps": 17,
@@ -10648,27 +10648,27 @@
     },
     "捷克": {
       "kps": 60,
-      "cases": 731
+      "cases": 745
     },
     "智利": {
       "kps": 75,
-      "cases": 933
+      "cases": 949
     },
     "秘鲁": {
       "kps": 54,
-      "cases": 672
+      "cases": 682
     },
     "匈牙利": {
       "kps": 60,
-      "cases": 784
+      "cases": 787
     },
     "全球": {
       "kps": 706,
-      "cases": 8971
+      "cases": 8985
     },
     "危地马拉": {
       "kps": 12,
-      "cases": 132
+      "cases": 130
     },
     "布基纳法索": {
       "kps": 5,
@@ -10676,7 +10676,7 @@
     },
     "喀麦隆": {
       "kps": 14,
-      "cases": 158
+      "cases": 155
     },
     "马里": {
       "kps": 4,
@@ -10692,7 +10692,7 @@
     },
     "阿尔巴尼亚": {
       "kps": 8,
-      "cases": 91
+      "cases": 96
     },
     "马尔代夫": {
       "kps": 7,
@@ -10700,7 +10700,7 @@
     },
     "津巴布韦": {
       "kps": 7,
-      "cases": 72
+      "cases": 73
     },
     "朝鲜": {
       "kps": 7,
@@ -10712,7 +10712,7 @@
     },
     "蒙古": {
       "kps": 14,
-      "cases": 154
+      "cases": 157
     },
     "中国澳门": {
       "kps": 4,
@@ -10736,19 +10736,19 @@
     },
     "爱沙尼亚": {
       "kps": 29,
-      "cases": 383
+      "cases": 382
     },
     "拉脱维亚": {
       "kps": 13,
-      "cases": 156
+      "cases": 160
     },
     "海地": {
       "kps": 10,
-      "cases": 109
+      "cases": 108
     },
     "塞尔维亚": {
       "kps": 28,
-      "cases": 339
+      "cases": 349
     },
     "科索沃": {
       "kps": 3,
@@ -10760,19 +10760,19 @@
     },
     "塔吉克斯坦": {
       "kps": 12,
-      "cases": 125
+      "cases": 129
     },
     "巴林": {
       "kps": 21,
-      "cases": 242
+      "cases": 244
     },
     "魁北克": {
       "kps": 3,
-      "cases": 30
+      "cases": 31
     },
     "阿塞拜疆": {
       "kps": 25,
-      "cases": 292
+      "cases": 298
     },
     "亚美尼亚": {
       "kps": 6,
@@ -10788,7 +10788,7 @@
     },
     "委内瑞拉": {
       "kps": 11,
-      "cases": 112
+      "cases": 117
     },
     "泽西岛": {
       "kps": 2,
@@ -10820,7 +10820,7 @@
     },
     "威尔士": {
       "kps": 11,
-      "cases": 122
+      "cases": 128
     },
     "几内亚比绍": {
       "kps": 1,
@@ -10836,7 +10836,7 @@
     },
     "瓦努阿图": {
       "kps": 5,
-      "cases": 58
+      "cases": 62
     },
     "纽埃": {
       "kps": 2,
@@ -10844,11 +10844,11 @@
     },
     "乌兹别克斯坦": {
       "kps": 32,
-      "cases": 414
+      "cases": 423
     },
     "东南亚": {
       "kps": 10,
-      "cases": 116
+      "cases": 114
     },
     "法罗群岛": {
       "kps": 1,
@@ -10864,7 +10864,7 @@
     },
     "不丹": {
       "kps": 7,
-      "cases": 75
+      "cases": 77
     },
     "几内亚": {
       "kps": 2,
@@ -10884,7 +10884,7 @@
     },
     "突尼斯": {
       "kps": 14,
-      "cases": 162
+      "cases": 161
     },
     "汤加": {
       "kps": 9,
@@ -10900,7 +10900,7 @@
     },
     "波黑": {
       "kps": 7,
-      "cases": 69
+      "cases": 75
     },
     "摩尔多瓦": {
       "kps": 1,
@@ -10936,7 +10936,7 @@
     },
     "圣多美和普林西比": {
       "kps": 1,
-      "cases": 9
+      "cases": 12
     },
     "赤道几内亚": {
       "kps": 2,
@@ -10944,7 +10944,7 @@
     },
     "塞浦路斯": {
       "kps": 11,
-      "cases": 127
+      "cases": 126
     },
     "圣皮埃尔和密克隆": {
       "kps": 1,
@@ -10952,7 +10952,7 @@
     },
     "厄立特里亚": {
       "kps": 1,
-      "cases": 9
+      "cases": 8
     },
     "利比里亚": {
       "kps": 2,
@@ -10992,7 +10992,7 @@
     },
     "北马其顿": {
       "kps": 5,
-      "cases": 55
+      "cases": 60
     },
     "乌拉圭": {
       "kps": 21,
@@ -11020,7 +11020,7 @@
     },
     "斯洛伐克": {
       "kps": 13,
-      "cases": 155
+      "cases": 160
     },
     "东亚文化圈": {
       "kps": 6,
@@ -13615,24 +13615,6 @@
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
-          "case_id": "case_91057daa3c0776ef",
-          "kp_id": "reczz28kfYp14nV3",
-          "polarity": "negative",
-          "case_category": "负向-公关灾难",
-          "case_title": "微软因韩国宵禁法将《我的世界》划为19岁成人专用引爆抗议并催生修法",
-          "brand_or_entity": "Microsoft（微软 Xbox 韩国区 /《我的世界》）",
-          "event_year": "2021",
-          "source_market": "美国",
-          "target_market": "韩国",
-          "what_happened": "2021年微软强制将《我的世界》账号并入Xbox体系。因不愿为韩国青少年午夜宵禁法单独开发分时验证模块，微软直接把韩国区Xbox账号设为19岁以上专用，使合家欢游戏突变成人限制级，引爆韩国玩家请愿抗议并促使国会同年废除宵禁法。",
-          "business_impact": "品牌在韩口碑受挫且青少年用户流失风险剧增，同时直接倒逼韩国数字游戏监管转向家长自律。",
-          "localization_lesson": "用全球一刀切的高龄门槛规避本地复杂未成年合规，在青少年主力品类中容易引爆舆论反噬。",
-          "source_url": "https://www.koreaherald.com/article/2647258",
-          "source_domain": "www.koreaherald.com",
-          "source_lang": "英语",
-          "evidence_tier": "T2 权威媒体/具名词条学术"
-        },
-        {
           "case_id": "case_44f490262b2c42d0",
           "kp_id": "reczz28kfYp14nV3",
           "polarity": "negative",
@@ -13666,6 +13648,24 @@
           "source_url": "https://www.koreaherald.com/article/12184",
           "source_domain": "www.koreaherald.com",
           "source_lang": "英语",
+          "evidence_tier": "T2 权威媒体/具名词条学术"
+        },
+        {
+          "case_id": "case_b0be50f7633dbec7",
+          "kp_id": "reczz28kfYp14nV3",
+          "polarity": "negative",
+          "case_category": "负向-商业受挫",
+          "case_title": "索尼为适配韩国游戏时间选择制度暂停PS3网络服务",
+          "brand_or_entity": "Sony Computer Entertainment Korea",
+          "event_year": "2012",
+          "source_market": "日本",
+          "target_market": "韩国",
+          "what_happened": "索尼韩国公司为适配允许监护人选择未成年人游戏时间的制度，于2012年6月29日临时中止PS3平台的PlayStation Network服务。此次调整同时影响成年用户，部分其他设备的商店仍可使用。",
+          "business_impact": "PS3多人游戏、网络连接和商店购买暂时中断，成年人也无法正常使用相关服务。",
+          "localization_lesson": "将年龄限制与地区、设备及服务权限分离，部署前验证成年账户及非受限交易能够持续运行。",
+          "source_url": "https://zdnet.co.kr/view/?no=20120629141501",
+          "source_domain": "zdnet.co.kr",
+          "source_lang": "韩语",
           "evidence_tier": "T2 权威媒体/具名词条学术"
         }
       ],
@@ -16710,24 +16710,6 @@
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
-          "case_id": "case_6f23018eecdf068f",
-          "kp_id": "reczz28mUqzMCDX1",
-          "polarity": "negative",
-          "case_category": "负向-商业受挫",
-          "case_title": "任天堂两款抽卡手游因比利时反开箱赌博法彻底下架停服",
-          "brand_or_entity": "Nintendo",
-          "event_year": "2019",
-          "source_market": "日本",
-          "target_market": "比利时",
-          "what_happened": "自2018年比利时博彩监管机构将游戏内付费随机抽卡宝箱定性为违法赌博后，任天堂评估旗下手游《动物森友会：口袋露营广场》与《火焰之纹章 英雄》核心变现高度依赖随机抽卡，未选择重做无抽卡版本，于2019年主动从比利时停服下架。",
-          "business_impact": "两款主力手游彻底退出比利时应用商店，直接损失该国存量玩家活跃与长期游戏内购商业营收。",
-          "localization_lesson": "欧洲部分国家将付费随机开箱纳入赌博监管，全球化手游应预留按地区切换直购商城的机制开关。",
-          "source_url": "https://www.gamedeveloper.com/business/nintendo-is-pulling-two-mobile-games-from-belgium-over-loot-box-laws",
-          "source_domain": "www.gamedeveloper.com",
-          "source_lang": "英语",
-          "evidence_tier": "T2 权威媒体/具名词条学术"
-        },
-        {
           "case_id": "case_09ae17538e4264cf",
           "kp_id": "reczz28mUqzMCDX1",
           "polarity": "negative",
@@ -16762,6 +16744,24 @@
           "source_domain": "www.stateagreport.com",
           "source_lang": "英语",
           "evidence_tier": "T2 权威媒体/具名词条学术"
+        },
+        {
+          "case_id": "case_e3f113e92ebddaf3",
+          "kp_id": "reczz28mUqzMCDX1",
+          "polarity": "negative",
+          "case_category": "负向-法律判例",
+          "case_title": "Tilting Point《海绵宝宝》手游因误配广告SDK与年龄门禁被罚",
+          "brand_or_entity": "Tilting Point Media",
+          "event_year": "2024",
+          "source_market": "美国",
+          "target_market": "美国",
+          "what_happened": "2024年加州总检察长与洛杉矶检察官指控游戏发行商Tilting Point在《海绵宝宝》手游中明知有儿童玩家，仍未正确配置第三方广告追踪SDK导致非法共享儿童数据，且年龄校验默认填写早年出生年份诱导跳过审核。",
+          "business_impact": "公司支付50万美元和解金，并被勒令全面排查第三方广告SDK合规配置及重构年龄门禁弹窗。",
+          "localization_lesson": "年龄选择弹窗若预设成年出生年份会被认定为暗黑引导，且发行商须对第三方广告SDK合规负全责。",
+          "source_url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-la-city-attorney-feldstein-soto-announce-500000",
+          "source_domain": "oag.ca.gov",
+          "source_lang": "英语",
+          "evidence_tier": "T1 一手法规/判例/官方公告"
         }
       ],
       "rules": [
@@ -16811,22 +16811,22 @@
       "primary_url": "https://blog.counter-strike.net/2019/09/25667/",
       "cases": [
         {
-          "case_id": "case_f9d57446de79e733",
+          "case_id": "case_896d02b7ca28e49c",
           "kp_id": "reczz28mUr2ErHiq",
           "polarity": "negative",
           "case_category": "负向-法律判例",
-          "case_title": "米哈游海外主体因《原神》儿童隐私及不透明抽卡设计遭FTC重罚",
-          "brand_or_entity": "Cognosphere (HoYoverse) / 美国联邦贸易委员会",
-          "event_year": "2025",
-          "source_market": "中国",
-          "target_market": "美国",
-          "what_happened": "美国联邦贸易委员会指控《原神》海外发行主体Cognosphere未获父母同意即收集13岁以下儿童个人数据，同时通过多层虚拟货币换算与随机抽卡机制向未成年玩家模糊展示真实消费成本与中奖概率，误导青少年非理性氪金。",
-          "business_impact": "企业同意支付2000万美元民事和解金，并在美国区强制增设年龄验证及16岁以下玩家购买须家长同意的硬性限制。",
-          "localization_lesson": "跨境发行抽卡类产品须严守目标市场未成年人隐私法与明码标价规则，不可借多层代币掩盖真实单次抽取成本。",
-          "source_url": "https://www.ftc.gov/business-guidance/blog/2025/01/level-tips-businesses-ftcs-settlement-genshin-impact-developer-hoyoverse",
-          "source_domain": "www.ftc.gov",
+          "case_title": "索尼PlayStation商店因涉足球游戏卡包开箱在奥地利遭遇多年连环退款诉讼",
+          "brand_or_entity": "Sony Interactive Entertainment / 奥地利最高法院",
+          "event_year": "2024",
+          "source_market": "日本",
+          "target_market": "奥地利",
+          "what_happened": "在奥地利诉讼融资机构支持下，多名玩家将PlayStation商店运营方索尼告上法庭，主张平台上热销的随机球员卡包构成无牌网络赌博。维也纳等地方法院一审曾判令索尼向玩家全额退款，案件历经多年拉锯直至奥地利最高法院终审认定其属技巧混合型玩法才推翻退款令。",
+          "business_impact": "虽终审免于大规模赔付，但索尼及主机渠道在奥地利背负多年巨额诉讼费与监管不确定性，冲击欧洲主营收市场预期。",
+          "localization_lesson": "欧洲各国对随机卡包是否构成赌博的司法口径差异明显，渠道方与发行方须提前为高频消费模式准备区域隔离预案。",
+          "source_url": "https://www.gamesmarket.global/austrian-supreme-court-lootboxes-are-not-always-gambling/",
+          "source_domain": "www.gamesmarket.global",
           "source_lang": "英语",
-          "evidence_tier": "T1 一手法规/判例/官方公告"
+          "evidence_tier": "T2 权威媒体/具名词条学术"
         },
         {
           "case_id": "case_ef5a685e2970da1b",
@@ -16901,20 +16901,20 @@
           "evidence_tier": "T2 权威媒体/具名词条学术"
         },
         {
-          "case_id": "case_896d02b7ca28e49c",
+          "case_id": "case_8811861ee7608636",
           "kp_id": "reczz28mUr2ErHiq",
           "polarity": "negative",
           "case_category": "负向-法律判例",
-          "case_title": "索尼PlayStation商店因涉足球游戏卡包开箱在奥地利遭遇多年连环退款诉讼",
-          "brand_or_entity": "Sony Interactive Entertainment / 奥地利最高法院",
+          "case_title": "比利时安特卫普法院裁定苹果应用商店须对违规开箱游戏承担平台责任",
+          "brand_or_entity": "Apple / 比利时安特卫普企业法院",
           "event_year": "2024",
-          "source_market": "日本",
-          "target_market": "奥地利",
-          "what_happened": "在奥地利诉讼融资机构支持下，多名玩家将PlayStation商店运营方索尼告上法庭，主张平台上热销的随机球员卡包构成无牌网络赌博。维也纳等地方法院一审曾判令索尼向玩家全额退款，案件历经多年拉锯直至奥地利最高法院终审认定其属技巧混合型玩法才推翻退款令。",
-          "business_impact": "虽终审免于大规模赔付，但索尼及主机渠道在奥地利背负多年巨额诉讼费与监管不确定性，冲击欧洲主营收市场预期。",
-          "localization_lesson": "欧洲各国对随机卡包是否构成赌博的司法口径差异明显，渠道方与发行方须提前为高频消费模式准备区域隔离预案。",
-          "source_url": "https://www.gamesmarket.global/austrian-supreme-court-lootboxes-are-not-always-gambling/",
-          "source_domain": "www.gamesmarket.global",
+          "source_market": "美国",
+          "target_market": "比利时",
+          "what_happened": "比利时早在2018年即将付费随机开箱定性为非法赌博，此后安特卫普企业法院在LS诉Apple案中进一步审查数字应用商店的分发责任，明确平台方在当地上架并抽成含有未获许可付费随机战利品箱的第三方应用时，同样面临违法分发与连带合规追责风险。",
+          "business_impact": "倒逼应用商店收紧比利时区含付费随机机制游戏的审核与下架机制，显著抬高应用分发平台的本地合规审查成本。",
+          "localization_lesson": "在将付费开箱认定为刑事赌博的司法辖区，不仅游戏研发商，连分发平台与渠道方也须配置区域性功能屏蔽门禁。",
+          "source_url": "https://www.taylorwessing.com/zh-hant/insights-and-events/insights/2025/03/an-iphone-a-gambling-problem-and-the-loot-box-debate",
+          "source_domain": "www.taylorwessing.com",
           "source_lang": "英语",
           "evidence_tier": "T2 权威媒体/具名词条学术"
         }
