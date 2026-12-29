@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-29 06:58 UTC",
+    "generated_at": "2026-12-29 21:15 UTC",
     "brand": "CreateWithHao · Global Business Expansion Pre-Flight & Strategy Engine",
     "master_db_stats": {
       "total_knowledge_points": 17474,
       "s_tier_knowledge_points": 12312,
-      "unique_canonical_cases": 199934,
-      "unique_canonical_urls": 190941,
-      "kp_case_links": 223943,
-      "total_cases_in_local_db": 199934,
-      "real_case_rows": 223943,
+      "unique_canonical_cases": 201621,
+      "unique_canonical_urls": 192687,
+      "kp_case_links": 225791,
+      "total_cases_in_local_db": 201621,
+      "real_case_rows": 225791,
       "kps_with_non_seed_cases": 17474,
-      "kps_with_all_four_quadrants": 16068,
-      "canonical_cases_with_t1_evidence": 83654,
-      "crawled_4quad_cases_in_local_db": 206469,
-      "unique_commercial_brands": 132689,
-      "unique_authoritative_domains": 58403,
-      "total_executable_rules": 36634,
+      "kps_with_all_four_quadrants": 16098,
+      "canonical_cases_with_t1_evidence": 84688,
+      "crawled_4quad_cases_in_local_db": 208317,
+      "unique_commercial_brands": 134315,
+      "unique_authoritative_domains": 59111,
+      "total_executable_rules": 37231,
       "canonical_regions": 224,
       "canonical_languages_incl_zh": 63,
       "commercial_verticals": 12
@@ -720,7 +720,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 1465,
-        "master_matched_cases": 17789,
+        "master_matched_cases": 17918,
         "active_work_orders": 13
       },
       "verdict": {
@@ -2609,7 +2609,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 6258,
-        "master_matched_cases": 73872,
+        "master_matched_cases": 74229,
         "active_work_orders": 13
       },
       "verdict": {
@@ -4505,7 +4505,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 1995,
-        "master_matched_cases": 23895,
+        "master_matched_cases": 24048,
         "active_work_orders": 13
       },
       "verdict": {
@@ -6392,7 +6392,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 4469,
-        "master_matched_cases": 52577,
+        "master_matched_cases": 52826,
         "active_work_orders": 13
       },
       "verdict": {
@@ -6770,7 +6770,7 @@
           "test_step": "使用法国地区测试账户完整执行充值、随机结果生成、购买确认、放弃购买、再次抽取及物品转让流程。逐项记录真实货币成本、结果确定时间、概率披露、奖励可变现性和未成年人访问限制。分别核查赌博监管、可货币化数字物品游戏制度及消费者保护要求，并测试固定价格销售、购买前预览及关闭随机付费三种备选方案。",
           "acceptance_criteria": "所有随机付费功能均具有可追溯的法国适用法规分类和合规审查记录。购买前完整展示应披露的价格、概率及限制条件。采用预览方案时，实际交付物必须与预览一致，放弃购买不得自动扣款。涉及强制领取、可变现奖励或连续付费的机制须单独通过审查。不得将预览功能本身视为监管豁免依据，未通过审查的功能禁止在法国开放。",
           "execution_routing": "内部产研/运营参数开关配置（预计 1–3 人天）",
-          "meeting_line": "周会定调：Sony Interactive Entertainment / 奥地利最高法院（2024）已因同类问题遭遇法律判例；建议参考 Psyonix 的做法，按【配置化适配】派单闭环，验收达标后放行。",
+          "meeting_line": "周会定调：Sony Interactive Entertainment / 奥地利最高法院（2024）已因同类问题遭遇法律判例；建议参考 Epic Games / Fortnite 的做法，按【配置化适配】派单闭环，验收达标后放行。",
           "default_status": "排期采纳",
           "cases": [
             {
@@ -6792,21 +6792,21 @@
               "evidence_tier": "T2 权威媒体/具名词条学术"
             },
             {
-              "case_id": "case_ef5a685e2970da1b",
+              "case_id": "case_465b99cdadb884c1",
               "kp_id": "reczz28mUr2ErHiq",
               "polarity": "positive",
               "case_category": "正向-产品成功",
-              "case_title": "《火箭联盟》彻底移除随机宝箱，成功转向透明蓝图与通行证商业化",
-              "brand_or_entity": "Psyonix",
+              "case_title": "堡垒之夜将付费随机羊驼改为购买前透视内容",
+              "brand_or_entity": "Epic Games / Fortnite",
               "event_year": "2019",
               "source_market": "美国",
-              "target_market": "全球 / 欧洲",
-              "what_happened": "面对欧洲多国反赌博执法升级与玩家对未知开箱的抵触，开发商Psyonix主动在热门竞技游戏《火箭联盟》中彻底下架需要购买钥匙开启的随机战利品箱，全面替换为可预先查看具体外观道具的蓝图制作系统以及目标明确的赛季通行证与直购商城。",
-              "business_impact": "顺利消除欧洲多国下架风险与合规障碍，并依托通行证与明码标价商城维持了健康稳定的长期内购流水。",
-              "localization_lesson": "与其为个别国家打补丁规避开箱禁令，不如从底层转向可见即所得的通行证与直购模型，一次性扫清全球监管阻力。",
-              "source_url": "https://www.rocketleague.com/news/crates-leaving-rocket-league-later-this-year",
-              "source_domain": "www.rocketleague.com",
-              "source_lang": "英语",
+              "target_market": "法国",
+              "what_happened": "Epic Games在法国市场提供的《堡垒之夜》法语公告中宣布，7.30版本将使用虚拟货币购买的战利品羊驼改为可透视形式。玩家购买前即可查看具体内容和品质升级结果，若不满意，可以等待商店刷新。该机制属于全球产品调整。",
+              "business_impact": "付费羊驼保留原有商品定价机制，玩家获得购买前查看实际奖励和放弃交易的选择。",
+              "localization_lesson": "将随机结果生成提前到付款之前，同时提供免费等待刷新路径，避免消费者必须付费才能获知商品内容。",
+              "source_url": "https://www.fortnite.com/news/loot-unboxing?lang=fr",
+              "source_domain": "www.fortnite.com",
+              "source_lang": "法语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
@@ -6911,7 +6911,7 @@
           "test_step": "核查是否已由韩国本地机构完成GRAC或GCRB分级备案，并验证是否接入韩国运营商实名手机或i-PIN年龄校验而非直接高龄锁区",
           "acceptance_criteria": "全年龄与成人内容均按韩国本地分级与实名认证通路独立分流，禁止以全球统一19岁门槛替代本地未成年合规设计",
           "execution_routing": "内部配置整改 + 目标国合规法务/持牌代理复核",
-          "meeting_line": "周会定调：Google Play、NCSoft、Netmarble与韩国公正交易委员会（KFTC）（2023）已因同类问题遭遇法律判例；建议参考 Roblox（罗布乐思） 的做法，按【当地独立设计】派单闭环，验收达标后放行。",
+          "meeting_line": "周会定调：Google Play、NCSoft、Netmarble与韩国公正交易委员会（KFTC）（2023）已因同类问题遭遇法律判例；建议参考 TikTok 的做法，按【当地独立设计】派单闭环，验收达标后放行。",
           "default_status": "待裁决",
           "cases": [
             {
@@ -6933,22 +6933,22 @@
               "evidence_tier": "T2 权威媒体/具名词条学术"
             },
             {
-              "case_id": "case_c6042fb0a78ccfc0",
+              "case_id": "case_806f2ae02ab230c9",
               "kp_id": "reczz28kfYp14nV3",
               "polarity": "positive",
               "case_category": "正向-产品成功",
-              "case_title": "Roblox面向韩国及全球推进分级账号与人脸年龄核验适配",
-              "brand_or_entity": "Roblox（罗布乐思）",
+              "case_title": "TikTok将青少年夜间使用限制转化为应用内冥想引导",
+              "brand_or_entity": "TikTok",
               "event_year": "2025",
-              "source_market": "美国",
-              "target_market": "韩国 全球",
-              "what_happened": "Roblox为应对多国未成年人保护压力，推出基于人脸分析或证件的年龄估算核验工具，并按5至8岁与9至15岁划分分级产品体验；在韩国市场同步对接当地14岁独立数字同意线与19岁成人分级界线，同时借合规改版拓展20岁以上成年用户群体。",
-              "business_impact": "在满足韩国及多国儿童安全合规要求的同时，稳住未成年人留存并开拓韩国成年玩家增量市场。",
-              "localization_lesson": "全球统一安全架构须预留各国法定同意年龄与分级阈值接口，避免一刀切封锁误伤本地增长。",
-              "source_url": "https://www.mk.co.kr/en/world/12185728",
-              "source_domain": "www.mk.co.kr",
-              "source_lang": "韩语",
-              "evidence_tier": "T2 权威媒体/具名词条学术"
+              "source_market": "中国",
+              "target_market": "美国",
+              "what_happened": "TikTok推出睡眠时段冥想功能，青少年在晚上10点后继续浏览推荐内容时，信息流会被引导式冥想练习打断。平台通过呼吸练习、舒缓音乐和休息提醒干预夜间连续使用行为。",
+              "business_impact": "官方披露测试中98%的青少年保留该功能，随后扩大上线范围，该比例未单列美国样本。",
+              "localization_lesson": "针对允许柔性干预的市场测试夜间提醒和内容中断机制，分别衡量功能保留率与实际使用时长。",
+              "source_url": "https://newsroom.tiktok.com/tiktok-expanding-mental-health-education-fund-and-wellbeing-features/?lang=en",
+              "source_domain": "newsroom.tiktok.com",
+              "source_lang": "英语",
+              "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
               "case_id": "case_6e2c956eae302fb2",
@@ -6965,6 +6965,24 @@
               "localization_lesson": "面向未成年人的数字产品可将家长纳入品牌传播对象，用当地家庭熟悉的活动解释安全功能。",
               "source_url": "https://www.lego.com/cdn/cs/aboutus/assets/blt70ef2efdd8d21dc7/LEGO_Annual_Report2022_Final_WEB.pdf",
               "source_domain": "www.lego.com",
+              "source_lang": "英语",
+              "evidence_tier": "T1 一手法规/判例/官方公告"
+            },
+            {
+              "case_id": "case_cf711fd4246fa11b",
+              "kp_id": "reczz28kfYp14nV3",
+              "polarity": "negative",
+              "case_category": "负向-公关灾难",
+              "case_title": "Discord全球年龄验证计划引发隐私争议并推迟部署",
+              "brand_or_entity": "Discord",
+              "event_year": "2026",
+              "source_market": "美国",
+              "target_market": "美国及全球市场",
+              "what_happened": "Discord公布全球年龄保障方案后，大量用户误以为所有账户均须提交身份证件或接受面部扫描才能继续使用。面对隐私和身份安全争议，公司公开承认沟通失误，并重新解释成年人验证机制。",
+              "business_impact": "公司于2月宣布将全球部署推迟至2026年下半年，同时保留已有法定义务地区的实施安排。",
+              "localization_lesson": "年龄验证上线前公布触发范围、替代验证方式和数据处理规则，分别说明各地区强制要求。",
+              "source_url": "https://discord.com/blog/getting-global-age-assurance-right-what-we-got-wrong-and-whats-changing?ICID=ref_fark",
+              "source_domain": "discord.com",
               "source_lang": "英语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
@@ -6987,40 +7005,22 @@
               "evidence_tier": "T2 权威媒体/具名词条学术"
             },
             {
-              "case_id": "case_926d840b1197efb5",
+              "case_id": "case_64727573dfa16390",
               "kp_id": "reczz28kfYp14nV3",
               "polarity": "positive",
               "case_category": "正向-产品成功",
-              "case_title": "拳头游戏深度绑定韩国PC网吧特权生态推动《英雄联盟》实现十年级霸榜",
-              "brand_or_entity": "Riot Games（拳头游戏韩国区 /《英雄联盟》）",
-              "event_year": "2012",
+              "case_title": "Instagram在韩国推出自动启用夜间限制的青少年账户",
+              "brand_or_entity": "Meta / Instagram",
+              "event_year": "2025",
               "source_market": "美国",
               "target_market": "韩国",
-              "what_happened": "拳头游戏2012年在韩国推出《英雄联盟》时，不仅完成语言与服务器本地化，更针对韩国特有的PC网吧社交文化设计B2B商业付费特权包，让网吧玩家免费解锁全英雄并获得额外经验加成，迅速将线下网吧转化为核心增长引擎。",
-              "business_impact": "《英雄联盟》连续十余年占据韩国网吧近半数游玩时长份额，奠定全球顶级电竞生态商业基座。",
-              "localization_lesson": "出海韩国重度竞技游戏须顺应线下网吧社交仪式，通过B2B场地特权与经验加成打造本土差异化体验。",
-              "source_url": "https://www.koreaherald.com/article/12184",
-              "source_domain": "www.koreaherald.com",
-              "source_lang": "英语",
-              "evidence_tier": "T2 权威媒体/具名词条学术"
-            },
-            {
-              "case_id": "case_b0be50f7633dbec7",
-              "kp_id": "reczz28kfYp14nV3",
-              "polarity": "negative",
-              "case_category": "负向-商业受挫",
-              "case_title": "索尼为适配韩国游戏时间选择制度暂停PS3网络服务",
-              "brand_or_entity": "Sony Computer Entertainment Korea",
-              "event_year": "2012",
-              "source_market": "日本",
-              "target_market": "韩国",
-              "what_happened": "索尼韩国公司为适配允许监护人选择未成年人游戏时间的制度，于2012年6月29日临时中止PS3平台的PlayStation Network服务。此次调整同时影响成年用户，部分其他设备的商店仍可使用。",
-              "business_impact": "PS3多人游戏、网络连接和商店购买暂时中断，成年人也无法正常使用相关服务。",
-              "localization_lesson": "将年龄限制与地区、设备及服务权限分离，部署前验证成年账户及非受限交易能够持续运行。",
-              "source_url": "https://zdnet.co.kr/view/?no=20120629141501",
-              "source_domain": "zdnet.co.kr",
+              "what_happened": "Instagram在韩国推出青少年账户，将隐私、消息接收、内容推荐和时间管理纳入默认保护设置。青少年每天使用超过60分钟会收到提醒，晚上10点至次日早上7点自动进入使用限制模式。",
+              "business_impact": "韩国青少年用户获得独立的账户保护配置，平台保留未成年人使用服务的入口。",
+              "localization_lesson": "将年龄、当地时间和账户权限分别配置，允许未成年人在受保护模式下继续使用产品。",
+              "source_url": "https://about.fb.com/ko/news/2025/02/instagram-teen-accounts-media-briefing/?amp=",
+              "source_domain": "about.fb.com",
               "source_lang": "韩语",
-              "evidence_tier": "T2 权威媒体/具名词条学术"
+              "evidence_tier": "T1 一手法规/判例/官方公告"
             }
           ]
         },
@@ -7656,24 +7656,6 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_8a8c5ebf44f27c7a",
-              "kp_id": "reczz28kfZ1xjs31",
-              "polarity": "negative",
-              "case_category": "负向-商业受挫",
-              "case_title": "日本AI风格模仿服务mimic因触发本土画师版权众怒上线一天即被迫停服",
-              "brand_or_entity": "Radius5（日本AI插画服务mimic）",
-              "event_year": "2022",
-              "source_market": "日本",
-              "target_market": "日本",
-              "what_happened": "日本科技公司Radius5推出AI插画服务mimic，允许用户上传任意画师的作品集即可生成特定个人画风的新插画。产品发布当天即遭到日本众多职业插画师与漫画家在社交平台集体抵制，公司迫于版权与安全争议于次日紧急暂停全部服务。",
-              "business_impact": "商业产品上线仅一天即陷入无限期停摆，不仅前期研发投入搁浅，更招致日本漫画与插画行业协会警惕。",
-              "localization_lesson": "在日本ACG文化语境下，任何允许用户上传他人作品一键复制画风的AI工具都会直击创作者底线，缺少授权机制注定商业夭折。",
-              "source_url": "https://automaton-media.com/en/nongaming-news/20220831-15350/",
-              "source_domain": "automaton-media.com",
-              "source_lang": "英语",
-              "evidence_tier": "T2 权威媒体/具名词条学术"
-            },
-            {
               "case_id": "case_204b344a9841a788",
               "kp_id": "reczz28kfZ1xjs31",
               "polarity": "positive",
@@ -7724,6 +7706,24 @@
               "localization_lesson": "相比在灰色地带抓取经典IP引发诉讼，直接与头部版权方签订定制训练授权与利益捆绑协议才是AI视频商业化正道。",
               "source_url": "https://runway.com/news/runway-partners-with-lionsgate",
               "source_domain": "runway.com",
+              "source_lang": "英语",
+              "evidence_tier": "T1 一手法规/判例/官方公告"
+            },
+            {
+              "case_id": "case_2f0ebee492fcccef",
+              "kp_id": "reczz28kfZ1xjs31",
+              "polarity": "positive",
+              "case_category": "正向-产品成功",
+              "case_title": "日本插画平台Pixiv通过AI作品强制打标与FANBOX禁入保住画师生态",
+              "brand_or_entity": "Pixiv（ピクシブ）",
+              "event_year": "2023-2024",
+              "source_market": "日本",
+              "target_market": "日本 / 全球",
+              "what_happened": "面对AI绘图井喷冲击，日本最大插画社区Pixiv上线AI生成内容强制标签、搜索隐藏开关与独立AI榜单，明令禁止未经许可模仿在世画师个人画风，并在创作者订阅变现平台pixiv FANBOX全面禁止AI生成作品上架。",
+              "business_impact": "既保留了AI工具尝鲜用户流量，又守住了人类画师的核心订阅收入与社区信任，避免了核心创作者大规模出走。",
+              "localization_lesson": "日本二次元与同人生态高度重视画师人格与社群契约，平台必须在产品分层与变现隔离上给出明确制度边界。",
+              "source_url": "https://fanbox.pixiv.help/hc/en-us/articles/20299395982489-What-is-AI-generated-content",
+              "source_domain": "fanbox.pixiv.help",
               "source_lang": "英语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             }
@@ -8203,21 +8203,21 @@
               "evidence_tier": "T2 权威媒体/具名词条学术"
             },
             {
-              "case_id": "case_ef5a685e2970da1b",
+              "case_id": "case_465b99cdadb884c1",
               "kp_id": "reczz28mUr2ErHiq",
               "polarity": "positive",
               "case_category": "正向-产品成功",
-              "case_title": "《火箭联盟》彻底移除随机宝箱，成功转向透明蓝图与通行证商业化",
-              "brand_or_entity": "Psyonix",
+              "case_title": "堡垒之夜将付费随机羊驼改为购买前透视内容",
+              "brand_or_entity": "Epic Games / Fortnite",
               "event_year": "2019",
               "source_market": "美国",
-              "target_market": "全球 / 欧洲",
-              "what_happened": "面对欧洲多国反赌博执法升级与玩家对未知开箱的抵触，开发商Psyonix主动在热门竞技游戏《火箭联盟》中彻底下架需要购买钥匙开启的随机战利品箱，全面替换为可预先查看具体外观道具的蓝图制作系统以及目标明确的赛季通行证与直购商城。",
-              "business_impact": "顺利消除欧洲多国下架风险与合规障碍，并依托通行证与明码标价商城维持了健康稳定的长期内购流水。",
-              "localization_lesson": "与其为个别国家打补丁规避开箱禁令，不如从底层转向可见即所得的通行证与直购模型，一次性扫清全球监管阻力。",
-              "source_url": "https://www.rocketleague.com/news/crates-leaving-rocket-league-later-this-year",
-              "source_domain": "www.rocketleague.com",
-              "source_lang": "英语",
+              "target_market": "法国",
+              "what_happened": "Epic Games在法国市场提供的《堡垒之夜》法语公告中宣布，7.30版本将使用虚拟货币购买的战利品羊驼改为可透视形式。玩家购买前即可查看具体内容和品质升级结果，若不满意，可以等待商店刷新。该机制属于全球产品调整。",
+              "business_impact": "付费羊驼保留原有商品定价机制，玩家获得购买前查看实际奖励和放弃交易的选择。",
+              "localization_lesson": "将随机结果生成提前到付款之前，同时提供免费等待刷新路径，避免消费者必须付费才能获知商品内容。",
+              "source_url": "https://www.fortnite.com/news/loot-unboxing?lang=fr",
+              "source_domain": "www.fortnite.com",
+              "source_lang": "法语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
@@ -8287,7 +8287,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 2487,
-        "master_matched_cases": 29781,
+        "master_matched_cases": 29991,
         "active_work_orders": 13
       },
       "verdict": {
@@ -10156,43 +10156,43 @@
   "region_vertical_counts": {
     "马来西亚": {
       "kps": 237,
-      "cases": 2897
+      "cases": 2934
     },
     "沙特阿拉伯": {
       "kps": 485,
-      "cases": 6024
+      "cases": 6043
     },
     "瑞典": {
       "kps": 329,
-      "cases": 4193
+      "cases": 4186
     },
     "澳大利亚": {
       "kps": 612,
-      "cases": 7914
+      "cases": 7971
     },
     "中国": {
       "kps": 2264,
-      "cases": 29230
+      "cases": 29346
     },
     "美国": {
       "kps": 6946,
-      "cases": 89525
+      "cases": 89930
     },
     "法国": {
       "kps": 1441,
-      "cases": 18329
+      "cases": 18475
     },
     "德国": {
       "kps": 1807,
-      "cases": 23286
+      "cases": 23437
     },
     "印度尼西亚": {
       "kps": 370,
-      "cases": 4679
+      "cases": 4667
     },
     "埃及": {
       "kps": 146,
-      "cases": 1792
+      "cases": 1805
     },
     "利比亚": {
       "kps": 3,
@@ -10200,11 +10200,11 @@
     },
     "尼泊尔": {
       "kps": 36,
-      "cases": 436
+      "cases": 448
     },
     "埃塞俄比亚": {
       "kps": 35,
-      "cases": 431
+      "cases": 442
     },
     "苏丹": {
       "kps": 2,
@@ -10216,43 +10216,43 @@
     },
     "日本": {
       "kps": 2573,
-      "cases": 32888
+      "cases": 33149
     },
     "尼日利亚": {
       "kps": 109,
-      "cases": 1364
+      "cases": 1405
     },
     "英国": {
       "kps": 2611,
-      "cases": 33800
+      "cases": 33995
     },
     "俄罗斯": {
       "kps": 160,
-      "cases": 1984
+      "cases": 2016
     },
     "萨摩亚": {
       "kps": 21,
-      "cases": 231
+      "cases": 230
     },
     "新西兰": {
       "kps": 160,
-      "cases": 1921
+      "cases": 1959
     },
     "丹麦": {
       "kps": 159,
-      "cases": 1905
+      "cases": 1934
     },
     "巴拿马": {
       "kps": 13,
-      "cases": 152
+      "cases": 154
     },
     "波多黎各": {
       "kps": 5,
-      "cases": 55
+      "cases": 54
     },
     "哥伦比亚": {
       "kps": 89,
-      "cases": 1091
+      "cases": 1105
     },
     "奥斯曼帝国": {
       "kps": 1,
@@ -10260,7 +10260,7 @@
     },
     "瑞士": {
       "kps": 292,
-      "cases": 3699
+      "cases": 3733
     },
     "俄罗斯帝国": {
       "kps": 1,
@@ -10272,7 +10272,7 @@
     },
     "以色列": {
       "kps": 130,
-      "cases": 1610
+      "cases": 1624
     },
     "巴勒斯坦": {
       "kps": 15,
@@ -10280,123 +10280,123 @@
     },
     "韩国": {
       "kps": 967,
-      "cases": 12299
+      "cases": 12414
     },
     "南非": {
       "kps": 118,
-      "cases": 1503
+      "cases": 1518
     },
     "芬兰": {
       "kps": 104,
-      "cases": 1302
+      "cases": 1317
     },
     "挪威": {
       "kps": 150,
-      "cases": 1853
+      "cases": 1880
     },
     "葡萄牙": {
       "kps": 119,
-      "cases": 1458
+      "cases": 1467
     },
     "北爱尔兰": {
       "kps": 6,
-      "cases": 65
+      "cases": 70
     },
     "印度": {
       "kps": 756,
-      "cases": 9645
+      "cases": 9725
     },
     "巴基斯坦": {
       "kps": 64,
-      "cases": 764
+      "cases": 787
     },
     "墨西哥": {
       "kps": 401,
-      "cases": 5038
+      "cases": 5039
     },
     "约旦": {
       "kps": 37,
-      "cases": 429
+      "cases": 447
     },
     "黎巴嫩": {
       "kps": 32,
-      "cases": 359
+      "cases": 372
     },
     "叙利亚": {
       "kps": 23,
-      "cases": 255
+      "cases": 264
     },
     "伊拉克": {
       "kps": 28,
-      "cases": 321
+      "cases": 330
     },
     "孟加拉国": {
       "kps": 55,
-      "cases": 655
+      "cases": 679
     },
     "加拿大": {
       "kps": 376,
-      "cases": 4704
+      "cases": 4783
     },
     "格陵兰": {
       "kps": 6,
-      "cases": 60
+      "cases": 68
     },
     "尼日尔": {
       "kps": 5,
-      "cases": 51
+      "cases": 60
     },
     "土耳其": {
       "kps": 156,
-      "cases": 1926
+      "cases": 1944
     },
     "泰国": {
       "kps": 249,
-      "cases": 3182
+      "cases": 3211
     },
     "菲律宾": {
       "kps": 122,
-      "cases": 1541
+      "cases": 1579
     },
     "比利时": {
       "kps": 161,
-      "cases": 1956
+      "cases": 1997
     },
     "阿尔及利亚": {
       "kps": 23,
-      "cases": 250
+      "cases": 251
     },
     "科特迪瓦": {
       "kps": 23,
-      "cases": 289
+      "cases": 291
     },
     "伊朗": {
       "kps": 74,
-      "cases": 873
+      "cases": 888
     },
     "摩洛哥": {
       "kps": 85,
-      "cases": 1045
+      "cases": 1054
     },
     "东帝汶": {
       "kps": 2,
-      "cases": 20
+      "cases": 19
     },
     "意大利": {
       "kps": 531,
-      "cases": 6768
+      "cases": 6830
     },
     "西班牙": {
       "kps": 526,
-      "cases": 6606
+      "cases": 6677
     },
     "缅甸": {
       "kps": 22,
-      "cases": 265
+      "cases": 266
     },
     "古巴": {
       "kps": 21,
-      "cases": 239
+      "cases": 248
     },
     "保加利亚": {
       "kps": 20,
@@ -10408,75 +10408,75 @@
     },
     "新加坡": {
       "kps": 296,
-      "cases": 3846
+      "cases": 3895
     },
     "中国台湾": {
       "kps": 105,
-      "cases": 1298
+      "cases": 1335
     },
     "阿联酋": {
       "kps": 456,
-      "cases": 5743
+      "cases": 5761
     },
     "爱尔兰": {
       "kps": 150,
-      "cases": 1880
+      "cases": 1934
     },
     "肯尼亚": {
       "kps": 84,
-      "cases": 1112
+      "cases": 1109
     },
     "奥地利": {
       "kps": 128,
-      "cases": 1553
+      "cases": 1576
     },
     "波兰": {
       "kps": 127,
-      "cases": 1624
+      "cases": 1664
     },
     "荷兰": {
       "kps": 365,
-      "cases": 4573
+      "cases": 4653
     },
     "立陶宛": {
       "kps": 16,
-      "cases": 174
+      "cases": 182
     },
     "阿根廷": {
       "kps": 155,
-      "cases": 1981
+      "cases": 1992
     },
     "苏格兰": {
       "kps": 14,
-      "cases": 155
+      "cases": 163
     },
     "赞比亚": {
       "kps": 7,
-      "cases": 77
+      "cases": 82
     },
     "吉尔吉斯斯坦": {
       "kps": 13,
-      "cases": 131
+      "cases": 132
     },
     "斐济": {
       "kps": 15,
-      "cases": 176
+      "cases": 179
     },
     "乌克兰": {
       "kps": 53,
-      "cases": 653
+      "cases": 660
     },
     "老挝": {
       "kps": 15,
-      "cases": 185
+      "cases": 190
     },
     "布隆迪": {
       "kps": 2,
-      "cases": 23
+      "cases": 28
     },
     "卢旺达": {
       "kps": 13,
-      "cases": 165
+      "cases": 167
     },
     "冈比亚": {
       "kps": 3,
@@ -10484,35 +10484,35 @@
     },
     "卢森堡": {
       "kps": 15,
-      "cases": 188
+      "cases": 191
     },
     "佛得角": {
       "kps": 7,
-      "cases": 77
+      "cases": 79
     },
     "梵蒂冈": {
       "kps": 6,
-      "cases": 55
+      "cases": 61
     },
     "克罗地亚": {
       "kps": 21,
-      "cases": 261
+      "cases": 264
     },
     "塞内加尔": {
       "kps": 24,
-      "cases": 290
+      "cases": 299
     },
     "罗马尼亚": {
       "kps": 21,
-      "cases": 265
+      "cases": 274
     },
     "希腊": {
       "kps": 70,
-      "cases": 884
+      "cases": 901
     },
     "欧盟": {
       "kps": 910,
-      "cases": 12603
+      "cases": 12598
     },
     "文莱": {
       "kps": 7,
@@ -10524,7 +10524,7 @@
     },
     "阿曼": {
       "kps": 18,
-      "cases": 207
+      "cases": 213
     },
     "根西岛": {
       "kps": 1,
@@ -10532,11 +10532,11 @@
     },
     "厄瓜多尔": {
       "kps": 14,
-      "cases": 172
+      "cases": 176
     },
     "加纳": {
       "kps": 47,
-      "cases": 564
+      "cases": 595
     },
     "北美": {
       "kps": 3,
@@ -10544,43 +10544,43 @@
     },
     "巴西": {
       "kps": 474,
-      "cases": 6208
+      "cases": 6263
     },
     "贝宁": {
       "kps": 9,
-      "cases": 111
+      "cases": 113
     },
     "特立尼达和多巴哥": {
       "kps": 8,
-      "cases": 71
+      "cases": 73
     },
     "中国香港": {
       "kps": 104,
-      "cases": 1327
+      "cases": 1340
     },
     "英格兰": {
       "kps": 26,
-      "cases": 287
+      "cases": 313
     },
     "阿富汗": {
       "kps": 22,
-      "cases": 246
+      "cases": 250
     },
     "南斯拉夫": {
       "kps": 2,
-      "cases": 22
+      "cases": 28
     },
     "欧洲": {
       "kps": 331,
-      "cases": 4254
+      "cases": 4276
     },
     "卡塔尔": {
       "kps": 66,
-      "cases": 827
+      "cases": 837
     },
     "越南": {
       "kps": 173,
-      "cases": 2188
+      "cases": 2225
     },
     "百慕大": {
       "kps": 1,
@@ -10588,15 +10588,15 @@
     },
     "苏联": {
       "kps": 5,
-      "cases": 49
+      "cases": 55
     },
     "格鲁吉亚": {
       "kps": 13,
-      "cases": 161
+      "cases": 170
     },
     "圣文森特和格林纳丁斯": {
       "kps": 1,
-      "cases": 9
+      "cases": 15
     },
     "也门": {
       "kps": 3,
@@ -10604,35 +10604,35 @@
     },
     "冰岛": {
       "kps": 33,
-      "cases": 386
+      "cases": 402
     },
     "索马里": {
       "kps": 14,
-      "cases": 155
+      "cases": 159
     },
     "乌干达": {
       "kps": 16,
-      "cases": 211
+      "cases": 212
     },
     "坦桑尼亚": {
       "kps": 21,
-      "cases": 252
+      "cases": 260
     },
     "巴拉圭": {
       "kps": 7,
-      "cases": 76
+      "cases": 77
     },
     "牙买加": {
       "kps": 17,
-      "cases": 196
+      "cases": 205
     },
     "尼加拉瓜": {
       "kps": 1,
-      "cases": 9
+      "cases": 14
     },
     "玻利维亚": {
       "kps": 9,
-      "cases": 103
+      "cases": 106
     },
     "柬埔寨": {
       "kps": 19,
@@ -10648,27 +10648,27 @@
     },
     "捷克": {
       "kps": 60,
-      "cases": 745
+      "cases": 756
     },
     "智利": {
       "kps": 75,
-      "cases": 949
+      "cases": 968
     },
     "秘鲁": {
       "kps": 54,
-      "cases": 682
+      "cases": 688
     },
     "匈牙利": {
       "kps": 60,
-      "cases": 787
+      "cases": 796
     },
     "全球": {
       "kps": 706,
-      "cases": 8985
+      "cases": 8994
     },
     "危地马拉": {
       "kps": 12,
-      "cases": 130
+      "cases": 133
     },
     "布基纳法索": {
       "kps": 5,
@@ -10676,7 +10676,7 @@
     },
     "喀麦隆": {
       "kps": 14,
-      "cases": 155
+      "cases": 162
     },
     "马里": {
       "kps": 4,
@@ -10688,11 +10688,11 @@
     },
     "巴布亚新几内亚": {
       "kps": 4,
-      "cases": 44
+      "cases": 49
     },
     "阿尔巴尼亚": {
       "kps": 8,
-      "cases": 96
+      "cases": 103
     },
     "马尔代夫": {
       "kps": 7,
@@ -10700,7 +10700,7 @@
     },
     "津巴布韦": {
       "kps": 7,
-      "cases": 73
+      "cases": 81
     },
     "朝鲜": {
       "kps": 7,
@@ -10708,7 +10708,7 @@
     },
     "斯里兰卡": {
       "kps": 31,
-      "cases": 361
+      "cases": 369
     },
     "蒙古": {
       "kps": 14,
@@ -10724,19 +10724,19 @@
     },
     "南苏丹": {
       "kps": 2,
-      "cases": 24
+      "cases": 29
     },
     "奥兰群岛": {
       "kps": 1,
-      "cases": 9
+      "cases": 13
     },
     "刚果（金）": {
       "kps": 12,
-      "cases": 142
+      "cases": 144
     },
     "爱沙尼亚": {
       "kps": 29,
-      "cases": 382
+      "cases": 384
     },
     "拉脱维亚": {
       "kps": 13,
@@ -10744,15 +10744,15 @@
     },
     "海地": {
       "kps": 10,
-      "cases": 108
+      "cases": 110
     },
     "塞尔维亚": {
       "kps": 28,
-      "cases": 349
+      "cases": 361
     },
     "科索沃": {
       "kps": 3,
-      "cases": 34
+      "cases": 40
     },
     "吉布提": {
       "kps": 3,
@@ -10760,7 +10760,7 @@
     },
     "塔吉克斯坦": {
       "kps": 12,
-      "cases": 129
+      "cases": 131
     },
     "巴林": {
       "kps": 21,
@@ -10768,7 +10768,7 @@
     },
     "魁北克": {
       "kps": 3,
-      "cases": 31
+      "cases": 32
     },
     "阿塞拜疆": {
       "kps": 25,
@@ -10780,15 +10780,15 @@
     },
     "哈萨克斯坦": {
       "kps": 44,
-      "cases": 563
+      "cases": 568
     },
     "博茨瓦纳": {
       "kps": 6,
-      "cases": 65
+      "cases": 63
     },
     "委内瑞拉": {
       "kps": 11,
-      "cases": 117
+      "cases": 122
     },
     "泽西岛": {
       "kps": 2,
@@ -10796,11 +10796,11 @@
     },
     "马拉维": {
       "kps": 3,
-      "cases": 29
+      "cases": 39
     },
     "莫桑比克": {
       "kps": 4,
-      "cases": 39
+      "cases": 44
     },
     "所罗门群岛": {
       "kps": 4,
@@ -10812,7 +10812,7 @@
     },
     "中东": {
       "kps": 32,
-      "cases": 402
+      "cases": 406
     },
     "安道尔": {
       "kps": 1,
@@ -10820,7 +10820,7 @@
     },
     "威尔士": {
       "kps": 11,
-      "cases": 128
+      "cases": 133
     },
     "几内亚比绍": {
       "kps": 1,
@@ -10828,7 +10828,7 @@
     },
     "安哥拉": {
       "kps": 3,
-      "cases": 34
+      "cases": 39
     },
     "中亚": {
       "kps": 2,
@@ -10844,27 +10844,27 @@
     },
     "乌兹别克斯坦": {
       "kps": 32,
-      "cases": 423
+      "cases": 427
     },
     "东南亚": {
       "kps": 10,
-      "cases": 114
+      "cases": 116
     },
     "法罗群岛": {
       "kps": 1,
-      "cases": 9
+      "cases": 12
     },
     "基里巴斯": {
       "kps": 2,
-      "cases": 19
+      "cases": 22
     },
     "马达加斯加": {
       "kps": 4,
-      "cases": 37
+      "cases": 48
     },
     "不丹": {
       "kps": 7,
-      "cases": 77
+      "cases": 83
     },
     "几内亚": {
       "kps": 2,
@@ -10896,7 +10896,7 @@
     },
     "斯洛文尼亚": {
       "kps": 5,
-      "cases": 63
+      "cases": 62
     },
     "波黑": {
       "kps": 7,
@@ -10908,7 +10908,7 @@
     },
     "毛里求斯": {
       "kps": 6,
-      "cases": 71
+      "cases": 76
     },
     "多哥": {
       "kps": 3,
@@ -10924,7 +10924,7 @@
     },
     "纳米比亚": {
       "kps": 4,
-      "cases": 35
+      "cases": 44
     },
     "马约特": {
       "kps": 2,
@@ -10952,7 +10952,7 @@
     },
     "厄立特里亚": {
       "kps": 1,
-      "cases": 8
+      "cases": 10
     },
     "利比里亚": {
       "kps": 2,
@@ -10976,15 +10976,15 @@
     },
     "美属维尔京群岛": {
       "kps": 1,
-      "cases": 13
+      "cases": 12
     },
     "安提瓜和巴布达": {
       "kps": 1,
-      "cases": 13
+      "cases": 12
     },
     "哥斯达黎加": {
       "kps": 12,
-      "cases": 151
+      "cases": 150
     },
     "多米尼加": {
       "kps": 5,
@@ -10996,7 +10996,7 @@
     },
     "乌拉圭": {
       "kps": 21,
-      "cases": 261
+      "cases": 267
     },
     "巴哈马": {
       "kps": 1,
@@ -13579,22 +13579,22 @@
           "evidence_tier": "T2 权威媒体/具名词条学术"
         },
         {
-          "case_id": "case_c6042fb0a78ccfc0",
+          "case_id": "case_806f2ae02ab230c9",
           "kp_id": "reczz28kfYp14nV3",
           "polarity": "positive",
           "case_category": "正向-产品成功",
-          "case_title": "Roblox面向韩国及全球推进分级账号与人脸年龄核验适配",
-          "brand_or_entity": "Roblox（罗布乐思）",
+          "case_title": "TikTok将青少年夜间使用限制转化为应用内冥想引导",
+          "brand_or_entity": "TikTok",
           "event_year": "2025",
-          "source_market": "美国",
-          "target_market": "韩国 全球",
-          "what_happened": "Roblox为应对多国未成年人保护压力，推出基于人脸分析或证件的年龄估算核验工具，并按5至8岁与9至15岁划分分级产品体验；在韩国市场同步对接当地14岁独立数字同意线与19岁成人分级界线，同时借合规改版拓展20岁以上成年用户群体。",
-          "business_impact": "在满足韩国及多国儿童安全合规要求的同时，稳住未成年人留存并开拓韩国成年玩家增量市场。",
-          "localization_lesson": "全球统一安全架构须预留各国法定同意年龄与分级阈值接口，避免一刀切封锁误伤本地增长。",
-          "source_url": "https://www.mk.co.kr/en/world/12185728",
-          "source_domain": "www.mk.co.kr",
-          "source_lang": "韩语",
-          "evidence_tier": "T2 权威媒体/具名词条学术"
+          "source_market": "中国",
+          "target_market": "美国",
+          "what_happened": "TikTok推出睡眠时段冥想功能，青少年在晚上10点后继续浏览推荐内容时，信息流会被引导式冥想练习打断。平台通过呼吸练习、舒缓音乐和休息提醒干预夜间连续使用行为。",
+          "business_impact": "官方披露测试中98%的青少年保留该功能，随后扩大上线范围，该比例未单列美国样本。",
+          "localization_lesson": "针对允许柔性干预的市场测试夜间提醒和内容中断机制，分别衡量功能保留率与实际使用时长。",
+          "source_url": "https://newsroom.tiktok.com/tiktok-expanding-mental-health-education-fund-and-wellbeing-features/?lang=en",
+          "source_domain": "newsroom.tiktok.com",
+          "source_lang": "英语",
+          "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
           "case_id": "case_6e2c956eae302fb2",
@@ -13611,6 +13611,24 @@
           "localization_lesson": "面向未成年人的数字产品可将家长纳入品牌传播对象，用当地家庭熟悉的活动解释安全功能。",
           "source_url": "https://www.lego.com/cdn/cs/aboutus/assets/blt70ef2efdd8d21dc7/LEGO_Annual_Report2022_Final_WEB.pdf",
           "source_domain": "www.lego.com",
+          "source_lang": "英语",
+          "evidence_tier": "T1 一手法规/判例/官方公告"
+        },
+        {
+          "case_id": "case_cf711fd4246fa11b",
+          "kp_id": "reczz28kfYp14nV3",
+          "polarity": "negative",
+          "case_category": "负向-公关灾难",
+          "case_title": "Discord全球年龄验证计划引发隐私争议并推迟部署",
+          "brand_or_entity": "Discord",
+          "event_year": "2026",
+          "source_market": "美国",
+          "target_market": "美国及全球市场",
+          "what_happened": "Discord公布全球年龄保障方案后，大量用户误以为所有账户均须提交身份证件或接受面部扫描才能继续使用。面对隐私和身份安全争议，公司公开承认沟通失误，并重新解释成年人验证机制。",
+          "business_impact": "公司于2月宣布将全球部署推迟至2026年下半年，同时保留已有法定义务地区的实施安排。",
+          "localization_lesson": "年龄验证上线前公布触发范围、替代验证方式和数据处理规则，分别说明各地区强制要求。",
+          "source_url": "https://discord.com/blog/getting-global-age-assurance-right-what-we-got-wrong-and-whats-changing?ICID=ref_fark",
+          "source_domain": "discord.com",
           "source_lang": "英语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
@@ -13633,40 +13651,22 @@
           "evidence_tier": "T2 权威媒体/具名词条学术"
         },
         {
-          "case_id": "case_926d840b1197efb5",
+          "case_id": "case_64727573dfa16390",
           "kp_id": "reczz28kfYp14nV3",
           "polarity": "positive",
           "case_category": "正向-产品成功",
-          "case_title": "拳头游戏深度绑定韩国PC网吧特权生态推动《英雄联盟》实现十年级霸榜",
-          "brand_or_entity": "Riot Games（拳头游戏韩国区 /《英雄联盟》）",
-          "event_year": "2012",
+          "case_title": "Instagram在韩国推出自动启用夜间限制的青少年账户",
+          "brand_or_entity": "Meta / Instagram",
+          "event_year": "2025",
           "source_market": "美国",
           "target_market": "韩国",
-          "what_happened": "拳头游戏2012年在韩国推出《英雄联盟》时，不仅完成语言与服务器本地化，更针对韩国特有的PC网吧社交文化设计B2B商业付费特权包，让网吧玩家免费解锁全英雄并获得额外经验加成，迅速将线下网吧转化为核心增长引擎。",
-          "business_impact": "《英雄联盟》连续十余年占据韩国网吧近半数游玩时长份额，奠定全球顶级电竞生态商业基座。",
-          "localization_lesson": "出海韩国重度竞技游戏须顺应线下网吧社交仪式，通过B2B场地特权与经验加成打造本土差异化体验。",
-          "source_url": "https://www.koreaherald.com/article/12184",
-          "source_domain": "www.koreaherald.com",
-          "source_lang": "英语",
-          "evidence_tier": "T2 权威媒体/具名词条学术"
-        },
-        {
-          "case_id": "case_b0be50f7633dbec7",
-          "kp_id": "reczz28kfYp14nV3",
-          "polarity": "negative",
-          "case_category": "负向-商业受挫",
-          "case_title": "索尼为适配韩国游戏时间选择制度暂停PS3网络服务",
-          "brand_or_entity": "Sony Computer Entertainment Korea",
-          "event_year": "2012",
-          "source_market": "日本",
-          "target_market": "韩国",
-          "what_happened": "索尼韩国公司为适配允许监护人选择未成年人游戏时间的制度，于2012年6月29日临时中止PS3平台的PlayStation Network服务。此次调整同时影响成年用户，部分其他设备的商店仍可使用。",
-          "business_impact": "PS3多人游戏、网络连接和商店购买暂时中断，成年人也无法正常使用相关服务。",
-          "localization_lesson": "将年龄限制与地区、设备及服务权限分离，部署前验证成年账户及非受限交易能够持续运行。",
-          "source_url": "https://zdnet.co.kr/view/?no=20120629141501",
-          "source_domain": "zdnet.co.kr",
+          "what_happened": "Instagram在韩国推出青少年账户，将隐私、消息接收、内容推荐和时间管理纳入默认保护设置。青少年每天使用超过60分钟会收到提醒，晚上10点至次日早上7点自动进入使用限制模式。",
+          "business_impact": "韩国青少年用户获得独立的账户保护配置，平台保留未成年人使用服务的入口。",
+          "localization_lesson": "将年龄、当地时间和账户权限分别配置，允许未成年人在受保护模式下继续使用产品。",
+          "source_url": "https://about.fb.com/ko/news/2025/02/instagram-teen-accounts-media-briefing/?amp=",
+          "source_domain": "about.fb.com",
           "source_lang": "韩语",
-          "evidence_tier": "T2 权威媒体/具名词条学术"
+          "evidence_tier": "T1 一手法规/判例/官方公告"
         }
       ],
       "rules": [
@@ -13909,24 +13909,6 @@
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
-          "case_id": "case_8a8c5ebf44f27c7a",
-          "kp_id": "reczz28kfZ1xjs31",
-          "polarity": "negative",
-          "case_category": "负向-商业受挫",
-          "case_title": "日本AI风格模仿服务mimic因触发本土画师版权众怒上线一天即被迫停服",
-          "brand_or_entity": "Radius5（日本AI插画服务mimic）",
-          "event_year": "2022",
-          "source_market": "日本",
-          "target_market": "日本",
-          "what_happened": "日本科技公司Radius5推出AI插画服务mimic，允许用户上传任意画师的作品集即可生成特定个人画风的新插画。产品发布当天即遭到日本众多职业插画师与漫画家在社交平台集体抵制，公司迫于版权与安全争议于次日紧急暂停全部服务。",
-          "business_impact": "商业产品上线仅一天即陷入无限期停摆，不仅前期研发投入搁浅，更招致日本漫画与插画行业协会警惕。",
-          "localization_lesson": "在日本ACG文化语境下，任何允许用户上传他人作品一键复制画风的AI工具都会直击创作者底线，缺少授权机制注定商业夭折。",
-          "source_url": "https://automaton-media.com/en/nongaming-news/20220831-15350/",
-          "source_domain": "automaton-media.com",
-          "source_lang": "英语",
-          "evidence_tier": "T2 权威媒体/具名词条学术"
-        },
-        {
           "case_id": "case_204b344a9841a788",
           "kp_id": "reczz28kfZ1xjs31",
           "polarity": "positive",
@@ -13977,6 +13959,24 @@
           "localization_lesson": "相比在灰色地带抓取经典IP引发诉讼，直接与头部版权方签订定制训练授权与利益捆绑协议才是AI视频商业化正道。",
           "source_url": "https://runway.com/news/runway-partners-with-lionsgate",
           "source_domain": "runway.com",
+          "source_lang": "英语",
+          "evidence_tier": "T1 一手法规/判例/官方公告"
+        },
+        {
+          "case_id": "case_2f0ebee492fcccef",
+          "kp_id": "reczz28kfZ1xjs31",
+          "polarity": "positive",
+          "case_category": "正向-产品成功",
+          "case_title": "日本插画平台Pixiv通过AI作品强制打标与FANBOX禁入保住画师生态",
+          "brand_or_entity": "Pixiv（ピクシブ）",
+          "event_year": "2023-2024",
+          "source_market": "日本",
+          "target_market": "日本 / 全球",
+          "what_happened": "面对AI绘图井喷冲击，日本最大插画社区Pixiv上线AI生成内容强制标签、搜索隐藏开关与独立AI榜单，明令禁止未经许可模仿在世画师个人画风，并在创作者订阅变现平台pixiv FANBOX全面禁止AI生成作品上架。",
+          "business_impact": "既保留了AI工具尝鲜用户流量，又守住了人类画师的核心订阅收入与社区信任，避免了核心创作者大规模出走。",
+          "localization_lesson": "日本二次元与同人生态高度重视画师人格与社群契约，平台必须在产品分层与变现隔离上给出明确制度边界。",
+          "source_url": "https://fanbox.pixiv.help/hc/en-us/articles/20299395982489-What-is-AI-generated-content",
+          "source_domain": "fanbox.pixiv.help",
           "source_lang": "英语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         }
@@ -16829,21 +16829,21 @@
           "evidence_tier": "T2 权威媒体/具名词条学术"
         },
         {
-          "case_id": "case_ef5a685e2970da1b",
+          "case_id": "case_465b99cdadb884c1",
           "kp_id": "reczz28mUr2ErHiq",
           "polarity": "positive",
           "case_category": "正向-产品成功",
-          "case_title": "《火箭联盟》彻底移除随机宝箱，成功转向透明蓝图与通行证商业化",
-          "brand_or_entity": "Psyonix",
+          "case_title": "堡垒之夜将付费随机羊驼改为购买前透视内容",
+          "brand_or_entity": "Epic Games / Fortnite",
           "event_year": "2019",
           "source_market": "美国",
-          "target_market": "全球 / 欧洲",
-          "what_happened": "面对欧洲多国反赌博执法升级与玩家对未知开箱的抵触，开发商Psyonix主动在热门竞技游戏《火箭联盟》中彻底下架需要购买钥匙开启的随机战利品箱，全面替换为可预先查看具体外观道具的蓝图制作系统以及目标明确的赛季通行证与直购商城。",
-          "business_impact": "顺利消除欧洲多国下架风险与合规障碍，并依托通行证与明码标价商城维持了健康稳定的长期内购流水。",
-          "localization_lesson": "与其为个别国家打补丁规避开箱禁令，不如从底层转向可见即所得的通行证与直购模型，一次性扫清全球监管阻力。",
-          "source_url": "https://www.rocketleague.com/news/crates-leaving-rocket-league-later-this-year",
-          "source_domain": "www.rocketleague.com",
-          "source_lang": "英语",
+          "target_market": "法国",
+          "what_happened": "Epic Games在法国市场提供的《堡垒之夜》法语公告中宣布，7.30版本将使用虚拟货币购买的战利品羊驼改为可透视形式。玩家购买前即可查看具体内容和品质升级结果，若不满意，可以等待商店刷新。该机制属于全球产品调整。",
+          "business_impact": "付费羊驼保留原有商品定价机制，玩家获得购买前查看实际奖励和放弃交易的选择。",
+          "localization_lesson": "将随机结果生成提前到付款之前，同时提供免费等待刷新路径，避免消费者必须付费才能获知商品内容。",
+          "source_url": "https://www.fortnite.com/news/loot-unboxing?lang=fr",
+          "source_domain": "www.fortnite.com",
+          "source_lang": "法语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
