@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-29 21:15 UTC",
+    "generated_at": "2026-12-30 00:51 UTC",
     "brand": "CreateWithHao · Global Business Expansion Pre-Flight & Strategy Engine",
     "master_db_stats": {
       "total_knowledge_points": 17474,
       "s_tier_knowledge_points": 12312,
-      "unique_canonical_cases": 201621,
-      "unique_canonical_urls": 192687,
-      "kp_case_links": 225791,
-      "total_cases_in_local_db": 201621,
-      "real_case_rows": 225791,
+      "unique_canonical_cases": 202805,
+      "unique_canonical_urls": 193990,
+      "kp_case_links": 227333,
+      "total_cases_in_local_db": 202805,
+      "real_case_rows": 227333,
       "kps_with_non_seed_cases": 17474,
-      "kps_with_all_four_quadrants": 16098,
-      "canonical_cases_with_t1_evidence": 84688,
-      "crawled_4quad_cases_in_local_db": 208317,
-      "unique_commercial_brands": 134315,
-      "unique_authoritative_domains": 59111,
-      "total_executable_rules": 37231,
+      "kps_with_all_four_quadrants": 16094,
+      "canonical_cases_with_t1_evidence": 85679,
+      "crawled_4quad_cases_in_local_db": 209859,
+      "unique_commercial_brands": 135617,
+      "unique_authoritative_domains": 59608,
+      "total_executable_rules": 37828,
       "canonical_regions": 224,
       "canonical_languages_incl_zh": 63,
       "commercial_verticals": 12
@@ -720,7 +720,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 1465,
-        "master_matched_cases": 17918,
+        "master_matched_cases": 18020,
         "active_work_orders": 13
       },
       "verdict": {
@@ -1046,20 +1046,20 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_3871ace2806e98ca",
+              "case_id": "case_204d2faac519a91e",
               "kp_id": "reczz28kfZbBn07I",
-              "polarity": "negative",
-              "case_category": "负向-商业受挫",
-              "case_title": "比亚迪ATTO 3因驾驶员失去响应后的安全处置不足获不推荐评级",
-              "brand_or_entity": "比亚迪汽车",
-              "event_year": "2024",
-              "source_market": "中国",
-              "target_market": "德国及欧洲市场",
-              "what_happened": "欧洲新车安全评鉴协会测试比亚迪ATTO 3的驾驶辅助系统，认为其驾驶员参与度管理及车辆辅助能力表现一般，尤其在驾驶员失去响应时，系统未能采取充分的安全后备措施，导致整体评价受到影响。",
-              "business_impact": "该车型在2024年度欧洲辅助驾驶测试中获得不推荐评级，形成公开可查询的产品竞争劣势。",
-              "localization_lesson": "进入德国市场前应验证持续分心、驾驶员无响应及接管失败场景，确保系统能够逐级警告并安全处置。",
-              "source_url": "https://news.euroncap.com/safercars/choose-a-car/byd-atto-3---euro-ncap-2024-assisted-driving-results---not-recommended-grading/s/97723ea6-7b1b-4798-b231-9e667d0d67f4",
-              "source_domain": "news.euroncap.com",
+              "polarity": "positive",
+              "case_category": "正向-营销成功",
+              "case_title": "CMT通过波士顿安全驾驶竞赛降低参赛者手机分心行为",
+              "brand_or_entity": "Cambridge Mobile Telematics",
+              "event_year": "2019",
+              "source_market": "美国",
+              "target_market": "美国",
+              "what_happened": "驾驶行为分析技术供应商CMT在波士顿开展安全驾驶竞赛，通过手机应用记录驾驶表现，并结合排行榜、竞赛及奖励机制鼓励参与者减少驾驶途中使用手机，向保险及车队客户展示其风险管理平台能力。",
+              "business_impact": "企业公布的竞赛结果显示，参与者手机分心行为下降48%，急刹车行为下降57%。",
+              "localization_lesson": "推广驾驶行为保险或座舱安全功能时，可通过本地竞赛和奖励验证用户参与度及危险行为变化。",
+              "source_url": "https://www.cmtelematics.com/blog/lead-the-fight-against-distracted-driving-with-a-safest-driver-contest/",
+              "source_domain": "www.cmtelematics.com",
               "source_lang": "英语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             }
@@ -1328,22 +1328,22 @@
               "evidence_tier": "T2 权威媒体/具名词条学术"
             },
             {
-              "case_id": "case_516be7e5fd4fe6b3",
+              "case_id": "case_bd48851bb7625b91",
               "kp_id": "reczz28kUY343LJV",
               "polarity": "negative",
               "case_category": "负向-法律判例",
-              "case_title": "苹果未告知系统更新可能导致旧款手机降速被罚2500万欧元",
-              "brand_or_entity": "Apple",
-              "event_year": "2020",
-              "source_market": "美国",
+              "case_title": "三星电子因软件更新降速问题受欧洲反报废监管重罚与法国审视",
+              "brand_or_entity": "三星电子（Samsung Electronics）",
+              "event_year": "2018",
+              "source_market": "法国",
               "target_market": "法国",
-              "what_happened": "法国消费者保护部门调查发现，苹果未事先告知部分iPhone用户，安装特定系统更新后，电池老化可能触发性能管理机制并降低手机运行速度。由于用户无法恢复此前系统版本，部分消费者可能因此更换电池或购买新机。",
-              "business_impact": "苹果接受2500万欧元的和解罚款，并承担在官方网站公开相关声明的义务。",
-              "localization_lesson": "发布可能影响硬件性能的系统更新前，以当地语言明确说明触发条件、性能变化及可选解决方案。",
-              "source_url": "https://www.economie.gouv.fr/files/files/directions_services/dgccrf/presse/communique/2020/CP-Ralentissement-fonctionnement-iPhone200207.pdf",
-              "source_domain": "www.economie.gouv.fr",
+              "what_happened": "在欧洲反计划性报废浪潮推动下，三星电子2018年因系统软件更新导致旧款手机性能下降且未充分告知消费者风险，被意大利反垄断部门处以罚款；法国反计划性报废协会随后亦将其列为典型案例并持续追踪其电视等硬件更新周期问题。",
+              "business_impact": "企业除承担监管罚单外，系统升级策略在法国等欧洲市场受到更严格的寿命与可维修性披露审查。",
+              "localization_lesson": "面向欧洲用户推送强制系统更新时，必须提前透明告知性能损耗风险并保留降级或电池更换提示，避免触碰监管红线。",
+              "source_url": "https://www.halteobsolescence.org/communique-de-presse-hop-salue-des-sanctions-inedites-contre-lobsolescence-programmee-en-italie/",
+              "source_domain": "www.halteobsolescence.org",
               "source_lang": "法语",
-              "evidence_tier": "T1 一手法规/判例/官方公告"
+              "evidence_tier": "T2 权威媒体/具名词条学术"
             }
           ]
         },
@@ -2609,7 +2609,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 6258,
-        "master_matched_cases": 74229,
+        "master_matched_cases": 74891,
         "active_work_orders": 13
       },
       "verdict": {
@@ -3692,25 +3692,25 @@
           "test_step": "1. 核查消费仪式与门店定位是否匹配目标国社交心理及体面需求；2. 审计广告餐具文化表达与政治主权下拉菜单是否存在冒犯或合规红线；3. 按东道国税法及劳动法核验核心食材糖脂占比与骑手契约关系。",
           "acceptance_criteria": "消费场景定位获得目标客群自然溢价认可，政治地理菜单与文化创意零争议，且产品配方及用工合规通过本地法律审计。",
           "execution_routing": "需本地持牌支付网关 / 财税通道协同接入",
-          "meeting_line": "周会定调：Uber Eats / 澳大利亚竞争与消费者委员会（2019）已因同类问题遭遇法律判例；建议参考 Pizza Hut China (百胜中国) 的做法，按【当地独立设计】派单闭环，验收达标后放行。",
+          "meeting_line": "周会定调：Z & Y Restaurant 御食园（2021）已因同类问题遭遇法律判例；建议参考 Pizza Hut China (百胜中国) 的做法，按【当地独立设计】派单闭环，验收达标后放行。",
           "default_status": "排期采纳",
           "cases": [
             {
-              "case_id": "case_c5121459e1215248",
+              "case_id": "case_5257c34b3583a9fa",
               "kp_id": "reczz28mEVEuijzO",
               "polarity": "negative",
               "case_category": "负向-法律判例",
-              "case_title": "Uber Eats澳大利亚餐厅配送责任条款遭监管干预",
-              "brand_or_entity": "Uber Eats / 澳大利亚竞争与消费者委员会",
-              "event_year": "2019",
+              "case_title": "旧金山中餐厅御食园因截留服务小费等违法行为达成赔偿和解",
+              "brand_or_entity": "Z & Y Restaurant 御食园",
+              "event_year": "2021",
               "source_market": "美国",
-              "target_market": "澳大利亚",
-              "what_happened": "Uber Eats在澳大利亚使用的餐厅合作合同要求商家承担部分配送问题责任，即使餐食离店后商家已经无法控制配送过程。澳大利亚竞争与消费者委员会担忧相关条款对小型餐饮企业不公平，平台随后同意修改合同。",
-              "business_impact": "平台调整餐厅配送责任分配，允许商家对顾客退款责任提出异议，并承诺合理审议争议。",
-              "localization_lesson": "移植外卖模式时逐环节核对餐厅、骑手和平台的控制权限，确保退款责任与实际控制能力匹配。",
-              "source_url": "https://www.accc.gov.au/media-release/uber-eats-amends-its-contracts",
-              "source_domain": "www.accc.gov.au",
-              "source_lang": "英语",
+              "target_market": "美国加利福尼亚州",
+              "what_happened": "旧金山中餐厅御食园遭加州劳工部门调查，涉及截留服务员小费、拖欠最低工资及加班费等问题。劳工部门于2020年提起诉讼，次年与餐厅业主达成和解，涉及22名餐厅员工。",
+              "business_impact": "和解金额达160万美元，其中须向员工返还的被截留小费超过40万美元。",
+              "localization_lesson": "中式餐厅在美国提供桌边服务时，须单独核查小费归属、分配记录及工资结算，避免沿用其他市场惯例。",
+              "source_url": "https://www.dir.ca.gov/DIRNews/2021/2021-83-Chinese.html",
+              "source_domain": "www.dir.ca.gov",
+              "source_lang": "中文",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
@@ -3786,21 +3786,21 @@
               "evidence_tier": "T2 权威媒体/具名词条学术"
             },
             {
-              "case_id": "case_7e7c41ba29817ada",
+              "case_id": "case_c5121459e1215248",
               "kp_id": "reczz28mEVEuijzO",
-              "polarity": "positive",
-              "case_category": "正向-产品成功",
-              "case_title": "麦当劳将日本赏月习俗转化为长期季节限定产品",
-              "brand_or_entity": "McDonalds Japan",
-              "event_year": "1991",
+              "polarity": "negative",
+              "case_category": "负向-法律判例",
+              "case_title": "Uber Eats澳大利亚餐厅配送责任条款遭监管干预",
+              "brand_or_entity": "Uber Eats / 澳大利亚竞争与消费者委员会",
+              "event_year": "2019",
               "source_market": "美国",
-              "target_market": "日本",
-              "what_happened": "麦当劳日本结合当地秋季赏月传统推出月见汉堡，利用圆形煎蛋呈现满月意象，将美式汉堡嵌入日本消费者熟悉的季节饮食仪式。产品随后持续在秋季回归，并衍生周年纪念版和双层牛肉限定版本。",
-              "business_impact": "月见汉堡成为持续数十年的秋季限定产品系列，并推动品牌开发多个季节性衍生品。",
-              "localization_lesson": "研究当地节令、食材象征与家庭饮食习惯，将全球核心产品改造成可周期复购的季节商品。",
-              "source_url": "https://www.mcdonalds.co.jp/campaign/thankyou50th/history/memories/",
-              "source_domain": "www.mcdonalds.co.jp",
-              "source_lang": "日语",
+              "target_market": "澳大利亚",
+              "what_happened": "Uber Eats在澳大利亚使用的餐厅合作合同要求商家承担部分配送问题责任，即使餐食离店后商家已经无法控制配送过程。澳大利亚竞争与消费者委员会担忧相关条款对小型餐饮企业不公平，平台随后同意修改合同。",
+              "business_impact": "平台调整餐厅配送责任分配，允许商家对顾客退款责任提出异议，并承诺合理审议争议。",
+              "localization_lesson": "移植外卖模式时逐环节核对餐厅、骑手和平台的控制权限，确保退款责任与实际控制能力匹配。",
+              "source_url": "https://www.accc.gov.au/media-release/uber-eats-amends-its-contracts",
+              "source_domain": "www.accc.gov.au",
+              "source_lang": "英语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             }
           ]
@@ -4505,7 +4505,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 1995,
-        "master_matched_cases": 24048,
+        "master_matched_cases": 24247,
         "active_work_orders": 13
       },
       "verdict": {
@@ -6392,7 +6392,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 4469,
-        "master_matched_cases": 52826,
+        "master_matched_cases": 53262,
         "active_work_orders": 13
       },
       "verdict": {
@@ -7852,21 +7852,21 @@
               "evidence_tier": "T2 权威媒体/具名词条学术"
             },
             {
-              "case_id": "case_545811f6f5faa9ce",
+              "case_id": "case_a6b99a184d5cecfd",
               "kp_id": "reczz28mUr2EwfPY",
               "polarity": "positive",
               "case_category": "正向-产品成功",
-              "case_title": "《刺客信条：幻景》实现全古典阿拉伯语配音与文化还原赢下中东市场",
-              "brand_or_entity": "Ubisoft（育碧）",
-              "event_year": "2023",
-              "source_market": "法国",
-              "target_market": "沙特阿拉伯 埃及",
-              "what_happened": "育碧在2023年推出以九世纪巴格达为舞台的《刺客信条：幻景》，不仅首次为系列作品提供全球同步的完整古典阿拉伯语配音与字幕本地化，还邀请知名阿拉伯演员献声并引入文化顾问把关历史宗教细节，准确呈现阿拔斯王朝时期的伊斯兰黄金时代风貌。",
-              "business_impact": "赢得沙特与埃及等中东玩家及评测界高度赞誉，带动区域销量与社群口碑攀升，并促成后续沙特埃尔奥拉联动拓展内容落地。",
-              "localization_lesson": "文化敏感题材应前置本地母语配音与专业文化顾问审核，将潜在宗教禁忌转化为真实历史沉浸感与区域增长动力。",
-              "source_url": "https://news.ubisoft.com/en-us/article/5mPKZRzrRSeyX0oyxtlKYf/assassins-creed-mirage-launches-october-12",
-              "source_domain": "news.ubisoft.com",
-              "source_lang": "英语",
+              "case_title": "Educa Studio将伊斯兰礼拜动作设计为儿童互动游戏",
+              "brand_or_entity": "Educa Studio",
+              "event_year": "2026",
+              "source_market": "印度尼西亚",
+              "target_market": "印度尼西亚",
+              "what_happened": "印度尼西亚教育游戏开发商Educa Studio推出儿童礼拜学习应用，通过图像、语音、礼拜动作辨认、动作配对及清真寺队列排列等互动玩法，帮助儿童掌握伊斯兰礼拜规范。产品于2026年9月更新。",
+              "business_impact": "应用商店公开数据显示，该款礼拜学习产品累计下载量已超过100万次。",
+              "localization_lesson": "面向穆斯林儿童设计游戏时，可围绕正确礼拜动作开发互动学习机制，并由当地宗教专业人士审核。",
+              "source_url": "https://play.google.com/store/apps/details?hl=id&id=com.educastudio.marbelshalat",
+              "source_domain": "play.google.com",
+              "source_lang": "印度尼西亚语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             }
           ]
@@ -8287,7 +8287,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 2487,
-        "master_matched_cases": 29991,
+        "master_matched_cases": 30177,
         "active_work_orders": 13
       },
       "verdict": {
@@ -10156,43 +10156,43 @@
   "region_vertical_counts": {
     "马来西亚": {
       "kps": 237,
-      "cases": 2934
+      "cases": 2942
     },
     "沙特阿拉伯": {
       "kps": 485,
-      "cases": 6043
+      "cases": 6091
     },
     "瑞典": {
       "kps": 329,
-      "cases": 4186
+      "cases": 4231
     },
     "澳大利亚": {
       "kps": 612,
-      "cases": 7971
+      "cases": 8019
     },
     "中国": {
       "kps": 2264,
-      "cases": 29346
+      "cases": 29568
     },
     "美国": {
       "kps": 6946,
-      "cases": 89930
+      "cases": 90655
     },
     "法国": {
       "kps": 1441,
-      "cases": 18475
+      "cases": 18655
     },
     "德国": {
       "kps": 1807,
-      "cases": 23437
+      "cases": 23644
     },
     "印度尼西亚": {
       "kps": 370,
-      "cases": 4667
+      "cases": 4706
     },
     "埃及": {
       "kps": 146,
-      "cases": 1805
+      "cases": 1821
     },
     "利比亚": {
       "kps": 3,
@@ -10200,11 +10200,11 @@
     },
     "尼泊尔": {
       "kps": 36,
-      "cases": 448
+      "cases": 445
     },
     "埃塞俄比亚": {
       "kps": 35,
-      "cases": 442
+      "cases": 440
     },
     "苏丹": {
       "kps": 2,
@@ -10216,35 +10216,35 @@
     },
     "日本": {
       "kps": 2573,
-      "cases": 33149
+      "cases": 33426
     },
     "尼日利亚": {
       "kps": 109,
-      "cases": 1405
+      "cases": 1424
     },
     "英国": {
       "kps": 2611,
-      "cases": 33995
+      "cases": 34318
     },
     "俄罗斯": {
       "kps": 160,
-      "cases": 2016
+      "cases": 2041
     },
     "萨摩亚": {
       "kps": 21,
-      "cases": 230
+      "cases": 237
     },
     "新西兰": {
       "kps": 160,
-      "cases": 1959
+      "cases": 1992
     },
     "丹麦": {
       "kps": 159,
-      "cases": 1934
+      "cases": 1974
     },
     "巴拿马": {
       "kps": 13,
-      "cases": 154
+      "cases": 158
     },
     "波多黎各": {
       "kps": 5,
@@ -10252,7 +10252,7 @@
     },
     "哥伦比亚": {
       "kps": 89,
-      "cases": 1105
+      "cases": 1116
     },
     "奥斯曼帝国": {
       "kps": 1,
@@ -10260,7 +10260,7 @@
     },
     "瑞士": {
       "kps": 292,
-      "cases": 3733
+      "cases": 3759
     },
     "俄罗斯帝国": {
       "kps": 1,
@@ -10272,31 +10272,31 @@
     },
     "以色列": {
       "kps": 130,
-      "cases": 1624
+      "cases": 1637
     },
     "巴勒斯坦": {
       "kps": 15,
-      "cases": 168
+      "cases": 165
     },
     "韩国": {
       "kps": 967,
-      "cases": 12414
+      "cases": 12506
     },
     "南非": {
       "kps": 118,
-      "cases": 1518
+      "cases": 1514
     },
     "芬兰": {
       "kps": 104,
-      "cases": 1317
+      "cases": 1327
     },
     "挪威": {
       "kps": 150,
-      "cases": 1880
+      "cases": 1883
     },
     "葡萄牙": {
       "kps": 119,
-      "cases": 1467
+      "cases": 1475
     },
     "北爱尔兰": {
       "kps": 6,
@@ -10304,7 +10304,7 @@
     },
     "印度": {
       "kps": 756,
-      "cases": 9725
+      "cases": 9706
     },
     "巴基斯坦": {
       "kps": 64,
@@ -10312,31 +10312,31 @@
     },
     "墨西哥": {
       "kps": 401,
-      "cases": 5039
+      "cases": 5110
     },
     "约旦": {
       "kps": 37,
-      "cases": 447
+      "cases": 439
     },
     "黎巴嫩": {
       "kps": 32,
-      "cases": 372
+      "cases": 368
     },
     "叙利亚": {
       "kps": 23,
-      "cases": 264
+      "cases": 262
     },
     "伊拉克": {
       "kps": 28,
-      "cases": 330
+      "cases": 335
     },
     "孟加拉国": {
       "kps": 55,
-      "cases": 679
+      "cases": 677
     },
     "加拿大": {
       "kps": 376,
-      "cases": 4783
+      "cases": 4835
     },
     "格陵兰": {
       "kps": 6,
@@ -10344,27 +10344,27 @@
     },
     "尼日尔": {
       "kps": 5,
-      "cases": 60
+      "cases": 59
     },
     "土耳其": {
       "kps": 156,
-      "cases": 1944
+      "cases": 1962
     },
     "泰国": {
       "kps": 249,
-      "cases": 3211
+      "cases": 3230
     },
     "菲律宾": {
       "kps": 122,
-      "cases": 1579
+      "cases": 1600
     },
     "比利时": {
       "kps": 161,
-      "cases": 1997
+      "cases": 2004
     },
     "阿尔及利亚": {
       "kps": 23,
-      "cases": 251
+      "cases": 253
     },
     "科特迪瓦": {
       "kps": 23,
@@ -10372,35 +10372,35 @@
     },
     "伊朗": {
       "kps": 74,
-      "cases": 888
+      "cases": 891
     },
     "摩洛哥": {
       "kps": 85,
-      "cases": 1054
+      "cases": 1070
     },
     "东帝汶": {
       "kps": 2,
-      "cases": 19
+      "cases": 20
     },
     "意大利": {
       "kps": 531,
-      "cases": 6830
+      "cases": 6866
     },
     "西班牙": {
       "kps": 526,
-      "cases": 6677
+      "cases": 6717
     },
     "缅甸": {
       "kps": 22,
-      "cases": 266
+      "cases": 265
     },
     "古巴": {
       "kps": 21,
-      "cases": 248
+      "cases": 253
     },
     "保加利亚": {
       "kps": 20,
-      "cases": 227
+      "cases": 226
     },
     "塞拉利昂": {
       "kps": 2,
@@ -10408,43 +10408,43 @@
     },
     "新加坡": {
       "kps": 296,
-      "cases": 3895
+      "cases": 3917
     },
     "中国台湾": {
       "kps": 105,
-      "cases": 1335
+      "cases": 1340
     },
     "阿联酋": {
       "kps": 456,
-      "cases": 5761
+      "cases": 5816
     },
     "爱尔兰": {
       "kps": 150,
-      "cases": 1934
+      "cases": 1932
     },
     "肯尼亚": {
       "kps": 84,
-      "cases": 1109
+      "cases": 1111
     },
     "奥地利": {
       "kps": 128,
-      "cases": 1576
+      "cases": 1586
     },
     "波兰": {
       "kps": 127,
-      "cases": 1664
+      "cases": 1673
     },
     "荷兰": {
       "kps": 365,
-      "cases": 4653
+      "cases": 4672
     },
     "立陶宛": {
       "kps": 16,
-      "cases": 182
+      "cases": 181
     },
     "阿根廷": {
       "kps": 155,
-      "cases": 1992
+      "cases": 2035
     },
     "苏格兰": {
       "kps": 14,
@@ -10456,15 +10456,15 @@
     },
     "吉尔吉斯斯坦": {
       "kps": 13,
-      "cases": 132
+      "cases": 133
     },
     "斐济": {
       "kps": 15,
-      "cases": 179
+      "cases": 181
     },
     "乌克兰": {
       "kps": 53,
-      "cases": 660
+      "cases": 663
     },
     "老挝": {
       "kps": 15,
@@ -10480,7 +10480,7 @@
     },
     "冈比亚": {
       "kps": 3,
-      "cases": 36
+      "cases": 35
     },
     "卢森堡": {
       "kps": 15,
@@ -10500,19 +10500,19 @@
     },
     "塞内加尔": {
       "kps": 24,
-      "cases": 299
+      "cases": 298
     },
     "罗马尼亚": {
       "kps": 21,
-      "cases": 274
+      "cases": 276
     },
     "希腊": {
       "kps": 70,
-      "cases": 901
+      "cases": 902
     },
     "欧盟": {
       "kps": 910,
-      "cases": 12598
+      "cases": 12719
     },
     "文莱": {
       "kps": 7,
@@ -10528,7 +10528,7 @@
     },
     "根西岛": {
       "kps": 1,
-      "cases": 10
+      "cases": 13
     },
     "厄瓜多尔": {
       "kps": 14,
@@ -10536,7 +10536,7 @@
     },
     "加纳": {
       "kps": 47,
-      "cases": 595
+      "cases": 599
     },
     "北美": {
       "kps": 3,
@@ -10544,27 +10544,27 @@
     },
     "巴西": {
       "kps": 474,
-      "cases": 6263
+      "cases": 6320
     },
     "贝宁": {
       "kps": 9,
-      "cases": 113
+      "cases": 112
     },
     "特立尼达和多巴哥": {
       "kps": 8,
-      "cases": 73
+      "cases": 77
     },
     "中国香港": {
       "kps": 104,
-      "cases": 1340
+      "cases": 1339
     },
     "英格兰": {
       "kps": 26,
-      "cases": 313
+      "cases": 312
     },
     "阿富汗": {
       "kps": 22,
-      "cases": 250
+      "cases": 257
     },
     "南斯拉夫": {
       "kps": 2,
@@ -10572,19 +10572,19 @@
     },
     "欧洲": {
       "kps": 331,
-      "cases": 4276
+      "cases": 4279
     },
     "卡塔尔": {
       "kps": 66,
-      "cases": 837
+      "cases": 830
     },
     "越南": {
       "kps": 173,
-      "cases": 2225
+      "cases": 2239
     },
     "百慕大": {
       "kps": 1,
-      "cases": 11
+      "cases": 10
     },
     "苏联": {
       "kps": 5,
@@ -10600,27 +10600,27 @@
     },
     "也门": {
       "kps": 3,
-      "cases": 38
+      "cases": 37
     },
     "冰岛": {
       "kps": 33,
-      "cases": 402
+      "cases": 411
     },
     "索马里": {
       "kps": 14,
-      "cases": 159
+      "cases": 158
     },
     "乌干达": {
       "kps": 16,
-      "cases": 212
+      "cases": 209
     },
     "坦桑尼亚": {
       "kps": 21,
-      "cases": 260
+      "cases": 263
     },
     "巴拉圭": {
       "kps": 7,
-      "cases": 77
+      "cases": 81
     },
     "牙买加": {
       "kps": 17,
@@ -10632,11 +10632,11 @@
     },
     "玻利维亚": {
       "kps": 9,
-      "cases": 106
+      "cases": 107
     },
     "柬埔寨": {
       "kps": 19,
-      "cases": 261
+      "cases": 260
     },
     "美属萨摩亚": {
       "kps": 1,
@@ -10648,27 +10648,27 @@
     },
     "捷克": {
       "kps": 60,
-      "cases": 756
+      "cases": 761
     },
     "智利": {
       "kps": 75,
-      "cases": 968
+      "cases": 984
     },
     "秘鲁": {
       "kps": 54,
-      "cases": 688
+      "cases": 702
     },
     "匈牙利": {
       "kps": 60,
-      "cases": 796
+      "cases": 800
     },
     "全球": {
       "kps": 706,
-      "cases": 8994
+      "cases": 9112
     },
     "危地马拉": {
       "kps": 12,
-      "cases": 133
+      "cases": 140
     },
     "布基纳法索": {
       "kps": 5,
@@ -10676,7 +10676,7 @@
     },
     "喀麦隆": {
       "kps": 14,
-      "cases": 162
+      "cases": 163
     },
     "马里": {
       "kps": 4,
@@ -10684,7 +10684,7 @@
     },
     "科摩罗": {
       "kps": 3,
-      "cases": 34
+      "cases": 33
     },
     "巴布亚新几内亚": {
       "kps": 4,
@@ -10704,15 +10704,15 @@
     },
     "朝鲜": {
       "kps": 7,
-      "cases": 82
+      "cases": 88
     },
     "斯里兰卡": {
       "kps": 31,
-      "cases": 369
+      "cases": 370
     },
     "蒙古": {
       "kps": 14,
-      "cases": 157
+      "cases": 155
     },
     "中国澳门": {
       "kps": 4,
@@ -10724,7 +10724,7 @@
     },
     "南苏丹": {
       "kps": 2,
-      "cases": 29
+      "cases": 28
     },
     "奥兰群岛": {
       "kps": 1,
@@ -10732,11 +10732,11 @@
     },
     "刚果（金）": {
       "kps": 12,
-      "cases": 144
+      "cases": 142
     },
     "爱沙尼亚": {
       "kps": 29,
-      "cases": 384
+      "cases": 381
     },
     "拉脱维亚": {
       "kps": 13,
@@ -10744,15 +10744,15 @@
     },
     "海地": {
       "kps": 10,
-      "cases": 110
+      "cases": 107
     },
     "塞尔维亚": {
       "kps": 28,
-      "cases": 361
+      "cases": 358
     },
     "科索沃": {
       "kps": 3,
-      "cases": 40
+      "cases": 39
     },
     "吉布提": {
       "kps": 3,
@@ -10760,7 +10760,7 @@
     },
     "塔吉克斯坦": {
       "kps": 12,
-      "cases": 131
+      "cases": 136
     },
     "巴林": {
       "kps": 21,
@@ -10780,19 +10780,19 @@
     },
     "哈萨克斯坦": {
       "kps": 44,
-      "cases": 568
+      "cases": 575
     },
     "博茨瓦纳": {
       "kps": 6,
-      "cases": 63
+      "cases": 64
     },
     "委内瑞拉": {
       "kps": 11,
-      "cases": 122
+      "cases": 121
     },
     "泽西岛": {
       "kps": 2,
-      "cases": 21
+      "cases": 20
     },
     "马拉维": {
       "kps": 3,
@@ -10800,11 +10800,11 @@
     },
     "莫桑比克": {
       "kps": 4,
-      "cases": 44
+      "cases": 43
     },
     "所罗门群岛": {
       "kps": 4,
-      "cases": 48
+      "cases": 49
     },
     "马绍尔群岛": {
       "kps": 1,
@@ -10812,7 +10812,7 @@
     },
     "中东": {
       "kps": 32,
-      "cases": 406
+      "cases": 403
     },
     "安道尔": {
       "kps": 1,
@@ -10820,7 +10820,7 @@
     },
     "威尔士": {
       "kps": 11,
-      "cases": 133
+      "cases": 131
     },
     "几内亚比绍": {
       "kps": 1,
@@ -10848,7 +10848,7 @@
     },
     "东南亚": {
       "kps": 10,
-      "cases": 116
+      "cases": 114
     },
     "法罗群岛": {
       "kps": 1,
@@ -10864,7 +10864,7 @@
     },
     "不丹": {
       "kps": 7,
-      "cases": 83
+      "cases": 82
     },
     "几内亚": {
       "kps": 2,
@@ -10884,19 +10884,19 @@
     },
     "突尼斯": {
       "kps": 14,
-      "cases": 161
+      "cases": 163
     },
     "汤加": {
       "kps": 9,
-      "cases": 109
+      "cases": 112
     },
     "法属波利尼西亚": {
       "kps": 2,
-      "cases": 22
+      "cases": 21
     },
     "斯洛文尼亚": {
       "kps": 5,
-      "cases": 62
+      "cases": 61
     },
     "波黑": {
       "kps": 7,
@@ -10928,11 +10928,11 @@
     },
     "马约特": {
       "kps": 2,
-      "cases": 20
+      "cases": 19
     },
     "留尼汪": {
       "kps": 1,
-      "cases": 10
+      "cases": 9
     },
     "圣多美和普林西比": {
       "kps": 1,
@@ -10944,7 +10944,7 @@
     },
     "塞浦路斯": {
       "kps": 11,
-      "cases": 126
+      "cases": 127
     },
     "圣皮埃尔和密克隆": {
       "kps": 1,
@@ -10956,7 +10956,7 @@
     },
     "利比里亚": {
       "kps": 2,
-      "cases": 26
+      "cases": 25
     },
     "列支敦士登": {
       "kps": 1,
@@ -10976,15 +10976,15 @@
     },
     "美属维尔京群岛": {
       "kps": 1,
-      "cases": 12
+      "cases": 11
     },
     "安提瓜和巴布达": {
       "kps": 1,
-      "cases": 12
+      "cases": 11
     },
     "哥斯达黎加": {
       "kps": 12,
-      "cases": 150
+      "cases": 149
     },
     "多米尼加": {
       "kps": 5,
@@ -10996,7 +10996,7 @@
     },
     "乌拉圭": {
       "kps": 21,
-      "cases": 267
+      "cases": 261
     },
     "巴哈马": {
       "kps": 1,
@@ -11012,11 +11012,11 @@
     },
     "非洲": {
       "kps": 8,
-      "cases": 99
+      "cases": 98
     },
     "北欧": {
       "kps": 7,
-      "cases": 91
+      "cases": 93
     },
     "斯洛伐克": {
       "kps": 13,
@@ -11048,7 +11048,7 @@
     },
     "拉美": {
       "kps": 4,
-      "cases": 51
+      "cases": 54
     }
   },
   "items": [
@@ -11477,22 +11477,22 @@
           "evidence_tier": "T2 权威媒体/具名词条学术"
         },
         {
-          "case_id": "case_516be7e5fd4fe6b3",
+          "case_id": "case_bd48851bb7625b91",
           "kp_id": "reczz28kUY343LJV",
           "polarity": "negative",
           "case_category": "负向-法律判例",
-          "case_title": "苹果未告知系统更新可能导致旧款手机降速被罚2500万欧元",
-          "brand_or_entity": "Apple",
-          "event_year": "2020",
-          "source_market": "美国",
+          "case_title": "三星电子因软件更新降速问题受欧洲反报废监管重罚与法国审视",
+          "brand_or_entity": "三星电子（Samsung Electronics）",
+          "event_year": "2018",
+          "source_market": "法国",
           "target_market": "法国",
-          "what_happened": "法国消费者保护部门调查发现，苹果未事先告知部分iPhone用户，安装特定系统更新后，电池老化可能触发性能管理机制并降低手机运行速度。由于用户无法恢复此前系统版本，部分消费者可能因此更换电池或购买新机。",
-          "business_impact": "苹果接受2500万欧元的和解罚款，并承担在官方网站公开相关声明的义务。",
-          "localization_lesson": "发布可能影响硬件性能的系统更新前，以当地语言明确说明触发条件、性能变化及可选解决方案。",
-          "source_url": "https://www.economie.gouv.fr/files/files/directions_services/dgccrf/presse/communique/2020/CP-Ralentissement-fonctionnement-iPhone200207.pdf",
-          "source_domain": "www.economie.gouv.fr",
+          "what_happened": "在欧洲反计划性报废浪潮推动下，三星电子2018年因系统软件更新导致旧款手机性能下降且未充分告知消费者风险，被意大利反垄断部门处以罚款；法国反计划性报废协会随后亦将其列为典型案例并持续追踪其电视等硬件更新周期问题。",
+          "business_impact": "企业除承担监管罚单外，系统升级策略在法国等欧洲市场受到更严格的寿命与可维修性披露审查。",
+          "localization_lesson": "面向欧洲用户推送强制系统更新时，必须提前透明告知性能损耗风险并保留降级或电池更换提示，避免触碰监管红线。",
+          "source_url": "https://www.halteobsolescence.org/communique-de-presse-hop-salue-des-sanctions-inedites-contre-lobsolescence-programmee-en-italie/",
+          "source_domain": "www.halteobsolescence.org",
           "source_lang": "法语",
-          "evidence_tier": "T1 一手法规/判例/官方公告"
+          "evidence_tier": "T2 权威媒体/具名词条学术"
         }
       ],
       "rules": [
@@ -15357,20 +15357,20 @@
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
-          "case_id": "case_3871ace2806e98ca",
+          "case_id": "case_204d2faac519a91e",
           "kp_id": "reczz28kfZbBn07I",
-          "polarity": "negative",
-          "case_category": "负向-商业受挫",
-          "case_title": "比亚迪ATTO 3因驾驶员失去响应后的安全处置不足获不推荐评级",
-          "brand_or_entity": "比亚迪汽车",
-          "event_year": "2024",
-          "source_market": "中国",
-          "target_market": "德国及欧洲市场",
-          "what_happened": "欧洲新车安全评鉴协会测试比亚迪ATTO 3的驾驶辅助系统，认为其驾驶员参与度管理及车辆辅助能力表现一般，尤其在驾驶员失去响应时，系统未能采取充分的安全后备措施，导致整体评价受到影响。",
-          "business_impact": "该车型在2024年度欧洲辅助驾驶测试中获得不推荐评级，形成公开可查询的产品竞争劣势。",
-          "localization_lesson": "进入德国市场前应验证持续分心、驾驶员无响应及接管失败场景，确保系统能够逐级警告并安全处置。",
-          "source_url": "https://news.euroncap.com/safercars/choose-a-car/byd-atto-3---euro-ncap-2024-assisted-driving-results---not-recommended-grading/s/97723ea6-7b1b-4798-b231-9e667d0d67f4",
-          "source_domain": "news.euroncap.com",
+          "polarity": "positive",
+          "case_category": "正向-营销成功",
+          "case_title": "CMT通过波士顿安全驾驶竞赛降低参赛者手机分心行为",
+          "brand_or_entity": "Cambridge Mobile Telematics",
+          "event_year": "2019",
+          "source_market": "美国",
+          "target_market": "美国",
+          "what_happened": "驾驶行为分析技术供应商CMT在波士顿开展安全驾驶竞赛，通过手机应用记录驾驶表现，并结合排行榜、竞赛及奖励机制鼓励参与者减少驾驶途中使用手机，向保险及车队客户展示其风险管理平台能力。",
+          "business_impact": "企业公布的竞赛结果显示，参与者手机分心行为下降48%，急刹车行为下降57%。",
+          "localization_lesson": "推广驾驶行为保险或座舱安全功能时，可通过本地竞赛和奖励验证用户参与度及危险行为变化。",
+          "source_url": "https://www.cmtelematics.com/blog/lead-the-fight-against-distracted-driving-with-a-safest-driver-contest/",
+          "source_domain": "www.cmtelematics.com",
           "source_lang": "英语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         }
@@ -16346,21 +16346,21 @@
       "primary_url": "https://pure.royalholloway.ac.uk/ws/portalfiles/portal/50432029/2023JacksonKphd.pdf",
       "cases": [
         {
-          "case_id": "case_c5121459e1215248",
+          "case_id": "case_5257c34b3583a9fa",
           "kp_id": "reczz28mEVEuijzO",
           "polarity": "negative",
           "case_category": "负向-法律判例",
-          "case_title": "Uber Eats澳大利亚餐厅配送责任条款遭监管干预",
-          "brand_or_entity": "Uber Eats / 澳大利亚竞争与消费者委员会",
-          "event_year": "2019",
+          "case_title": "旧金山中餐厅御食园因截留服务小费等违法行为达成赔偿和解",
+          "brand_or_entity": "Z & Y Restaurant 御食园",
+          "event_year": "2021",
           "source_market": "美国",
-          "target_market": "澳大利亚",
-          "what_happened": "Uber Eats在澳大利亚使用的餐厅合作合同要求商家承担部分配送问题责任，即使餐食离店后商家已经无法控制配送过程。澳大利亚竞争与消费者委员会担忧相关条款对小型餐饮企业不公平，平台随后同意修改合同。",
-          "business_impact": "平台调整餐厅配送责任分配，允许商家对顾客退款责任提出异议，并承诺合理审议争议。",
-          "localization_lesson": "移植外卖模式时逐环节核对餐厅、骑手和平台的控制权限，确保退款责任与实际控制能力匹配。",
-          "source_url": "https://www.accc.gov.au/media-release/uber-eats-amends-its-contracts",
-          "source_domain": "www.accc.gov.au",
-          "source_lang": "英语",
+          "target_market": "美国加利福尼亚州",
+          "what_happened": "旧金山中餐厅御食园遭加州劳工部门调查，涉及截留服务员小费、拖欠最低工资及加班费等问题。劳工部门于2020年提起诉讼，次年与餐厅业主达成和解，涉及22名餐厅员工。",
+          "business_impact": "和解金额达160万美元，其中须向员工返还的被截留小费超过40万美元。",
+          "localization_lesson": "中式餐厅在美国提供桌边服务时，须单独核查小费归属、分配记录及工资结算，避免沿用其他市场惯例。",
+          "source_url": "https://www.dir.ca.gov/DIRNews/2021/2021-83-Chinese.html",
+          "source_domain": "www.dir.ca.gov",
+          "source_lang": "中文",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
@@ -16436,21 +16436,21 @@
           "evidence_tier": "T2 权威媒体/具名词条学术"
         },
         {
-          "case_id": "case_7e7c41ba29817ada",
+          "case_id": "case_c5121459e1215248",
           "kp_id": "reczz28mEVEuijzO",
-          "polarity": "positive",
-          "case_category": "正向-产品成功",
-          "case_title": "麦当劳将日本赏月习俗转化为长期季节限定产品",
-          "brand_or_entity": "McDonalds Japan",
-          "event_year": "1991",
+          "polarity": "negative",
+          "case_category": "负向-法律判例",
+          "case_title": "Uber Eats澳大利亚餐厅配送责任条款遭监管干预",
+          "brand_or_entity": "Uber Eats / 澳大利亚竞争与消费者委员会",
+          "event_year": "2019",
           "source_market": "美国",
-          "target_market": "日本",
-          "what_happened": "麦当劳日本结合当地秋季赏月传统推出月见汉堡，利用圆形煎蛋呈现满月意象，将美式汉堡嵌入日本消费者熟悉的季节饮食仪式。产品随后持续在秋季回归，并衍生周年纪念版和双层牛肉限定版本。",
-          "business_impact": "月见汉堡成为持续数十年的秋季限定产品系列，并推动品牌开发多个季节性衍生品。",
-          "localization_lesson": "研究当地节令、食材象征与家庭饮食习惯，将全球核心产品改造成可周期复购的季节商品。",
-          "source_url": "https://www.mcdonalds.co.jp/campaign/thankyou50th/history/memories/",
-          "source_domain": "www.mcdonalds.co.jp",
-          "source_lang": "日语",
+          "target_market": "澳大利亚",
+          "what_happened": "Uber Eats在澳大利亚使用的餐厅合作合同要求商家承担部分配送问题责任，即使餐食离店后商家已经无法控制配送过程。澳大利亚竞争与消费者委员会担忧相关条款对小型餐饮企业不公平，平台随后同意修改合同。",
+          "business_impact": "平台调整餐厅配送责任分配，允许商家对顾客退款责任提出异议，并承诺合理审议争议。",
+          "localization_lesson": "移植外卖模式时逐环节核对餐厅、骑手和平台的控制权限，确保退款责任与实际控制能力匹配。",
+          "source_url": "https://www.accc.gov.au/media-release/uber-eats-amends-its-contracts",
+          "source_domain": "www.accc.gov.au",
+          "source_lang": "英语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         }
       ],
@@ -17058,21 +17058,21 @@
           "evidence_tier": "T2 权威媒体/具名词条学术"
         },
         {
-          "case_id": "case_545811f6f5faa9ce",
+          "case_id": "case_a6b99a184d5cecfd",
           "kp_id": "reczz28mUr2EwfPY",
           "polarity": "positive",
           "case_category": "正向-产品成功",
-          "case_title": "《刺客信条：幻景》实现全古典阿拉伯语配音与文化还原赢下中东市场",
-          "brand_or_entity": "Ubisoft（育碧）",
-          "event_year": "2023",
-          "source_market": "法国",
-          "target_market": "沙特阿拉伯 埃及",
-          "what_happened": "育碧在2023年推出以九世纪巴格达为舞台的《刺客信条：幻景》，不仅首次为系列作品提供全球同步的完整古典阿拉伯语配音与字幕本地化，还邀请知名阿拉伯演员献声并引入文化顾问把关历史宗教细节，准确呈现阿拔斯王朝时期的伊斯兰黄金时代风貌。",
-          "business_impact": "赢得沙特与埃及等中东玩家及评测界高度赞誉，带动区域销量与社群口碑攀升，并促成后续沙特埃尔奥拉联动拓展内容落地。",
-          "localization_lesson": "文化敏感题材应前置本地母语配音与专业文化顾问审核，将潜在宗教禁忌转化为真实历史沉浸感与区域增长动力。",
-          "source_url": "https://news.ubisoft.com/en-us/article/5mPKZRzrRSeyX0oyxtlKYf/assassins-creed-mirage-launches-october-12",
-          "source_domain": "news.ubisoft.com",
-          "source_lang": "英语",
+          "case_title": "Educa Studio将伊斯兰礼拜动作设计为儿童互动游戏",
+          "brand_or_entity": "Educa Studio",
+          "event_year": "2026",
+          "source_market": "印度尼西亚",
+          "target_market": "印度尼西亚",
+          "what_happened": "印度尼西亚教育游戏开发商Educa Studio推出儿童礼拜学习应用，通过图像、语音、礼拜动作辨认、动作配对及清真寺队列排列等互动玩法，帮助儿童掌握伊斯兰礼拜规范。产品于2026年9月更新。",
+          "business_impact": "应用商店公开数据显示，该款礼拜学习产品累计下载量已超过100万次。",
+          "localization_lesson": "面向穆斯林儿童设计游戏时，可围绕正确礼拜动作开发互动学习机制，并由当地宗教专业人士审核。",
+          "source_url": "https://play.google.com/store/apps/details?hl=id&id=com.educastudio.marbelshalat",
+          "source_domain": "play.google.com",
+          "source_lang": "印度尼西亚语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         }
       ],
