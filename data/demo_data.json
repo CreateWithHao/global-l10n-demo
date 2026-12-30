@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-30 13:03 UTC",
+    "generated_at": "2026-12-30 19:25 UTC",
     "brand": "CreateWithHao · Global Business Expansion Pre-Flight & Strategy Engine",
     "master_db_stats": {
       "total_knowledge_points": 17474,
       "s_tier_knowledge_points": 12312,
-      "unique_canonical_cases": 204114,
-      "unique_canonical_urls": 195434,
-      "kp_case_links": 228970,
-      "total_cases_in_local_db": 204114,
-      "real_case_rows": 228970,
+      "unique_canonical_cases": 205604,
+      "unique_canonical_urls": 196973,
+      "kp_case_links": 230691,
+      "total_cases_in_local_db": 205604,
+      "real_case_rows": 230691,
       "kps_with_non_seed_cases": 17474,
-      "kps_with_all_four_quadrants": 16128,
-      "canonical_cases_with_t1_evidence": 86764,
-      "crawled_4quad_cases_in_local_db": 211496,
-      "unique_commercial_brands": 136948,
-      "unique_authoritative_domains": 60129,
-      "total_executable_rules": 38426,
+      "kps_with_all_four_quadrants": 16136,
+      "canonical_cases_with_t1_evidence": 87907,
+      "crawled_4quad_cases_in_local_db": 213217,
+      "unique_commercial_brands": 138369,
+      "unique_authoritative_domains": 60747,
+      "total_executable_rules": 39022,
       "canonical_regions": 224,
       "canonical_languages_incl_zh": 63,
       "commercial_verticals": 12
@@ -720,7 +720,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 1465,
-        "master_matched_cases": 18130,
+        "master_matched_cases": 18276,
         "active_work_orders": 13
       },
       "verdict": {
@@ -734,9 +734,9 @@
           "count": 9,
           "headline": "命中 9 项合规阻断红线",
           "benchmarks": [
+            "特斯拉德国哨兵模式宣传遭诉后作出停止承诺",
             "本田澳洲误称原授权经销商停业被罚600万澳元",
-            "任天堂欧洲因未如实告知Switch手柄漂移缺陷遭法国重罚3500万欧元",
-            "三星电子因软件更新降速问题受欧洲反报废监管重罚与法国审视"
+            "任天堂欧洲因未如实告知Switch手柄漂移缺陷遭法国重罚3500万欧元"
           ]
         },
         "friction_saver_card": {
@@ -750,7 +750,7 @@
           "headline": "激活 1 项逆向溢价与增长杠杆",
           "benchmarks": [
             "奔驰将多语言生成式智能助手推向全球300万辆汽车",
-            "Home Assistant主打本地语音控制的智能硬件发布23分钟售罄",
+            "比亚迪以车内摄像头物理滑盖展示隐私保护",
             "大众在欧洲量产车型上线即时删除问答的智能助手"
           ]
         }
@@ -811,9 +811,27 @@
           "test_step": "开展电磁隔离抓包与静态外连审计，核查GDPR数据本地化中心部署（如法兰克福）、车外摄像头默认关闭状态及远程OTA权限移交机制",
           "acceptance_criteria": "欧盟用户个人与位置数据100%留存本地数据中心、外部监控抓拍默认关闭且有显性提示、高敏诊断外连可由本地车主或运营商物理切断",
           "execution_routing": "内部配置整改 + 目标国合规法务/持牌代理复核",
-          "meeting_line": "周会定调：蔚来汽车 (NIO)（2024）已因同类问题遭遇公关灾难；建议参考 Mercedes-Benz 的做法，按【当地独立设计】派单闭环，验收达标后放行。",
+          "meeting_line": "周会定调：Tesla／德国消费者组织联合会（2023）已因同类问题遭遇法律判例；建议参考 Mercedes-Benz 的做法，按【当地独立设计】派单闭环，验收达标后放行。",
           "default_status": "待裁决",
           "cases": [
+            {
+              "case_id": "case_2cc871958dbdc003",
+              "kp_id": "reczz28kfZbBkiiI",
+              "polarity": "negative",
+              "case_category": "负向-法律判例",
+              "case_title": "特斯拉德国哨兵模式宣传遭诉后作出停止承诺",
+              "brand_or_entity": "Tesla／德国消费者组织联合会",
+              "event_year": "2023",
+              "source_market": "美国",
+              "target_market": "德国",
+              "what_happened": "德国消费者组织联合会起诉特斯拉，认为其宣传哨兵模式时未充分提示摄录不知情第三方可能带来的隐私违法及罚款风险。柏林地方法院开庭后，特斯拉提交停止相关宣传的承诺，该项争议随之结束。",
+              "business_impact": "特斯拉不得继续以原方式无条件宣传哨兵模式，该事项以停止承诺解决，未披露企业罚款。",
+              "localization_lesson": "上线停车监控前审查公共空间摄录条件，在广告、购买页和启用界面同步提示使用风险。",
+              "source_url": "https://www.vzbv.de/urteile/tesla-darf-nicht-uneingeschraenkt-fuer-den-waechter-modus-werben",
+              "source_domain": "www.vzbv.de",
+              "source_lang": "德语",
+              "evidence_tier": "T1 一手法规/判例/官方公告"
+            },
             {
               "case_id": "case_98d1ed857b35da9f",
               "kp_id": "reczz28kfZbBkiiI",
@@ -833,22 +851,22 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_ba29c3512b3fd9cf",
+              "case_id": "case_94ed5b96f41cb41e",
               "kp_id": "reczz28kfZbBkiiI",
               "polarity": "positive",
               "case_category": "正向-营销成功",
-              "case_title": "Home Assistant主打本地语音控制的智能硬件发布23分钟售罄",
-              "brand_or_entity": "Home Assistant／Nabu Casa",
-              "event_year": "2024",
-              "source_market": "美国",
-              "target_market": "欧洲及全球智能家居市场",
-              "what_happened": "Home Assistant于2024年12月发布Voice Preview Edition语音助手硬件，面向希望自主控制智能家居和语音数据的消费者。团队随后公布首发售罄情况，并继续推进可由家庭本地设备运行的离线语音控制方案。",
-              "business_impact": "官方披露首批产品在发布活动开始23分钟后售罄，团队随后持续协调各经销商补充库存。",
-              "localization_lesson": "将本地处理和断网可用性转化为可现场演示的卖点，通过首发转化、库存周转和退货率验证需求。",
-              "source_url": "https://www.home-assistant.io/blog/2025/02/13/voice-chapter-9-speech-to-phrase/",
-              "source_domain": "www.home-assistant.io",
-              "source_lang": "英语",
-              "evidence_tier": "T1 一手法规/判例/官方公告"
+              "case_title": "比亚迪以车内摄像头物理滑盖展示隐私保护",
+              "brand_or_entity": "比亚迪",
+              "event_year": "2023",
+              "source_market": "中国",
+              "target_market": "中国",
+              "what_happened": "人民政协网报道比亚迪在国内配备车内摄像头的车型上提供物理滑盖，并展示海豹等车型的摄像头盖板。报道将可直接观察和操作的硬件遮蔽作为用户信息安全措施，记载了车主及业界的正面评价。",
+              "business_impact": "摄像头物理遮蔽成为获得正面媒体报道的产品卖点，报道未披露销量或转化率变化。",
+              "localization_lesson": "推广智能座舱时现场演示摄像头遮蔽与权限控制，让消费者能够直接验证隐私承诺。",
+              "source_url": "https://www.rmzxw.com.cn/c/2023-10-18/3427301.shtml?n2m=1",
+              "source_domain": "www.rmzxw.com.cn",
+              "source_lang": "中文",
+              "evidence_tier": "T2 权威媒体/具名词条学术"
             },
             {
               "case_id": "case_d21696108cd3c77e",
@@ -902,24 +920,6 @@
               "source_url": "https://www.volkswagen-newsroom.com/en/press-releases/chatgpt-is-now-available-in-many-volkswagen-models-18459",
               "source_domain": "www.volkswagen-newsroom.com",
               "source_lang": "英语",
-              "evidence_tier": "T1 一手法规/判例/官方公告"
-            },
-            {
-              "case_id": "case_ab2eb2a3abf74012",
-              "kp_id": "reczz28kfZbBkiiI",
-              "polarity": "positive",
-              "case_category": "正向-产品成功",
-              "case_title": "苹果在德国市场提供Siri设备端语音处理和离线指令",
-              "brand_or_entity": "Apple",
-              "event_year": "2021",
-              "source_market": "美国",
-              "target_market": "德国",
-              "what_happened": "苹果通过iOS 15在支持的设备和语言环境中引入Siri设备端语音处理，使请求音频默认留在本机，并允许用户在没有互联网连接时执行部分操作。德国官方更新说明列出了本地语音处理与离线请求能力。",
-              "business_impact": "兼容设备获得无需持续联网的语音交互能力，减少部分日常指令对云端处理服务的依赖。",
-              "localization_lesson": "为当地语言建立离线高频指令集，分别验证语音识别、指令执行及音频是否离开设备。",
-              "source_url": "https://support.apple.com/de-de/108051",
-              "source_domain": "support.apple.com",
-              "source_lang": "德语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             }
           ]
@@ -1414,21 +1414,39 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_30f827f617a0560f",
+              "case_id": "case_3ed8579977424901",
               "kp_id": "reczz28mUqwKzOBN",
               "polarity": "positive",
               "case_category": "正向-营销成功",
-              "case_title": "Carrefour通过尾货公益捐赠网络与店内二手循环专区全面落地AGEC禁毁法",
-              "brand_or_entity": "Carrefour",
-              "event_year": "2022-2024",
-              "source_market": "法国本土",
+              "case_title": "Monceau Fleurs以低价鲜花惊喜袋消化门店尾货",
+              "brand_or_entity": "Monceau Fleurs、Emova Group",
+              "event_year": "2021",
+              "source_market": "法国",
               "target_market": "法国",
-              "what_happened": "法国零售巨头Carrefour为满足AGEC法全面禁止销毁未售非食品库存的要求，联动公益慈善组织与升级再造网络消化尾货，并在大型超市内开辟二手影音图书专柜、散装无塑区及旧电子纺织品回收箱。",
-              "business_impact": "在实现全品类滞销非食品零销毁合规的同时，借助绿色循环专区有效提升了到店客流与年轻客群好感度。",
-              "localization_lesson": "大型综合商超在法国开展逆向物流与尾货合规管理，可将公益捐赠与店内二手专区打通形成品牌资产。",
-              "source_url": "https://www.circul-r.com/en/articles/loi-agec-obligations-entreprises",
-              "source_domain": "www.circul-r.com",
-              "source_lang": "英语",
+              "what_happened": "法国花店连锁Monceau Fleurs于2021年5月启动反浪费平台合作，将门店未售鲜花、植物及组合商品通过折价惊喜袋向消费者销售，部分花束售价低于10欧元。",
+              "business_impact": "Emova集团可持续发展报告披露，该合作已累计消化3.5万个鲜花商品袋。",
+              "localization_lesson": "对保质期短的非食品库存，可设置门店限时折价组合并统计实际售出数量。",
+              "source_url": "https://www.emova-group.com/_files/ugd/975eab_e287cd679d15427ba27d4366e87b9628.pdf#page=39",
+              "source_domain": "www.emova-group.com",
+              "source_lang": "法语",
+              "evidence_tier": "T1 一手法规/判例/官方公告"
+            },
+            {
+              "case_id": "case_08b6eef8f76a112a",
+              "kp_id": "reczz28mUqwKzOBN",
+              "polarity": "negative",
+              "case_category": "负向-公关灾难",
+              "case_title": "Go Sport划破运动鞋后丢弃引发消费者质疑",
+              "brand_or_entity": "Go Sport",
+              "event_year": "2019",
+              "source_market": "法国",
+              "target_market": "法国",
+              "what_happened": "法国消费者在社交平台发布门店外被刀具划破并丢弃的运动鞋照片。Go Sport解释称相关商品存在损坏或缺失配对等问题，划破处理用于防止问题商品重新流通，并表示正在重新考虑这种做法。",
+              "business_impact": "企业接受媒体采访解释库存处置流程，承认划破商品引发反感并启动内部重新评估。",
+              "localization_lesson": "将安全缺陷、缺件商品和正常尾货分别管理，采用可追溯的专业回收与处置流程。",
+              "source_url": "https://www.bfmtv.com/economie/consommation/baskets-jetees-a-la-poubelle-go-sport-repond-point-par-point_AN-201909190071.html",
+              "source_domain": "www.bfmtv.com",
+              "source_lang": "法语",
               "evidence_tier": "T2 权威媒体/具名词条学术"
             },
             {
@@ -1450,40 +1468,22 @@
               "evidence_tier": "T2 权威媒体/具名词条学术"
             },
             {
-              "case_id": "case_e2950ec17f3809d6",
+              "case_id": "case_13f207c8e549c75b",
               "kp_id": "reczz28mUqwKzOBN",
               "polarity": "positive",
               "case_category": "正向-产品成功",
-              "case_title": "迪卡侬将退货及折损商品纳入二次销售体系",
-              "brand_or_entity": "DECATHLON",
-              "event_year": "2025",
+              "case_title": "Atlantic通过库存捐赠渠道消化1.4万件供暖产品",
+              "brand_or_entity": "Groupe Atlantic",
+              "event_year": "2024",
               "source_market": "法国",
-              "target_market": "法国及全球市场",
-              "what_happened": "迪卡侬自2018年起在门店销售来自租赁退回及折价处理的二次流通商品，随后扩大数字化销售渠道。自2024年起，首次订阅租赁结束后的部分商品还可重新出租，进一步延长商品使用周期。",
-              "business_impact": "2025年全球二次流通商品销量达到1579575件，高于2024年的1351717件。",
-              "localization_lesson": "为退货商品建立检测、重新出租与二次销售标准，让仓储系统能够依据商品状态自动分配处理渠道。",
-              "source_url": "https://engagements.decathlon.fr/circulariser-evoluer-vers-une-economie-circulaire",
-              "source_domain": "engagements.decathlon.fr",
+              "target_market": "法国",
+              "what_happened": "法国热舒适设备制造商Atlantic于2024年通过企业库存捐赠服务商Done，将积压的供暖类产品匹配给法国境内七家公益组织，在冬季开展配送，同时满足AGEC法对未售商品处置的要求。",
+              "business_impact": "企业通过该项目消化1.4万件供暖类产品，为工业库存建立了可实际执行的分流渠道。",
+              "localization_lesson": "耐用品制造商应提前匹配具备接收、储存和分发能力的当地组织，保留交接凭证。",
+              "source_url": "https://www.done.fr/cas-client/produits-thermiques-atlantic",
+              "source_domain": "www.done.fr",
               "source_lang": "法语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
-            },
-            {
-              "case_id": "case_4342fa0e5a246299",
-              "kp_id": "reczz28mUqwKzOBN",
-              "polarity": "positive",
-              "case_category": "正向-营销成功",
-              "case_title": "Kiabi在大卖场门店内置二手服饰专区并优化产销预测以化解AGEC纺织尾货压力",
-              "brand_or_entity": "Kiabi",
-              "event_year": "2022-2024",
-              "source_market": "法国本土",
-              "target_market": "法国",
-              "what_happened": "法国大众服饰零售商Kiabi应对AGEC法纺织品禁毁规定及生产者延伸责任要求，在旗下毗邻大卖场的门店直接嵌入二手服饰买卖专柜，并升级需求预测模型以源头压缩过剩库存，同步对接纺织品回收基金。",
-              "business_impact": "二手寄售专柜为门店带来高频复购客流，库存预测优化明显压低了滞销尾货占比与环保处理支出。",
-              "localization_lesson": "快时尚品牌在法国不仅要解决后端退货捐赠，更需把店内二手交易与前端精准排产纳入日常运营。",
-              "source_url": "https://www.usetappr.com/regulation/loi-agec/",
-              "source_domain": "www.usetappr.com",
-              "source_lang": "英语",
-              "evidence_tier": "T2 权威媒体/具名词条学术"
             }
           ]
         },
@@ -2609,7 +2609,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 6258,
-        "master_matched_cases": 75652,
+        "master_matched_cases": 76405,
         "active_work_orders": 13
       },
       "verdict": {
@@ -2988,23 +2988,23 @@
           "test_step": "分别建立法国和美国各适用州的测试商户，模拟零小费、自定义金额、建议比例、强制服务费、退款及多人分配。法国核验服务费与自愿小费的区分，并测试直接接触顾客的员工在月薪低于、等于及高于1.6倍最低工资时的税费处理，以及2028年底优惠到期边界。美国逐州核验小费抵扣资格、最低现金工资、工资差额补足、小费池参与资格及管理人员分配限制。",
           "acceptance_criteria": "自愿小费默认不勾选，零小费与其他选项同等可见，拒付小费不影响正常结账。强制服务费单独披露，消费者支付金额、员工所得及退款记录可逐笔核对。法国仅对满足有效法定条件的收入应用优惠，政策到期后重新校验。美国按联邦及州级适用规定核算工资，禁止违规抵扣和截留小费，全部工资与小费测试用例通过后方可上线。",
           "execution_routing": "需本地持牌支付网关 / 财税通道协同接入",
-          "meeting_line": "周会定调：La Tolteca Authentic Mexican Restaurant及宾夕法尼亚中区联邦地区法院（2024）已因同类问题遭遇法律判例；建议参考 Lightspeed Commerce 的做法，按【配置化适配】派单闭环，验收达标后放行。",
+          "meeting_line": "周会定调：Barrio Tacos与密歇根西区联邦地区法院（2024）已因同类问题遭遇法律判例；建议参考 Lightspeed Commerce 的做法，按【配置化适配】派单闭环，验收达标后放行。",
           "default_status": "排期采纳",
           "cases": [
             {
-              "case_id": "case_ef4fca4b9bf05f56",
+              "case_id": "case_287f2768b50ed8d6",
               "kp_id": "reczz28kfRzRHym2",
               "polarity": "negative",
               "case_category": "负向-法律判例",
-              "case_title": "美国La Tolteca餐厅因强制员工上缴小费被判赔偿",
-              "brand_or_entity": "La Tolteca Authentic Mexican Restaurant及宾夕法尼亚中区联邦地区法院",
+              "case_title": "美国三家墨西哥餐厅强制员工向经理分配小费被判赔偿",
+              "brand_or_entity": "Barrio Tacos与密歇根西区联邦地区法院",
               "event_year": "2024",
               "source_market": "美国",
               "target_market": "美国",
-              "what_happened": "美国宾夕法尼亚州La Tolteca餐厅要求服务员和调酒师在每班结束时，按照销售总额的一定比例向餐厅上缴小费，未通过合规的小费池进行分配。美国劳工部调查后提起诉讼，联邦法院认可相关违法认定并作出同意判决。",
-              "business_impact": "餐厅及经营者须为51名员工支付合计130万美元的欠薪、被扣留小费及法定赔偿金。",
-              "localization_lesson": "配置小费池时逐项核验参与人员资格、分配依据及资金去向，禁止经营者违规截留员工小费。",
-              "source_url": "https://www.dol.gov/index.php/newsroom/releases/whd/whd20240822",
+              "what_happened": "密歇根州三家Barrio Tacos餐厅在采用小费抵扣工资制度的同时，要求员工每班结束后将部分现金和信用卡小费交给经理。美国劳工部提起诉讼后，密歇根西区联邦地区法院作出简易判决，认定小费池安排违法。",
+              "business_impact": "法院判令雇主向177名员工支付411663美元欠薪及等额法定赔偿，合计823326美元。",
+              "localization_lesson": "美国餐饮薪资系统应校验小费池成员资格，禁止经理参与员工小费分配，并单独核算工资抵扣。",
+              "source_url": "https://www.dol.gov/newsroom/releases/sol/sol20241220?lang=fil",
               "source_domain": "www.dol.gov",
               "source_lang": "英语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
@@ -3046,6 +3046,24 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
+              "case_id": "case_ef4fca4b9bf05f56",
+              "kp_id": "reczz28kfRzRHym2",
+              "polarity": "negative",
+              "case_category": "负向-法律判例",
+              "case_title": "美国La Tolteca餐厅因强制员工上缴小费被判赔偿",
+              "brand_or_entity": "La Tolteca Authentic Mexican Restaurant及宾夕法尼亚中区联邦地区法院",
+              "event_year": "2024",
+              "source_market": "美国",
+              "target_market": "美国",
+              "what_happened": "美国宾夕法尼亚州La Tolteca餐厅要求服务员和调酒师在每班结束时，按照销售总额的一定比例向餐厅上缴小费，未通过合规的小费池进行分配。美国劳工部调查后提起诉讼，联邦法院认可相关违法认定并作出同意判决。",
+              "business_impact": "餐厅及经营者须为51名员工支付合计130万美元的欠薪、被扣留小费及法定赔偿金。",
+              "localization_lesson": "配置小费池时逐项核验参与人员资格、分配依据及资金去向，禁止经营者违规截留员工小费。",
+              "source_url": "https://www.dol.gov/index.php/newsroom/releases/whd/whd20240822",
+              "source_domain": "www.dol.gov",
+              "source_lang": "英语",
+              "evidence_tier": "T1 一手法规/判例/官方公告"
+            },
+            {
               "case_id": "case_2e1360e9dd37575f",
               "kp_id": "reczz28kfRzRHym2",
               "polarity": "positive",
@@ -3064,39 +3082,21 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_28971ae74c921280",
+              "case_id": "case_2d6a2aa2cb46b84e",
               "kp_id": "reczz28kfRzRHym2",
               "polarity": "positive",
               "case_category": "正向-产品成功",
-              "case_title": "法国sunday将自愿小费融入餐厅扫码结账",
-              "brand_or_entity": "sunday",
-              "event_year": "2024",
+              "case_title": "法国星级餐厅采用Tipsi管理电子小费",
+              "brand_or_entity": "Tipsi与La Mare aux Oiseaux",
+              "event_year": "",
               "source_market": "法国",
               "target_market": "法国",
-              "what_happened": "法国餐饮支付企业sunday将扫码结账和自愿支付小费整合进数字支付流程，使缺少现金的消费者仍可向服务人员表达感谢。其2024年公布的法国餐饮支付研究进一步统计了不同地区顾客留下小费的频率与金额。",
-              "business_impact": "研究样本中19%的餐桌留下小费，平均小费金额达到对应账单金额的5.7%。",
-              "localization_lesson": "法国数字结账应保留清晰的零小费选项，并根据当地实际支付分布设计建议金额。",
-              "source_url": "https://www.bfmtv.com/economie/consommation/sud-occitanie-ile-de-france-quelle-est-la-region-la-plus-genereuse-en-pourboires_AV-202404110409.html",
-              "source_domain": "www.bfmtv.com",
+              "what_happened": "法国圣若阿尚的星级餐厅La Mare aux Oiseaux采用Tipsi电子小费方案。该产品支持通过支付终端收取银行卡及手机支付的小费，并允许商户设置分配规则和发放周期。餐厅副经理Félix公开介绍了员工收入变化。",
+              "business_impact": "据餐厅副经理在供应商官网提供的证言，员工每月额外获得150至200欧元，具体上线年份未披露。",
+              "localization_lesson": "法国支付终端应提供独立的小费收取、员工分配和周期结算功能，并允许商户核对实际到账情况。",
+              "source_url": "https://tipsi.io/",
+              "source_domain": "tipsi.io",
               "source_lang": "法语",
-              "evidence_tier": "T2 权威媒体/具名词条学术"
-            },
-            {
-              "case_id": "case_e1ab357b81acc631",
-              "kp_id": "reczz28kfRzRHym2",
-              "polarity": "negative",
-              "case_category": "负向-法律判例",
-              "case_title": "纽约新银宫餐厅强制服务员与管理层分享小费被判承担责任",
-              "brand_or_entity": "New Silver Palace Restaurant及纽约南区联邦地区法院",
-              "event_year": "2002",
-              "source_market": "美国",
-              "target_market": "美国",
-              "what_happened": "纽约新银宫餐厅要求服务员将部分小费分给拥有企业权益或实际管理权限的人员。服务员提起诉讼，联邦地区法院审查人员持股关系、招聘解雇权限及小费分配制度后，就相关违法责任作出支持员工的简易判决。",
-              "business_impact": "餐厅被判承担违法分配小费的责任，员工获得追偿依据，具体损害赔偿留待后续程序确定。",
-              "localization_lesson": "美国餐饮小费池应校验参与者实际管理权限和所有权关系，防止管理人员通过岗位名称规避限制。",
-              "source_url": "https://law.justia.com/cases/federal/district-courts/FSupp2/246/220/2435328/",
-              "source_domain": "law.justia.com",
-              "source_lang": "英语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             }
           ]
@@ -4400,19 +4400,19 @@
           "default_status": "排期采纳",
           "cases": [
             {
-              "case_id": "case_ef4fca4b9bf05f56",
+              "case_id": "case_287f2768b50ed8d6",
               "kp_id": "reczz28kfRzRHym2",
               "polarity": "negative",
               "case_category": "负向-法律判例",
-              "case_title": "美国La Tolteca餐厅因强制员工上缴小费被判赔偿",
-              "brand_or_entity": "La Tolteca Authentic Mexican Restaurant及宾夕法尼亚中区联邦地区法院",
+              "case_title": "美国三家墨西哥餐厅强制员工向经理分配小费被判赔偿",
+              "brand_or_entity": "Barrio Tacos与密歇根西区联邦地区法院",
               "event_year": "2024",
               "source_market": "美国",
               "target_market": "美国",
-              "what_happened": "美国宾夕法尼亚州La Tolteca餐厅要求服务员和调酒师在每班结束时，按照销售总额的一定比例向餐厅上缴小费，未通过合规的小费池进行分配。美国劳工部调查后提起诉讼，联邦法院认可相关违法认定并作出同意判决。",
-              "business_impact": "餐厅及经营者须为51名员工支付合计130万美元的欠薪、被扣留小费及法定赔偿金。",
-              "localization_lesson": "配置小费池时逐项核验参与人员资格、分配依据及资金去向，禁止经营者违规截留员工小费。",
-              "source_url": "https://www.dol.gov/index.php/newsroom/releases/whd/whd20240822",
+              "what_happened": "密歇根州三家Barrio Tacos餐厅在采用小费抵扣工资制度的同时，要求员工每班结束后将部分现金和信用卡小费交给经理。美国劳工部提起诉讼后，密歇根西区联邦地区法院作出简易判决，认定小费池安排违法。",
+              "business_impact": "法院判令雇主向177名员工支付411663美元欠薪及等额法定赔偿，合计823326美元。",
+              "localization_lesson": "美国餐饮薪资系统应校验小费池成员资格，禁止经理参与员工小费分配，并单独核算工资抵扣。",
+              "source_url": "https://www.dol.gov/newsroom/releases/sol/sol20241220?lang=fil",
               "source_domain": "www.dol.gov",
               "source_lang": "英语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
@@ -4454,20 +4454,20 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_2e1360e9dd37575f",
+              "case_id": "case_ef4fca4b9bf05f56",
               "kp_id": "reczz28kfRzRHym2",
-              "polarity": "positive",
-              "case_category": "正向-产品成功",
-              "case_title": "Lyft调整高额订单小费界面使司机小费收入提高近13%",
-              "brand_or_entity": "Lyft",
-              "event_year": "2017",
+              "polarity": "negative",
+              "case_category": "负向-法律判例",
+              "case_title": "美国La Tolteca餐厅因强制员工上缴小费被判赔偿",
+              "brand_or_entity": "La Tolteca Authentic Mexican Restaurant及宾夕法尼亚中区联邦地区法院",
+              "event_year": "2024",
               "source_market": "美国",
               "target_market": "美国",
-              "what_happened": "美国网约车平台Lyft根据司机反馈调整应用内的小费支付界面，针对车费超过25美元的订单测试新的小费选项。平台同时披露，司机通过应用内小费功能获得的累计收入已超过2.5亿美元。",
-              "business_impact": "平台初步测试显示，超过25美元的订单中，司机平均小费收入提高近13%。",
-              "localization_lesson": "针对美国市场按订单金额测试小费建议档位，同时保留自主输入和零小费选项。",
-              "source_url": "https://www.lyft.com/hub/posts/highertips",
-              "source_domain": "www.lyft.com",
+              "what_happened": "美国宾夕法尼亚州La Tolteca餐厅要求服务员和调酒师在每班结束时，按照销售总额的一定比例向餐厅上缴小费，未通过合规的小费池进行分配。美国劳工部调查后提起诉讼，联邦法院认可相关违法认定并作出同意判决。",
+              "business_impact": "餐厅及经营者须为51名员工支付合计130万美元的欠薪、被扣留小费及法定赔偿金。",
+              "localization_lesson": "配置小费池时逐项核验参与人员资格、分配依据及资金去向，禁止经营者违规截留员工小费。",
+              "source_url": "https://www.dol.gov/index.php/newsroom/releases/whd/whd20240822",
+              "source_domain": "www.dol.gov",
               "source_lang": "英语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             }
@@ -4505,7 +4505,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 1995,
-        "master_matched_cases": 24380,
+        "master_matched_cases": 24577,
         "active_work_orders": 13
       },
       "verdict": {
@@ -6392,7 +6392,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 4469,
-        "master_matched_cases": 53818,
+        "master_matched_cases": 54277,
         "active_work_orders": 13
       },
       "verdict": {
@@ -6422,8 +6422,8 @@
           "headline": "激活 2 项逆向溢价与增长杠杆",
           "benchmarks": [
             "拳头游戏强化《无畏契约》内购二次确认与账单透明",
-            "Slack以公平计费退还闲置席位费驱动PLG增长",
-            "苹果应用内购采用侧边键双击配合面容识别实现安全防误触确认"
+            "PlayStation节日家庭推广纳入儿童商店消费限额",
+            "Roblox上线独立家长账户与儿童通信保护机制"
           ]
         }
       },
@@ -6530,22 +6530,22 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_77898d7780755dca",
+              "case_id": "case_ccd9f028ce9b9ecc",
               "kp_id": "reczz28kfZOdG7mO",
               "polarity": "positive",
               "case_category": "正向-营销成功",
-              "case_title": "Slack以公平计费退还闲置席位费驱动PLG增长",
-              "brand_or_entity": "Slack",
-              "event_year": "2014",
-              "source_market": "美国",
-              "target_market": "美国、全球",
-              "what_happened": "针对传统企业软件按邀请人数锁定全年费用且不退不换的痛点，Slack在自助付费方案中推行公平计费政策。系统自动监测工作区内长期未活跃的成员席位，并按未使用天数自动将余额按比例退还至企业账户。",
-              "business_impact": "彻底打消欧美中小企业购买席位的闲置顾虑，将透明账单转化为强有力的口碑传播卖点，助推产品驱动增长与续约率提升。",
-              "localization_lesson": "在付费决策透明度要求高的欧美SaaS市场，主动把计费公平写进产品机制比靠合同锁死用户更具长期复利。",
-              "source_url": "https://www.businessinsider.com/slack-fair-billing-policy-2015-7",
-              "source_domain": "www.businessinsider.com",
+              "case_title": "PlayStation节日家庭推广纳入儿童商店消费限额",
+              "brand_or_entity": "Sony Interactive Entertainment",
+              "event_year": "2026",
+              "source_market": "日本",
+              "target_market": "美国",
+              "what_happened": "索尼互动娱乐在美国节日消费季前推出30秒数字宣传片，推广免费的PlayStation家庭管理应用。配套官方宣传明确介绍家长可设置儿童商店月度消费限额，并通过手机管理游戏时间与内容访问权限。",
+              "business_impact": "家庭管理功能进入节日数字广告及官方产品传播，形成面向家长的具体消费保障卖点，未披露转化数据。",
+              "localization_lesson": "面向家庭推广游戏主机时，展示家长可实际设置的消费限额，避免将游戏时长审批误述为逐笔支付审批。",
+              "source_url": "https://sonyinteractive.com/en/news/blog/playstation-family-app-holiday-video/",
+              "source_domain": "sonyinteractive.com",
               "source_lang": "英语",
-              "evidence_tier": "T2 权威媒体/具名词条学术"
+              "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
               "case_id": "case_faae76202d9ed75e",
@@ -6566,6 +6566,24 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
+              "case_id": "case_d51fd92224d178da",
+              "kp_id": "reczz28kfZOdG7mO",
+              "polarity": "negative",
+              "case_category": "负向-商业受挫",
+              "case_title": "Roblox七岁儿童消费897美元后平台全额退款",
+              "brand_or_entity": "Roblox Corporation",
+              "event_year": "2023",
+              "source_market": "美国",
+              "target_market": "美国",
+              "what_happened": "美国亚利桑那州一名母亲收到信用卡公司异常交易提醒，发现七岁孩子在Roblox进行了合计897美元的应用内消费。她最初申请退款仅获得10美元，地方电视台数月后跟进，确认Roblox最终退还全部款项。",
+              "business_impact": "Roblox最终承担该笔897美元消费的全额退款，相关儿童误购纠纷受到地方媒体持续报道。",
+              "localization_lesson": "针对儿童短时间连续购买设置累计金额预警和暂停机制，并让家长能够按交易批次提交误购退款。",
+              "source_url": "https://www.kold.com/2023/03/22/kids-are-making-more-in-app-purchases/?outputType=amp",
+              "source_domain": "www.kold.com",
+              "source_lang": "英语",
+              "evidence_tier": "T2 权威媒体/具名词条学术"
+            },
+            {
               "case_id": "case_1157f40cbb644724",
               "kp_id": "reczz28kfZOdG7mO",
               "polarity": "negative",
@@ -6580,24 +6598,6 @@
               "localization_lesson": "用零确认摩擦追求内购转化在欧美消费监管眼中属于非法暗黑诱导，不可逆扣款前必须设置显性意图校验。",
               "source_url": "https://www.ftc.gov/business-guidance/blog/2022/12/245-million-ftc-settlement-alleges-fortnite-owner-epic-games-used-digital-dark-patterns-charge",
               "source_domain": "www.ftc.gov",
-              "source_lang": "英语",
-              "evidence_tier": "T1 一手法规/判例/官方公告"
-            },
-            {
-              "case_id": "case_7b0c501d1577b405",
-              "kp_id": "reczz28kfZOdG7mO",
-              "polarity": "positive",
-              "case_category": "正向-产品成功",
-              "case_title": "苹果应用内购采用侧边键双击配合面容识别实现安全防误触确认",
-              "brand_or_entity": "苹果（Apple）",
-              "event_year": "2024",
-              "source_market": "美国",
-              "target_market": "全球",
-              "what_happened": "为杜绝单纯注视屏幕或单次误触引发无意识消费，苹果在系统级应用内购弹窗中强制要求用户先物理双击机身侧边按钮，随后再完成生物特征核验并辅以触觉震动与绿勾回执确认，从源头杜绝误扣。",
-              "business_impact": "在免去繁琐密码输入的同时几乎消除误触扣款投诉，成为全球移动支付兼顾效率与合规验证的标杆范式。",
-              "localization_lesson": "高风险资金交易需要适度引入刻意物理确认动作，既能满足欧美消费者保护要求又能稳固用户信任。",
-              "source_url": "https://www.apple.com/business-docs/FaceID_Security_Guide.pdf",
-              "source_domain": "www.apple.com",
               "source_lang": "英语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             }
@@ -7288,20 +7288,20 @@
               "evidence_tier": "T2 权威媒体/具名词条学术"
             },
             {
-              "case_id": "case_7cf37ea47a8d1c1a",
+              "case_id": "case_5aad2b03499673ad",
               "kp_id": "reczz28mEV9qKzQA",
               "polarity": "negative",
               "case_category": "负向-法律判例",
-              "case_title": "Nexon因暗调《冒险岛》付费道具概率遭韩国反垄断机构重罚116亿韩元",
-              "brand_or_entity": "Nexon Korea、韩国公平交易委员会（KFTC）",
+              "case_title": "育碧因官网商城嵌入Meta追踪像素传输玩家购片记录在美遭隐私集体诉讼",
+              "brand_or_entity": "Ubisoft",
               "event_year": "2024",
-              "source_market": "韩国",
-              "target_market": "韩国",
-              "what_happened": "韩国公平交易委员会KFTC查明，游戏大厂Nexon在长达十年间未经告知玩家，多次暗中下调《冒险岛》等网游付费抽奖道具魔方的高阶属性抽取概率，甚至将部分组合概率调降至零，构成严重的电子商务虚假误导行为。",
-              "business_impact": "KFTC开出创韩国电商法纪录的116.4亿韩元（约883万美元）天价罚单，引发核心氪金玩家维权并拖入长期行政诉讼。",
-              "localization_lesson": "进入日韩等概率披露强监管市场，随机抽卡与养成数值的任何后台热修都必须同步精准公示，黑箱调参将招致毁灭性罚单。",
-              "source_url": "https://www.animenewsnetwork.com/news/2024-01-05/korean-ftc-fines-nexon-usd8.8-million-for-allegedly-manipulating-draw-odds-in-maplestory-game/.206181",
-              "source_domain": "www.animenewsnetwork.com",
+              "source_market": "法国",
+              "target_market": "美国",
+              "what_happened": "育碧官方美国线上商城因嵌入Meta Pixel数据追踪代码，在未取得用户明确书面同意的情况下，将购买包含过场动画与视频内容游戏产品的消费者个人身份信息及购买记录回传给Meta，被美国玩家依据《视频隐私保护法》VPPA告上联邦法院。",
+              "business_impact": "面临潜在高额法定集体赔偿与强制改造商城追踪代码的合规成本，游戏电商精细化投放链路被迫受限。",
+              "localization_lesson": "游戏与文娱官网在美投放广告归因像素时，易意外触发《视频隐私保护法》红线，买量追踪组件上线前须完成跨法域隐私审查。",
+              "source_url": "https://www.gamedeveloper.com/business/new-lawsuit-alleges-ubisoft-shared-user-data-with-meta",
+              "source_domain": "www.gamedeveloper.com",
               "source_lang": "英语",
               "evidence_tier": "T2 权威媒体/具名词条学术"
             }
@@ -8287,7 +8287,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 2487,
-        "master_matched_cases": 30405,
+        "master_matched_cases": 30748,
         "active_work_orders": 13
       },
       "verdict": {
@@ -10156,43 +10156,43 @@
   "region_vertical_counts": {
     "马来西亚": {
       "kps": 237,
-      "cases": 2983
+      "cases": 2990
     },
     "沙特阿拉伯": {
       "kps": 485,
-      "cases": 6176
+      "cases": 6246
     },
     "瑞典": {
       "kps": 329,
-      "cases": 4268
+      "cases": 4299
     },
     "澳大利亚": {
       "kps": 612,
-      "cases": 8092
+      "cases": 8135
     },
     "中国": {
       "kps": 2264,
-      "cases": 29822
+      "cases": 30050
     },
     "美国": {
       "kps": 6946,
-      "cases": 91495
+      "cases": 92353
     },
     "法国": {
       "kps": 1441,
-      "cases": 18770
+      "cases": 18983
     },
     "德国": {
       "kps": 1807,
-      "cases": 23763
+      "cases": 23942
     },
     "印度尼西亚": {
       "kps": 370,
-      "cases": 4726
+      "cases": 4815
     },
     "埃及": {
       "kps": 146,
-      "cases": 1836
+      "cases": 1868
     },
     "利比亚": {
       "kps": 3,
@@ -10200,11 +10200,11 @@
     },
     "尼泊尔": {
       "kps": 36,
-      "cases": 447
+      "cases": 456
     },
     "埃塞俄比亚": {
       "kps": 35,
-      "cases": 440
+      "cases": 451
     },
     "苏丹": {
       "kps": 2,
@@ -10216,43 +10216,43 @@
     },
     "日本": {
       "kps": 2573,
-      "cases": 33721
+      "cases": 34045
     },
     "尼日利亚": {
       "kps": 109,
-      "cases": 1440
+      "cases": 1452
     },
     "英国": {
       "kps": 2611,
-      "cases": 34607
+      "cases": 34915
     },
     "俄罗斯": {
       "kps": 160,
-      "cases": 2054
+      "cases": 2067
     },
     "萨摩亚": {
       "kps": 21,
-      "cases": 237
+      "cases": 238
     },
     "新西兰": {
       "kps": 160,
-      "cases": 2017
+      "cases": 2046
     },
     "丹麦": {
       "kps": 159,
-      "cases": 1981
+      "cases": 1991
     },
     "巴拿马": {
       "kps": 13,
-      "cases": 159
+      "cases": 156
     },
     "波多黎各": {
       "kps": 5,
-      "cases": 54
+      "cases": 53
     },
     "哥伦比亚": {
       "kps": 89,
-      "cases": 1136
+      "cases": 1137
     },
     "奥斯曼帝国": {
       "kps": 1,
@@ -10260,7 +10260,7 @@
     },
     "瑞士": {
       "kps": 292,
-      "cases": 3788
+      "cases": 3796
     },
     "俄罗斯帝国": {
       "kps": 1,
@@ -10272,31 +10272,31 @@
     },
     "以色列": {
       "kps": 130,
-      "cases": 1647
+      "cases": 1650
     },
     "巴勒斯坦": {
       "kps": 15,
-      "cases": 165
+      "cases": 164
     },
     "韩国": {
       "kps": 967,
-      "cases": 12620
+      "cases": 12737
     },
     "南非": {
       "kps": 118,
-      "cases": 1533
+      "cases": 1538
     },
     "芬兰": {
       "kps": 104,
-      "cases": 1334
+      "cases": 1352
     },
     "挪威": {
       "kps": 150,
-      "cases": 1900
+      "cases": 1907
     },
     "葡萄牙": {
       "kps": 119,
-      "cases": 1490
+      "cases": 1492
     },
     "北爱尔兰": {
       "kps": 6,
@@ -10304,7 +10304,7 @@
     },
     "印度": {
       "kps": 756,
-      "cases": 9805
+      "cases": 9923
     },
     "巴基斯坦": {
       "kps": 64,
@@ -10312,31 +10312,31 @@
     },
     "墨西哥": {
       "kps": 401,
-      "cases": 5152
+      "cases": 5197
     },
     "约旦": {
       "kps": 37,
-      "cases": 444
+      "cases": 449
     },
     "黎巴嫩": {
       "kps": 32,
-      "cases": 370
+      "cases": 380
     },
     "叙利亚": {
       "kps": 23,
-      "cases": 267
+      "cases": 274
     },
     "伊拉克": {
       "kps": 28,
-      "cases": 335
+      "cases": 348
     },
     "孟加拉国": {
       "kps": 55,
-      "cases": 675
+      "cases": 674
     },
     "加拿大": {
       "kps": 376,
-      "cases": 4861
+      "cases": 4900
     },
     "格陵兰": {
       "kps": 6,
@@ -10348,59 +10348,59 @@
     },
     "土耳其": {
       "kps": 156,
-      "cases": 1987
+      "cases": 2003
     },
     "泰国": {
       "kps": 249,
-      "cases": 3239
+      "cases": 3247
     },
     "菲律宾": {
       "kps": 122,
-      "cases": 1609
+      "cases": 1623
     },
     "比利时": {
       "kps": 161,
-      "cases": 2012
+      "cases": 2036
     },
     "阿尔及利亚": {
       "kps": 23,
-      "cases": 255
+      "cases": 258
     },
     "科特迪瓦": {
       "kps": 23,
-      "cases": 291
+      "cases": 296
     },
     "伊朗": {
       "kps": 74,
-      "cases": 889
+      "cases": 903
     },
     "摩洛哥": {
       "kps": 85,
-      "cases": 1077
+      "cases": 1090
     },
     "东帝汶": {
       "kps": 2,
-      "cases": 20
+      "cases": 25
     },
     "意大利": {
       "kps": 531,
-      "cases": 6938
+      "cases": 6986
     },
     "西班牙": {
       "kps": 526,
-      "cases": 6760
+      "cases": 6825
     },
     "缅甸": {
       "kps": 22,
-      "cases": 266
+      "cases": 263
     },
     "古巴": {
       "kps": 21,
-      "cases": 254
+      "cases": 259
     },
     "保加利亚": {
       "kps": 20,
-      "cases": 230
+      "cases": 233
     },
     "塞拉利昂": {
       "kps": 2,
@@ -10408,27 +10408,27 @@
     },
     "新加坡": {
       "kps": 296,
-      "cases": 3951
+      "cases": 3967
     },
     "中国台湾": {
       "kps": 105,
-      "cases": 1349
+      "cases": 1367
     },
     "阿联酋": {
       "kps": 456,
-      "cases": 5905
+      "cases": 5965
     },
     "爱尔兰": {
       "kps": 150,
-      "cases": 1950
+      "cases": 1937
     },
     "肯尼亚": {
       "kps": 84,
-      "cases": 1106
+      "cases": 1127
     },
     "奥地利": {
       "kps": 128,
-      "cases": 1600
+      "cases": 1626
     },
     "波兰": {
       "kps": 127,
@@ -10436,7 +10436,7 @@
     },
     "荷兰": {
       "kps": 365,
-      "cases": 4689
+      "cases": 4735
     },
     "立陶宛": {
       "kps": 16,
@@ -10444,15 +10444,15 @@
     },
     "阿根廷": {
       "kps": 155,
-      "cases": 2060
+      "cases": 2052
     },
     "苏格兰": {
       "kps": 14,
-      "cases": 163
+      "cases": 164
     },
     "赞比亚": {
       "kps": 7,
-      "cases": 81
+      "cases": 83
     },
     "吉尔吉斯斯坦": {
       "kps": 13,
@@ -10460,7 +10460,7 @@
     },
     "斐济": {
       "kps": 15,
-      "cases": 181
+      "cases": 182
     },
     "乌克兰": {
       "kps": 53,
@@ -10484,7 +10484,7 @@
     },
     "卢森堡": {
       "kps": 15,
-      "cases": 190
+      "cases": 195
     },
     "佛得角": {
       "kps": 7,
@@ -10496,31 +10496,31 @@
     },
     "克罗地亚": {
       "kps": 21,
-      "cases": 262
+      "cases": 266
     },
     "塞内加尔": {
       "kps": 24,
-      "cases": 303
+      "cases": 302
     },
     "罗马尼亚": {
       "kps": 21,
-      "cases": 276
+      "cases": 275
     },
     "希腊": {
       "kps": 70,
-      "cases": 908
+      "cases": 911
     },
     "欧盟": {
       "kps": 910,
-      "cases": 12710
+      "cases": 12722
     },
     "文莱": {
       "kps": 7,
-      "cases": 86
+      "cases": 87
     },
     "科威特": {
       "kps": 38,
-      "cases": 485
+      "cases": 499
     },
     "阿曼": {
       "kps": 18,
@@ -10536,19 +10536,19 @@
     },
     "加纳": {
       "kps": 47,
-      "cases": 601
+      "cases": 599
     },
     "北美": {
       "kps": 3,
-      "cases": 35
+      "cases": 41
     },
     "巴西": {
       "kps": 474,
-      "cases": 6334
+      "cases": 6373
     },
     "贝宁": {
       "kps": 9,
-      "cases": 113
+      "cases": 112
     },
     "特立尼达和多巴哥": {
       "kps": 8,
@@ -10556,15 +10556,15 @@
     },
     "中国香港": {
       "kps": 104,
-      "cases": 1354
+      "cases": 1374
     },
     "英格兰": {
       "kps": 26,
-      "cases": 312
+      "cases": 318
     },
     "阿富汗": {
       "kps": 22,
-      "cases": 256
+      "cases": 254
     },
     "南斯拉夫": {
       "kps": 2,
@@ -10572,15 +10572,15 @@
     },
     "欧洲": {
       "kps": 331,
-      "cases": 4319
+      "cases": 4399
     },
     "卡塔尔": {
       "kps": 66,
-      "cases": 839
+      "cases": 834
     },
     "越南": {
       "kps": 173,
-      "cases": 2248
+      "cases": 2266
     },
     "百慕大": {
       "kps": 1,
@@ -10596,7 +10596,7 @@
     },
     "圣文森特和格林纳丁斯": {
       "kps": 1,
-      "cases": 15
+      "cases": 14
     },
     "也门": {
       "kps": 3,
@@ -10604,27 +10604,27 @@
     },
     "冰岛": {
       "kps": 33,
-      "cases": 415
+      "cases": 416
     },
     "索马里": {
       "kps": 14,
-      "cases": 158
+      "cases": 157
     },
     "乌干达": {
       "kps": 16,
-      "cases": 212
+      "cases": 213
     },
     "坦桑尼亚": {
       "kps": 21,
-      "cases": 263
+      "cases": 269
     },
     "巴拉圭": {
       "kps": 7,
-      "cases": 81
+      "cases": 80
     },
     "牙买加": {
       "kps": 17,
-      "cases": 204
+      "cases": 210
     },
     "尼加拉瓜": {
       "kps": 1,
@@ -10632,11 +10632,11 @@
     },
     "玻利维亚": {
       "kps": 9,
-      "cases": 106
+      "cases": 108
     },
     "柬埔寨": {
       "kps": 19,
-      "cases": 259
+      "cases": 258
     },
     "美属萨摩亚": {
       "kps": 1,
@@ -10648,23 +10648,23 @@
     },
     "捷克": {
       "kps": 60,
-      "cases": 758
+      "cases": 768
     },
     "智利": {
       "kps": 75,
-      "cases": 986
+      "cases": 985
     },
     "秘鲁": {
       "kps": 54,
-      "cases": 706
+      "cases": 708
     },
     "匈牙利": {
       "kps": 60,
-      "cases": 803
+      "cases": 806
     },
     "全球": {
       "kps": 706,
-      "cases": 9212
+      "cases": 9294
     },
     "危地马拉": {
       "kps": 12,
@@ -10700,23 +10700,23 @@
     },
     "津巴布韦": {
       "kps": 7,
-      "cases": 80
+      "cases": 82
     },
     "朝鲜": {
       "kps": 7,
-      "cases": 88
+      "cases": 86
     },
     "斯里兰卡": {
       "kps": 31,
-      "cases": 374
+      "cases": 375
     },
     "蒙古": {
       "kps": 14,
-      "cases": 157
+      "cases": 156
     },
     "中国澳门": {
       "kps": 4,
-      "cases": 46
+      "cases": 52
     },
     "加蓬": {
       "kps": 4,
@@ -10732,11 +10732,11 @@
     },
     "刚果（金）": {
       "kps": 12,
-      "cases": 140
+      "cases": 139
     },
     "爱沙尼亚": {
       "kps": 29,
-      "cases": 386
+      "cases": 384
     },
     "拉脱维亚": {
       "kps": 13,
@@ -10748,7 +10748,7 @@
     },
     "塞尔维亚": {
       "kps": 28,
-      "cases": 356
+      "cases": 361
     },
     "科索沃": {
       "kps": 3,
@@ -10760,11 +10760,11 @@
     },
     "塔吉克斯坦": {
       "kps": 12,
-      "cases": 135
+      "cases": 137
     },
     "巴林": {
       "kps": 21,
-      "cases": 248
+      "cases": 256
     },
     "魁北克": {
       "kps": 3,
@@ -10772,15 +10772,15 @@
     },
     "阿塞拜疆": {
       "kps": 25,
-      "cases": 298
+      "cases": 301
     },
     "亚美尼亚": {
       "kps": 6,
-      "cases": 65
+      "cases": 70
     },
     "哈萨克斯坦": {
       "kps": 44,
-      "cases": 584
+      "cases": 583
     },
     "博茨瓦纳": {
       "kps": 6,
@@ -10788,7 +10788,7 @@
     },
     "委内瑞拉": {
       "kps": 11,
-      "cases": 121
+      "cases": 123
     },
     "泽西岛": {
       "kps": 2,
@@ -10800,7 +10800,7 @@
     },
     "莫桑比克": {
       "kps": 4,
-      "cases": 47
+      "cases": 52
     },
     "所罗门群岛": {
       "kps": 4,
@@ -10812,7 +10812,7 @@
     },
     "中东": {
       "kps": 32,
-      "cases": 404
+      "cases": 405
     },
     "安道尔": {
       "kps": 1,
@@ -10820,7 +10820,7 @@
     },
     "威尔士": {
       "kps": 11,
-      "cases": 131
+      "cases": 136
     },
     "几内亚比绍": {
       "kps": 1,
@@ -10844,7 +10844,7 @@
     },
     "乌兹别克斯坦": {
       "kps": 32,
-      "cases": 427
+      "cases": 430
     },
     "东南亚": {
       "kps": 10,
@@ -10864,7 +10864,7 @@
     },
     "不丹": {
       "kps": 7,
-      "cases": 81
+      "cases": 79
     },
     "几内亚": {
       "kps": 2,
@@ -10884,7 +10884,7 @@
     },
     "突尼斯": {
       "kps": 14,
-      "cases": 161
+      "cases": 163
     },
     "汤加": {
       "kps": 9,
@@ -10900,7 +10900,7 @@
     },
     "波黑": {
       "kps": 7,
-      "cases": 74
+      "cases": 79
     },
     "摩尔多瓦": {
       "kps": 1,
@@ -10984,7 +10984,7 @@
     },
     "哥斯达黎加": {
       "kps": 12,
-      "cases": 149
+      "cases": 155
     },
     "多米尼加": {
       "kps": 5,
@@ -10992,11 +10992,11 @@
     },
     "北马其顿": {
       "kps": 5,
-      "cases": 59
+      "cases": 58
     },
     "乌拉圭": {
       "kps": 21,
-      "cases": 269
+      "cases": 275
     },
     "巴哈马": {
       "kps": 1,
@@ -11004,7 +11004,7 @@
     },
     "黑山": {
       "kps": 1,
-      "cases": 10
+      "cases": 9
     },
     "塞舌尔": {
       "kps": 1,
@@ -11012,11 +11012,11 @@
     },
     "非洲": {
       "kps": 8,
-      "cases": 98
+      "cases": 97
     },
     "北欧": {
       "kps": 7,
-      "cases": 93
+      "cases": 92
     },
     "斯洛伐克": {
       "kps": 13,
@@ -11024,7 +11024,7 @@
     },
     "东亚文化圈": {
       "kps": 6,
-      "cases": 67
+      "cases": 76
     },
     "帕劳": {
       "kps": 3,
@@ -13405,19 +13405,19 @@
       "primary_url": "https://bofip.impots.gouv.fr/bofip/13831-PGP.html/ACTU-2023-00033",
       "cases": [
         {
-          "case_id": "case_ef4fca4b9bf05f56",
+          "case_id": "case_287f2768b50ed8d6",
           "kp_id": "reczz28kfRzRHym2",
           "polarity": "negative",
           "case_category": "负向-法律判例",
-          "case_title": "美国La Tolteca餐厅因强制员工上缴小费被判赔偿",
-          "brand_or_entity": "La Tolteca Authentic Mexican Restaurant及宾夕法尼亚中区联邦地区法院",
+          "case_title": "美国三家墨西哥餐厅强制员工向经理分配小费被判赔偿",
+          "brand_or_entity": "Barrio Tacos与密歇根西区联邦地区法院",
           "event_year": "2024",
           "source_market": "美国",
           "target_market": "美国",
-          "what_happened": "美国宾夕法尼亚州La Tolteca餐厅要求服务员和调酒师在每班结束时，按照销售总额的一定比例向餐厅上缴小费，未通过合规的小费池进行分配。美国劳工部调查后提起诉讼，联邦法院认可相关违法认定并作出同意判决。",
-          "business_impact": "餐厅及经营者须为51名员工支付合计130万美元的欠薪、被扣留小费及法定赔偿金。",
-          "localization_lesson": "配置小费池时逐项核验参与人员资格、分配依据及资金去向，禁止经营者违规截留员工小费。",
-          "source_url": "https://www.dol.gov/index.php/newsroom/releases/whd/whd20240822",
+          "what_happened": "密歇根州三家Barrio Tacos餐厅在采用小费抵扣工资制度的同时，要求员工每班结束后将部分现金和信用卡小费交给经理。美国劳工部提起诉讼后，密歇根西区联邦地区法院作出简易判决，认定小费池安排违法。",
+          "business_impact": "法院判令雇主向177名员工支付411663美元欠薪及等额法定赔偿，合计823326美元。",
+          "localization_lesson": "美国餐饮薪资系统应校验小费池成员资格，禁止经理参与员工小费分配，并单独核算工资抵扣。",
+          "source_url": "https://www.dol.gov/newsroom/releases/sol/sol20241220?lang=fil",
           "source_domain": "www.dol.gov",
           "source_lang": "英语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
@@ -13459,6 +13459,24 @@
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
+          "case_id": "case_ef4fca4b9bf05f56",
+          "kp_id": "reczz28kfRzRHym2",
+          "polarity": "negative",
+          "case_category": "负向-法律判例",
+          "case_title": "美国La Tolteca餐厅因强制员工上缴小费被判赔偿",
+          "brand_or_entity": "La Tolteca Authentic Mexican Restaurant及宾夕法尼亚中区联邦地区法院",
+          "event_year": "2024",
+          "source_market": "美国",
+          "target_market": "美国",
+          "what_happened": "美国宾夕法尼亚州La Tolteca餐厅要求服务员和调酒师在每班结束时，按照销售总额的一定比例向餐厅上缴小费，未通过合规的小费池进行分配。美国劳工部调查后提起诉讼，联邦法院认可相关违法认定并作出同意判决。",
+          "business_impact": "餐厅及经营者须为51名员工支付合计130万美元的欠薪、被扣留小费及法定赔偿金。",
+          "localization_lesson": "配置小费池时逐项核验参与人员资格、分配依据及资金去向，禁止经营者违规截留员工小费。",
+          "source_url": "https://www.dol.gov/index.php/newsroom/releases/whd/whd20240822",
+          "source_domain": "www.dol.gov",
+          "source_lang": "英语",
+          "evidence_tier": "T1 一手法规/判例/官方公告"
+        },
+        {
           "case_id": "case_2e1360e9dd37575f",
           "kp_id": "reczz28kfRzRHym2",
           "polarity": "positive",
@@ -13477,39 +13495,21 @@
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
-          "case_id": "case_28971ae74c921280",
+          "case_id": "case_2d6a2aa2cb46b84e",
           "kp_id": "reczz28kfRzRHym2",
           "polarity": "positive",
           "case_category": "正向-产品成功",
-          "case_title": "法国sunday将自愿小费融入餐厅扫码结账",
-          "brand_or_entity": "sunday",
-          "event_year": "2024",
+          "case_title": "法国星级餐厅采用Tipsi管理电子小费",
+          "brand_or_entity": "Tipsi与La Mare aux Oiseaux",
+          "event_year": "",
           "source_market": "法国",
           "target_market": "法国",
-          "what_happened": "法国餐饮支付企业sunday将扫码结账和自愿支付小费整合进数字支付流程，使缺少现金的消费者仍可向服务人员表达感谢。其2024年公布的法国餐饮支付研究进一步统计了不同地区顾客留下小费的频率与金额。",
-          "business_impact": "研究样本中19%的餐桌留下小费，平均小费金额达到对应账单金额的5.7%。",
-          "localization_lesson": "法国数字结账应保留清晰的零小费选项，并根据当地实际支付分布设计建议金额。",
-          "source_url": "https://www.bfmtv.com/economie/consommation/sud-occitanie-ile-de-france-quelle-est-la-region-la-plus-genereuse-en-pourboires_AV-202404110409.html",
-          "source_domain": "www.bfmtv.com",
+          "what_happened": "法国圣若阿尚的星级餐厅La Mare aux Oiseaux采用Tipsi电子小费方案。该产品支持通过支付终端收取银行卡及手机支付的小费，并允许商户设置分配规则和发放周期。餐厅副经理Félix公开介绍了员工收入变化。",
+          "business_impact": "据餐厅副经理在供应商官网提供的证言，员工每月额外获得150至200欧元，具体上线年份未披露。",
+          "localization_lesson": "法国支付终端应提供独立的小费收取、员工分配和周期结算功能，并允许商户核对实际到账情况。",
+          "source_url": "https://tipsi.io/",
+          "source_domain": "tipsi.io",
           "source_lang": "法语",
-          "evidence_tier": "T2 权威媒体/具名词条学术"
-        },
-        {
-          "case_id": "case_e1ab357b81acc631",
-          "kp_id": "reczz28kfRzRHym2",
-          "polarity": "negative",
-          "case_category": "负向-法律判例",
-          "case_title": "纽约新银宫餐厅强制服务员与管理层分享小费被判承担责任",
-          "brand_or_entity": "New Silver Palace Restaurant及纽约南区联邦地区法院",
-          "event_year": "2002",
-          "source_market": "美国",
-          "target_market": "美国",
-          "what_happened": "纽约新银宫餐厅要求服务员将部分小费分给拥有企业权益或实际管理权限的人员。服务员提起诉讼，联邦地区法院审查人员持股关系、招聘解雇权限及小费分配制度后，就相关违法责任作出支持员工的简易判决。",
-          "business_impact": "餐厅被判承担违法分配小费的责任，员工获得追偿依据，具体损害赔偿留待后续程序确定。",
-          "localization_lesson": "美国餐饮小费池应校验参与者实际管理权限和所有权关系，防止管理人员通过岗位名称规避限制。",
-          "source_url": "https://law.justia.com/cases/federal/district-courts/FSupp2/246/220/2435328/",
-          "source_domain": "law.justia.com",
-          "source_lang": "英语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         }
       ],
@@ -14376,22 +14376,22 @@
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
-          "case_id": "case_77898d7780755dca",
+          "case_id": "case_ccd9f028ce9b9ecc",
           "kp_id": "reczz28kfZOdG7mO",
           "polarity": "positive",
           "case_category": "正向-营销成功",
-          "case_title": "Slack以公平计费退还闲置席位费驱动PLG增长",
-          "brand_or_entity": "Slack",
-          "event_year": "2014",
-          "source_market": "美国",
-          "target_market": "美国、全球",
-          "what_happened": "针对传统企业软件按邀请人数锁定全年费用且不退不换的痛点，Slack在自助付费方案中推行公平计费政策。系统自动监测工作区内长期未活跃的成员席位，并按未使用天数自动将余额按比例退还至企业账户。",
-          "business_impact": "彻底打消欧美中小企业购买席位的闲置顾虑，将透明账单转化为强有力的口碑传播卖点，助推产品驱动增长与续约率提升。",
-          "localization_lesson": "在付费决策透明度要求高的欧美SaaS市场，主动把计费公平写进产品机制比靠合同锁死用户更具长期复利。",
-          "source_url": "https://www.businessinsider.com/slack-fair-billing-policy-2015-7",
-          "source_domain": "www.businessinsider.com",
+          "case_title": "PlayStation节日家庭推广纳入儿童商店消费限额",
+          "brand_or_entity": "Sony Interactive Entertainment",
+          "event_year": "2026",
+          "source_market": "日本",
+          "target_market": "美国",
+          "what_happened": "索尼互动娱乐在美国节日消费季前推出30秒数字宣传片，推广免费的PlayStation家庭管理应用。配套官方宣传明确介绍家长可设置儿童商店月度消费限额，并通过手机管理游戏时间与内容访问权限。",
+          "business_impact": "家庭管理功能进入节日数字广告及官方产品传播，形成面向家长的具体消费保障卖点，未披露转化数据。",
+          "localization_lesson": "面向家庭推广游戏主机时，展示家长可实际设置的消费限额，避免将游戏时长审批误述为逐笔支付审批。",
+          "source_url": "https://sonyinteractive.com/en/news/blog/playstation-family-app-holiday-video/",
+          "source_domain": "sonyinteractive.com",
           "source_lang": "英语",
-          "evidence_tier": "T2 权威媒体/具名词条学术"
+          "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
           "case_id": "case_faae76202d9ed75e",
@@ -14412,6 +14412,24 @@
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
+          "case_id": "case_d51fd92224d178da",
+          "kp_id": "reczz28kfZOdG7mO",
+          "polarity": "negative",
+          "case_category": "负向-商业受挫",
+          "case_title": "Roblox七岁儿童消费897美元后平台全额退款",
+          "brand_or_entity": "Roblox Corporation",
+          "event_year": "2023",
+          "source_market": "美国",
+          "target_market": "美国",
+          "what_happened": "美国亚利桑那州一名母亲收到信用卡公司异常交易提醒，发现七岁孩子在Roblox进行了合计897美元的应用内消费。她最初申请退款仅获得10美元，地方电视台数月后跟进，确认Roblox最终退还全部款项。",
+          "business_impact": "Roblox最终承担该笔897美元消费的全额退款，相关儿童误购纠纷受到地方媒体持续报道。",
+          "localization_lesson": "针对儿童短时间连续购买设置累计金额预警和暂停机制，并让家长能够按交易批次提交误购退款。",
+          "source_url": "https://www.kold.com/2023/03/22/kids-are-making-more-in-app-purchases/?outputType=amp",
+          "source_domain": "www.kold.com",
+          "source_lang": "英语",
+          "evidence_tier": "T2 权威媒体/具名词条学术"
+        },
+        {
           "case_id": "case_1157f40cbb644724",
           "kp_id": "reczz28kfZOdG7mO",
           "polarity": "negative",
@@ -14426,24 +14444,6 @@
           "localization_lesson": "用零确认摩擦追求内购转化在欧美消费监管眼中属于非法暗黑诱导，不可逆扣款前必须设置显性意图校验。",
           "source_url": "https://www.ftc.gov/business-guidance/blog/2022/12/245-million-ftc-settlement-alleges-fortnite-owner-epic-games-used-digital-dark-patterns-charge",
           "source_domain": "www.ftc.gov",
-          "source_lang": "英语",
-          "evidence_tier": "T1 一手法规/判例/官方公告"
-        },
-        {
-          "case_id": "case_7b0c501d1577b405",
-          "kp_id": "reczz28kfZOdG7mO",
-          "polarity": "positive",
-          "case_category": "正向-产品成功",
-          "case_title": "苹果应用内购采用侧边键双击配合面容识别实现安全防误触确认",
-          "brand_or_entity": "苹果（Apple）",
-          "event_year": "2024",
-          "source_market": "美国",
-          "target_market": "全球",
-          "what_happened": "为杜绝单纯注视屏幕或单次误触引发无意识消费，苹果在系统级应用内购弹窗中强制要求用户先物理双击机身侧边按钮，随后再完成生物特征核验并辅以触觉震动与绿勾回执确认，从源头杜绝误扣。",
-          "business_impact": "在免去繁琐密码输入的同时几乎消除误触扣款投诉，成为全球移动支付兼顾效率与合规验证的标杆范式。",
-          "localization_lesson": "高风险资金交易需要适度引入刻意物理确认动作，既能满足欧美消费者保护要求又能稳固用户信任。",
-          "source_url": "https://www.apple.com/business-docs/FaceID_Security_Guide.pdf",
-          "source_domain": "www.apple.com",
           "source_lang": "英语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         }
@@ -15111,6 +15111,24 @@
       "primary_url": "https://www.taxi-heute.de/en/news/chinese-electric-cars-under-scrutiny-nio-es8-case-reveals-lot-about-data-data-privacy-and-connected-vehicles-32133.html",
       "cases": [
         {
+          "case_id": "case_2cc871958dbdc003",
+          "kp_id": "reczz28kfZbBkiiI",
+          "polarity": "negative",
+          "case_category": "负向-法律判例",
+          "case_title": "特斯拉德国哨兵模式宣传遭诉后作出停止承诺",
+          "brand_or_entity": "Tesla／德国消费者组织联合会",
+          "event_year": "2023",
+          "source_market": "美国",
+          "target_market": "德国",
+          "what_happened": "德国消费者组织联合会起诉特斯拉，认为其宣传哨兵模式时未充分提示摄录不知情第三方可能带来的隐私违法及罚款风险。柏林地方法院开庭后，特斯拉提交停止相关宣传的承诺，该项争议随之结束。",
+          "business_impact": "特斯拉不得继续以原方式无条件宣传哨兵模式，该事项以停止承诺解决，未披露企业罚款。",
+          "localization_lesson": "上线停车监控前审查公共空间摄录条件，在广告、购买页和启用界面同步提示使用风险。",
+          "source_url": "https://www.vzbv.de/urteile/tesla-darf-nicht-uneingeschraenkt-fuer-den-waechter-modus-werben",
+          "source_domain": "www.vzbv.de",
+          "source_lang": "德语",
+          "evidence_tier": "T1 一手法规/判例/官方公告"
+        },
+        {
           "case_id": "case_98d1ed857b35da9f",
           "kp_id": "reczz28kfZbBkiiI",
           "polarity": "positive",
@@ -15129,22 +15147,22 @@
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
-          "case_id": "case_ba29c3512b3fd9cf",
+          "case_id": "case_94ed5b96f41cb41e",
           "kp_id": "reczz28kfZbBkiiI",
           "polarity": "positive",
           "case_category": "正向-营销成功",
-          "case_title": "Home Assistant主打本地语音控制的智能硬件发布23分钟售罄",
-          "brand_or_entity": "Home Assistant／Nabu Casa",
-          "event_year": "2024",
-          "source_market": "美国",
-          "target_market": "欧洲及全球智能家居市场",
-          "what_happened": "Home Assistant于2024年12月发布Voice Preview Edition语音助手硬件，面向希望自主控制智能家居和语音数据的消费者。团队随后公布首发售罄情况，并继续推进可由家庭本地设备运行的离线语音控制方案。",
-          "business_impact": "官方披露首批产品在发布活动开始23分钟后售罄，团队随后持续协调各经销商补充库存。",
-          "localization_lesson": "将本地处理和断网可用性转化为可现场演示的卖点，通过首发转化、库存周转和退货率验证需求。",
-          "source_url": "https://www.home-assistant.io/blog/2025/02/13/voice-chapter-9-speech-to-phrase/",
-          "source_domain": "www.home-assistant.io",
-          "source_lang": "英语",
-          "evidence_tier": "T1 一手法规/判例/官方公告"
+          "case_title": "比亚迪以车内摄像头物理滑盖展示隐私保护",
+          "brand_or_entity": "比亚迪",
+          "event_year": "2023",
+          "source_market": "中国",
+          "target_market": "中国",
+          "what_happened": "人民政协网报道比亚迪在国内配备车内摄像头的车型上提供物理滑盖，并展示海豹等车型的摄像头盖板。报道将可直接观察和操作的硬件遮蔽作为用户信息安全措施，记载了车主及业界的正面评价。",
+          "business_impact": "摄像头物理遮蔽成为获得正面媒体报道的产品卖点，报道未披露销量或转化率变化。",
+          "localization_lesson": "推广智能座舱时现场演示摄像头遮蔽与权限控制，让消费者能够直接验证隐私承诺。",
+          "source_url": "https://www.rmzxw.com.cn/c/2023-10-18/3427301.shtml?n2m=1",
+          "source_domain": "www.rmzxw.com.cn",
+          "source_lang": "中文",
+          "evidence_tier": "T2 权威媒体/具名词条学术"
         },
         {
           "case_id": "case_d21696108cd3c77e",
@@ -15198,24 +15216,6 @@
           "source_url": "https://www.volkswagen-newsroom.com/en/press-releases/chatgpt-is-now-available-in-many-volkswagen-models-18459",
           "source_domain": "www.volkswagen-newsroom.com",
           "source_lang": "英语",
-          "evidence_tier": "T1 一手法规/判例/官方公告"
-        },
-        {
-          "case_id": "case_ab2eb2a3abf74012",
-          "kp_id": "reczz28kfZbBkiiI",
-          "polarity": "positive",
-          "case_category": "正向-产品成功",
-          "case_title": "苹果在德国市场提供Siri设备端语音处理和离线指令",
-          "brand_or_entity": "Apple",
-          "event_year": "2021",
-          "source_market": "美国",
-          "target_market": "德国",
-          "what_happened": "苹果通过iOS 15在支持的设备和语言环境中引入Siri设备端语音处理，使请求音频默认留在本机，并允许用户在没有互联网连接时执行部分操作。德国官方更新说明列出了本地语音处理与离线请求能力。",
-          "business_impact": "兼容设备获得无需持续联网的语音交互能力，减少部分日常指令对云端处理服务的依赖。",
-          "localization_lesson": "为当地语言建立离线高频指令集，分别验证语音识别、指令执行及音频是否离开设备。",
-          "source_url": "https://support.apple.com/de-de/108051",
-          "source_domain": "support.apple.com",
-          "source_lang": "德语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         }
       ],
@@ -16291,20 +16291,20 @@
           "evidence_tier": "T2 权威媒体/具名词条学术"
         },
         {
-          "case_id": "case_7cf37ea47a8d1c1a",
+          "case_id": "case_5aad2b03499673ad",
           "kp_id": "reczz28mEV9qKzQA",
           "polarity": "negative",
           "case_category": "负向-法律判例",
-          "case_title": "Nexon因暗调《冒险岛》付费道具概率遭韩国反垄断机构重罚116亿韩元",
-          "brand_or_entity": "Nexon Korea、韩国公平交易委员会（KFTC）",
+          "case_title": "育碧因官网商城嵌入Meta追踪像素传输玩家购片记录在美遭隐私集体诉讼",
+          "brand_or_entity": "Ubisoft",
           "event_year": "2024",
-          "source_market": "韩国",
-          "target_market": "韩国",
-          "what_happened": "韩国公平交易委员会KFTC查明，游戏大厂Nexon在长达十年间未经告知玩家，多次暗中下调《冒险岛》等网游付费抽奖道具魔方的高阶属性抽取概率，甚至将部分组合概率调降至零，构成严重的电子商务虚假误导行为。",
-          "business_impact": "KFTC开出创韩国电商法纪录的116.4亿韩元（约883万美元）天价罚单，引发核心氪金玩家维权并拖入长期行政诉讼。",
-          "localization_lesson": "进入日韩等概率披露强监管市场，随机抽卡与养成数值的任何后台热修都必须同步精准公示，黑箱调参将招致毁灭性罚单。",
-          "source_url": "https://www.animenewsnetwork.com/news/2024-01-05/korean-ftc-fines-nexon-usd8.8-million-for-allegedly-manipulating-draw-odds-in-maplestory-game/.206181",
-          "source_domain": "www.animenewsnetwork.com",
+          "source_market": "法国",
+          "target_market": "美国",
+          "what_happened": "育碧官方美国线上商城因嵌入Meta Pixel数据追踪代码，在未取得用户明确书面同意的情况下，将购买包含过场动画与视频内容游戏产品的消费者个人身份信息及购买记录回传给Meta，被美国玩家依据《视频隐私保护法》VPPA告上联邦法院。",
+          "business_impact": "面临潜在高额法定集体赔偿与强制改造商城追踪代码的合规成本，游戏电商精细化投放链路被迫受限。",
+          "localization_lesson": "游戏与文娱官网在美投放广告归因像素时，易意外触发《视频隐私保护法》红线，买量追踪组件上线前须完成跨法域隐私审查。",
+          "source_url": "https://www.gamedeveloper.com/business/new-lawsuit-alleges-ubisoft-shared-user-data-with-meta",
+          "source_domain": "www.gamedeveloper.com",
           "source_lang": "英语",
           "evidence_tier": "T2 权威媒体/具名词条学术"
         }
@@ -16537,21 +16537,39 @@
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
-          "case_id": "case_30f827f617a0560f",
+          "case_id": "case_3ed8579977424901",
           "kp_id": "reczz28mUqwKzOBN",
           "polarity": "positive",
           "case_category": "正向-营销成功",
-          "case_title": "Carrefour通过尾货公益捐赠网络与店内二手循环专区全面落地AGEC禁毁法",
-          "brand_or_entity": "Carrefour",
-          "event_year": "2022-2024",
-          "source_market": "法国本土",
+          "case_title": "Monceau Fleurs以低价鲜花惊喜袋消化门店尾货",
+          "brand_or_entity": "Monceau Fleurs、Emova Group",
+          "event_year": "2021",
+          "source_market": "法国",
           "target_market": "法国",
-          "what_happened": "法国零售巨头Carrefour为满足AGEC法全面禁止销毁未售非食品库存的要求，联动公益慈善组织与升级再造网络消化尾货，并在大型超市内开辟二手影音图书专柜、散装无塑区及旧电子纺织品回收箱。",
-          "business_impact": "在实现全品类滞销非食品零销毁合规的同时，借助绿色循环专区有效提升了到店客流与年轻客群好感度。",
-          "localization_lesson": "大型综合商超在法国开展逆向物流与尾货合规管理，可将公益捐赠与店内二手专区打通形成品牌资产。",
-          "source_url": "https://www.circul-r.com/en/articles/loi-agec-obligations-entreprises",
-          "source_domain": "www.circul-r.com",
-          "source_lang": "英语",
+          "what_happened": "法国花店连锁Monceau Fleurs于2021年5月启动反浪费平台合作，将门店未售鲜花、植物及组合商品通过折价惊喜袋向消费者销售，部分花束售价低于10欧元。",
+          "business_impact": "Emova集团可持续发展报告披露，该合作已累计消化3.5万个鲜花商品袋。",
+          "localization_lesson": "对保质期短的非食品库存，可设置门店限时折价组合并统计实际售出数量。",
+          "source_url": "https://www.emova-group.com/_files/ugd/975eab_e287cd679d15427ba27d4366e87b9628.pdf#page=39",
+          "source_domain": "www.emova-group.com",
+          "source_lang": "法语",
+          "evidence_tier": "T1 一手法规/判例/官方公告"
+        },
+        {
+          "case_id": "case_08b6eef8f76a112a",
+          "kp_id": "reczz28mUqwKzOBN",
+          "polarity": "negative",
+          "case_category": "负向-公关灾难",
+          "case_title": "Go Sport划破运动鞋后丢弃引发消费者质疑",
+          "brand_or_entity": "Go Sport",
+          "event_year": "2019",
+          "source_market": "法国",
+          "target_market": "法国",
+          "what_happened": "法国消费者在社交平台发布门店外被刀具划破并丢弃的运动鞋照片。Go Sport解释称相关商品存在损坏或缺失配对等问题，划破处理用于防止问题商品重新流通，并表示正在重新考虑这种做法。",
+          "business_impact": "企业接受媒体采访解释库存处置流程，承认划破商品引发反感并启动内部重新评估。",
+          "localization_lesson": "将安全缺陷、缺件商品和正常尾货分别管理，采用可追溯的专业回收与处置流程。",
+          "source_url": "https://www.bfmtv.com/economie/consommation/baskets-jetees-a-la-poubelle-go-sport-repond-point-par-point_AN-201909190071.html",
+          "source_domain": "www.bfmtv.com",
+          "source_lang": "法语",
           "evidence_tier": "T2 权威媒体/具名词条学术"
         },
         {
@@ -16573,40 +16591,22 @@
           "evidence_tier": "T2 权威媒体/具名词条学术"
         },
         {
-          "case_id": "case_e2950ec17f3809d6",
+          "case_id": "case_13f207c8e549c75b",
           "kp_id": "reczz28mUqwKzOBN",
           "polarity": "positive",
           "case_category": "正向-产品成功",
-          "case_title": "迪卡侬将退货及折损商品纳入二次销售体系",
-          "brand_or_entity": "DECATHLON",
-          "event_year": "2025",
+          "case_title": "Atlantic通过库存捐赠渠道消化1.4万件供暖产品",
+          "brand_or_entity": "Groupe Atlantic",
+          "event_year": "2024",
           "source_market": "法国",
-          "target_market": "法国及全球市场",
-          "what_happened": "迪卡侬自2018年起在门店销售来自租赁退回及折价处理的二次流通商品，随后扩大数字化销售渠道。自2024年起，首次订阅租赁结束后的部分商品还可重新出租，进一步延长商品使用周期。",
-          "business_impact": "2025年全球二次流通商品销量达到1579575件，高于2024年的1351717件。",
-          "localization_lesson": "为退货商品建立检测、重新出租与二次销售标准，让仓储系统能够依据商品状态自动分配处理渠道。",
-          "source_url": "https://engagements.decathlon.fr/circulariser-evoluer-vers-une-economie-circulaire",
-          "source_domain": "engagements.decathlon.fr",
+          "target_market": "法国",
+          "what_happened": "法国热舒适设备制造商Atlantic于2024年通过企业库存捐赠服务商Done，将积压的供暖类产品匹配给法国境内七家公益组织，在冬季开展配送，同时满足AGEC法对未售商品处置的要求。",
+          "business_impact": "企业通过该项目消化1.4万件供暖类产品，为工业库存建立了可实际执行的分流渠道。",
+          "localization_lesson": "耐用品制造商应提前匹配具备接收、储存和分发能力的当地组织，保留交接凭证。",
+          "source_url": "https://www.done.fr/cas-client/produits-thermiques-atlantic",
+          "source_domain": "www.done.fr",
           "source_lang": "法语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
-        },
-        {
-          "case_id": "case_4342fa0e5a246299",
-          "kp_id": "reczz28mUqwKzOBN",
-          "polarity": "positive",
-          "case_category": "正向-营销成功",
-          "case_title": "Kiabi在大卖场门店内置二手服饰专区并优化产销预测以化解AGEC纺织尾货压力",
-          "brand_or_entity": "Kiabi",
-          "event_year": "2022-2024",
-          "source_market": "法国本土",
-          "target_market": "法国",
-          "what_happened": "法国大众服饰零售商Kiabi应对AGEC法纺织品禁毁规定及生产者延伸责任要求，在旗下毗邻大卖场的门店直接嵌入二手服饰买卖专柜，并升级需求预测模型以源头压缩过剩库存，同步对接纺织品回收基金。",
-          "business_impact": "二手寄售专柜为门店带来高频复购客流，库存预测优化明显压低了滞销尾货占比与环保处理支出。",
-          "localization_lesson": "快时尚品牌在法国不仅要解决后端退货捐赠，更需把店内二手交易与前端精准排产纳入日常运营。",
-          "source_url": "https://www.usetappr.com/regulation/loi-agec/",
-          "source_domain": "www.usetappr.com",
-          "source_lang": "英语",
-          "evidence_tier": "T2 权威媒体/具名词条学术"
         }
       ],
       "rules": [
@@ -18962,160 +18962,6 @@
       ]
     },
     {
-      "kp_id": "reczz28pmPLSN8CK",
-      "summary": "服装电商历来把滞销率与退货弃置规模视为核心商业机密，但欧盟2026年第2号实施条例要求大型企业自2027年3月起，必须在官网按海关税则编码公开弃置未售品的件数、重量、具体原因及去向，过度生产与选品失误将直接暴露给竞争对手。",
-      "tier": "S 标杆必知",
-      "impact_score": 91,
-      "theme": "G 商务与职场",
-      "regions": [
-        "欧盟"
-      ],
-      "biz_scenes": [
-        "电商与零售",
-        "品牌与公关"
-      ],
-      "mechanisms": [
-        "明文法规 vs 日常惯例"
-      ],
-      "source_lang": "英语",
-      "evidence_tier": "T2 权威媒体/具名词条学术",
-      "primary_url": "https://zeelandiaconsulting.com/en/regulations/laws/espr-unsold-products-disclosure-format/",
-      "cases": [
-        {
-          "case_id": "case_6f1aac890d81a243",
-          "kp_id": "reczz28pmPLSN8CK",
-          "polarity": "negative",
-          "case_category": "负向-法律判例",
-          "case_title": "希音因服装环保宣传误导消费者在意大利被罚100万欧元",
-          "brand_or_entity": "SHEIN / Infinite Styles Services Co. Ltd",
-          "event_year": "2025",
-          "source_market": "中国",
-          "target_market": "意大利",
-          "what_happened": "意大利竞争管理机构调查希音欧洲网站上的循环经济、环保纤维及减排宣传，发现部分系列未清楚说明产品全生命周期的实际环境收益及覆盖范围，部分减排目标表述也与企业实际排放增长情况存在矛盾。",
-          "business_impact": "意大利竞争管理机构对负责希音欧洲交易网站运营的公司处以100万欧元罚款。",
-          "localization_lesson": "欧洲站环保宣传上线前应核对材料占比、系列覆盖率、实际排放及库存处置数据，保留可追溯证明。",
-          "source_url": "https://en.agcm.it/en/media/detail?id=a707991a-960e-447b-8ac3-38b291d76c79",
-          "source_domain": "en.agcm.it",
-          "source_lang": "英语",
-          "evidence_tier": "T1 一手法规/判例/官方公告"
-        },
-        {
-          "case_id": "case_fe3130145f28dfd6",
-          "kp_id": "reczz28pmPLSN8CK",
-          "polarity": "positive",
-          "case_category": "正向-产品成功",
-          "case_title": "Vinted扩大欧洲二手交易市场并实现净利润增长330%",
-          "brand_or_entity": "Vinted Group",
-          "event_year": "2024",
-          "source_market": "立陶宛",
-          "target_market": "克罗地亚, 希腊, 爱尔兰",
-          "what_happened": "欧洲二手交易平台Vinted在深化现有市场渗透的同时进入克罗地亚、希腊和爱尔兰，并持续投资物流及支付业务。平台通过消费者之间的商品转售延长服装使用周期，为闲置商品建立跨市场流通渠道。",
-          "business_impact": "2024年集团营收达到8.134亿欧元，同比增长36%，净利润达到7670万欧元，同比增长330%。",
-          "localization_lesson": "将可再次销售的服饰接入当地二手交易渠道，并按市场核算物流、支付及转售后的净回收价值。",
-          "source_url": "https://company.vinted.com/newsroom/Vinted-delivers-strong-profitable-growth-while-investing",
-          "source_domain": "company.vinted.com",
-          "source_lang": "英语",
-          "evidence_tier": "T1 一手法规/判例/官方公告"
-        },
-        {
-          "case_id": "case_bd98e1c5ad8f1f24",
-          "kp_id": "reczz28pmPLSN8CK",
-          "polarity": "positive",
-          "case_category": "正向-营销成功",
-          "case_title": "迪卡侬Second Life翻新质保再售打开家庭环保消费",
-          "brand_or_entity": "迪卡侬 (Decathlon)",
-          "event_year": "2024",
-          "source_market": "欧盟",
-          "target_market": "欧盟",
-          "what_happened": "法国运动零售巨头迪卡侬在欧洲推广Second Life计划，门店向顾客回购二手运动装备、自行车及户外服饰并兑换礼品卡，由自有技师检测翻新且附带官方质保后重新上架销售，打消消费者对二手商品的质量顾虑。",
-          "business_impact": "精准吸引通胀周期下注重性价比的欧洲家庭客群，成功将售后退换与旧货转为新增长极。",
-          "localization_lesson": "欧洲消费者对官方质保翻新品接受度高，礼品卡回购机制可高效打通逆向流通。",
-          "source_url": "https://www.columbiathreadneedle.com/de/at/institutional/insights/second-hand-clothing-to-overtake-fast-fashion/",
-          "source_domain": "www.columbiathreadneedle.com",
-          "source_lang": "英语",
-          "evidence_tier": "T2 权威媒体/具名词条学术"
-        },
-        {
-          "case_id": "case_65262c869d477473",
-          "kp_id": "reczz28pmPLSN8CK",
-          "polarity": "negative",
-          "case_category": "负向-公关灾难",
-          "case_title": "亚马逊英国仓被曝每周定量销毁13万件退货新品",
-          "brand_or_entity": "亚马逊 (Amazon)",
-          "event_year": "2021",
-          "source_market": "英国",
-          "target_market": "欧盟",
-          "what_happened": "2021年英国独立电视台卧底暗访亚马逊苏格兰邓弗姆林仓库，举报人披露仓库为员工设定了每周销毁约13万件商品的指标，涵盖全新服饰、智能电视、电脑与书籍，原因仅是退货或滞销品的仓储费用高于直接报废成本。",
-          "business_impact": "引发英国及欧盟政界与公众猛烈抨击，直接催生多国加强对电商平台逆向仓储的监管审查。",
-          "localization_lesson": "跨境电商不能仅按短周期仓储成本决定退货报废，平台级批量销毁已成欧陆高危雷区。",
-          "source_url": "https://www.itv.com/news/2018-07-19/burberry-destroys-28-million-of-clothing-and-cosmetics-in-a-year",
-          "source_domain": "www.itv.com",
-          "source_lang": "英语",
-          "evidence_tier": "T2 权威媒体/具名词条学术"
-        },
-        {
-          "case_id": "case_e51a382fc6f75d81",
-          "kp_id": "reczz28pmPLSN8CK",
-          "polarity": "negative",
-          "case_category": "负向-商业受挫",
-          "case_title": "阿迪达斯Yeezy剩余库存达2.5亿欧元并确认减值",
-          "brand_or_entity": "Adidas（阿迪达斯）",
-          "event_year": "2023",
-          "source_market": "德国",
-          "target_market": "德国, 全球",
-          "what_happened": "阿迪达斯终止Yeezy合作关系后面临大量剩余鞋服库存，需要重新评估相关商品的销售和处置方案。公司在2023年度财务报告中单独披露年末Yeezy库存金额，并根据管理层对库存价值的估计确认相关减值损失。",
-          "business_impact": "截至2023年底仍持有约2.5亿欧元Yeezy库存，当年相关库存减值损失达到1200万欧元。",
-          "localization_lesson": "联名商品合同应预设合作终止后的分区销售权、库存回收和处置方案，并分别核算剩余库存与减值。",
-          "source_url": "https://report.adidas-group.com/2023/en/_assets/downloads/annual-report-adidas-ar23.pdf#page=219",
-          "source_domain": "report.adidas-group.com",
-          "source_lang": "英语",
-          "evidence_tier": "T1 一手法规/判例/官方公告"
-        },
-        {
-          "case_id": "case_0316ca7fdda9f85b",
-          "kp_id": "reczz28pmPLSN8CK",
-          "polarity": "positive",
-          "case_category": "正向-产品成功",
-          "case_title": "Zara在欧上线官方二手循环平台消化余量生命周期",
-          "brand_or_entity": "Zara (Inditex)",
-          "event_year": "2024",
-          "source_market": "欧盟",
-          "target_market": "欧盟",
-          "what_happened": "快时尚巨头Zara在英国、法国和德国等核心欧洲市场推出Zara Pre-Owned平台，集线上预约修补、旧衣捐赠上门揽收及官方商品信息背书的个人转售功能于一体，在品牌自有生态内承接退换与闲置服装流转。",
-          "business_impact": "有效延长成衣生命周期并提升用户复购黏性，助力集团抢先满足欧盟绿色合规要求。",
-          "localization_lesson": "出海欧洲服饰电商可构建品牌官方二手与修补闭环，将库存压力转化为循环留存。",
-          "source_url": "https://www.bankvogue.com/blog/the-global-state-of-second-hand-clothing-goods-part-2/",
-          "source_domain": "www.bankvogue.com",
-          "source_lang": "英语",
-          "evidence_tier": "T2 权威媒体/具名词条学术"
-        }
-      ],
-      "rules": [
-        {
-          "rule_id": "rule_3912bf5c4acde4a1",
-          "rule_layer": "L3-文化符号与合规红线",
-          "target_markets": "欧盟",
-          "applicable_vertical": "电商与零售",
-          "check_trigger": "向欧盟27国销售服装、配饰或鞋履的企业在规划年度库存处置、海外仓退货销毁流程或官网合规披露页面时触发。",
-          "test_step": "1.按企业规模与国别核对是否受欧盟ESPR禁毁令及法国AGEC全规模禁令约束；2.检查ERP与海外仓逆向物流是否支持按海关税则编码统计未售品件数、重量、原因与去向；3.抽检官网ESG披露模块及5年期豁免凭证留存。",
-          "acceptance_criteria": "完好或可翻新未售服饰鞋履实现零常规销毁，退货优先流转至折扣清仓、官方二手、翻新质保或慈善捐赠；后台自动导出按海关税则编码分类的弃置明细并按期在官网规范公示，豁免销毁留存五年完整证据链。",
-          "triage_default": "当地独立设计",
-          "severity": "Critical"
-        },
-        {
-          "rule_id": "rule_d5fadab38eed64d1",
-          "rule_layer": "L3-文化符号与合规红线",
-          "target_markets": "欧盟",
-          "applicable_vertical": "电商与零售",
-          "check_trigger": "服装、鞋履等消费品企业进入欧盟市场，建立退货及滞销库存处置流程或准备年度环境信息披露时",
-          "test_step": "先核定企业规模、商品范围、适用日期及法定豁免，再从仓储系统抽取未售商品和退货记录，逐项关联海关商品编码、件数、重量、弃置原因、处理方式及下游接收凭证，核对年度汇总与官网披露样稿，并检查环保营销内容是否与实际处置数据一致。",
-          "acceptance_criteria": "适用范围及披露期限经过法务确认，应披露记录的必填字段完整率达到100%，件数与重量汇总可追溯至原始凭证，禁止销毁范围内的处置均有合法依据，公开数据与环保宣传不存在矛盾。",
-          "triage_default": "配置化适配",
-          "severity": "Critical"
-        }
-      ]
-    },
-    {
       "kp_id": "reczz28kUYebUkSk",
       "summary": "中国潮玩热浪出海爆红的同时，假冒产业链也迎头撞上英国刚性的儿童玩具安全与打假执法网。泡泡玛特旗下Labubu在英国走红后，当地边境近期截获的盗版玩具中高达九成为其仿冒品，且大多因含毒物与易脱落零件违规。",
       "tier": "S 标杆必知",
@@ -19266,6 +19112,162 @@
           "check_trigger": "收藏玩具、毛绒挂件或角色衍生品首次进入英国市场，或新增供应商、材料、连接件及销售渠道时。",
           "test_step": "逐个SKU核查角色授权链及供应商凭证，区分大不列颠与北爱尔兰适用要求，验证产品分类、安全测试、合格标识、年龄警告和追溯信息，抽检易脱落零件并模拟批次召回。",
           "acceptance_criteria": "所有上架SKU均具备可核验授权或自主知识产权证明及适用合规文件，安全测试全部通过，实物与页面信息一致，模拟召回能够定位全部涉事批次与销售渠道。",
+          "triage_default": "配置化适配",
+          "severity": "Critical"
+        }
+      ]
+    },
+    {
+      "kp_id": "reczz28kfZ9ksuGL",
+      "summary": "欧美奢侈品集团宁可烧毁库存也要保住品牌稀缺性，法国却直接立法斩断了这套毁货护城河。2020年法国率先通过反浪费法，成为全球首个明令禁止企业焚烧填埋滞销衣物鞋履与日化库存的国家，强制改走捐赠或回收并推动欧盟跟进。",
+      "tier": "S 标杆必知",
+      "impact_score": 95,
+      "theme": "G 商务与职场",
+      "regions": [
+        "法国",
+        "英国",
+        "美国"
+      ],
+      "biz_scenes": [
+        "品牌与公关",
+        "电商与零售"
+      ],
+      "mechanisms": [
+        "明文法规 vs 日常惯例"
+      ],
+      "source_lang": "英语",
+      "evidence_tier": "T2 权威媒体/具名词条学术",
+      "primary_url": "https://www.theguardian.com/world/2020/jan/30/france-passes-landmark-law-to-stop-unsold-goods-being-thrown-away",
+      "cases": [
+        {
+          "case_id": "case_9dd3ffce6a32d30c",
+          "kp_id": "reczz28kfZ9ksuGL",
+          "polarity": "negative",
+          "case_category": "负向-法律判例",
+          "case_title": "沃尔玛被指将危险及医疗废物送入普通填埋场，达成750万美元和解",
+          "brand_or_entity": "Walmart / California Department of Justice",
+          "event_year": "2024",
+          "source_market": "美国",
+          "target_market": "美国",
+          "what_happened": "加州司法部门联合有毒物质监管部门及多个县的检察机关，指控沃尔玛在加州多处经营设施将危险废物和医疗废物违规送往普通市政填埋场。2024年10月，双方就相关环境违法指控达成和解。",
+          "business_impact": "沃尔玛须支付750万美元罚款及相关费用，同时遵守司法禁令规定的处置要求。",
+          "localization_lesson": "跨州零售企业应按照当地废物分类和许可要求配置库存处置权限，保留最终去向凭证。",
+          "source_url": "https://oag.ca.gov/node/593712",
+          "source_domain": "oag.ca.gov",
+          "source_lang": "英语",
+          "evidence_tier": "T1 一手法规/判例/官方公告"
+        },
+        {
+          "case_id": "case_2b006ac1b970ab51",
+          "kp_id": "reczz28kfZ9ksuGL",
+          "polarity": "positive",
+          "case_category": "正向-产品成功",
+          "case_title": "路威酩轩将奢侈品牌闲置面料转化为覆盖50个国家的交易平台",
+          "brand_or_entity": "LVMH / Nona Source",
+          "event_year": "2026",
+          "source_market": "法国",
+          "target_market": "法国及国际市场",
+          "what_happened": "路威酩轩于2021年通过内部创业计划创立Nona Source，将奢侈品牌积压的面料、皮革及纱线提供给设计师、品牌和工匠采购。平台通过专业交易和实体展示，使原本闲置的生产材料重新进入商业供应链。",
+          "business_impact": "截至2026年，平台已重新流通超过2万种材料，客户超过2500家，覆盖50个国家。",
+          "localization_lesson": "奢侈品企业可为积压原材料建立独立交易渠道，通过专业客户采购实现库存价值回收。",
+          "source_url": "https://www.lvmh.com/fr/les-actualites-lvmh/nona-source-fete-ses-cinq-ans-et-ouvre-un-nouveau-chapitre-dans-la-valorisation-des-stocks-dormants",
+          "source_domain": "www.lvmh.com",
+          "source_lang": "法语",
+          "evidence_tier": "T1 一手法规/判例/官方公告"
+        },
+        {
+          "case_id": "case_85b9296183d09089",
+          "kp_id": "reczz28kfZ9ksuGL",
+          "polarity": "positive",
+          "case_category": "正向-营销成功",
+          "case_title": "TK Maxx将品牌过剩库存转化为英国消费者的寻宝式购物体验",
+          "brand_or_entity": "TK Maxx",
+          "event_year": "2020",
+          "source_market": "美国",
+          "target_market": "英国",
+          "what_happened": "美国折扣零售集团旗下TK Maxx在英国收购品牌生产过剩、订单取消和渠道积压的商品，通过少量多批采购、频繁更新陈列及名牌折扣，营造消费者需要到店寻找稀缺商品的购物体验。",
+          "business_impact": "英国业务销售额自2016年以来增长超过30%，并超过Topshop成为英国第六大时尚集团。",
+          "localization_lesson": "将尾货的款式分散和数量有限转化为寻宝体验，同时监测品牌折价与到店转化。",
+          "source_url": "https://www.theguardian.com/business/2020/sep/12/nimble-tk-maxx-overcomes-covid-crisis-to-take-sixth-slot-in-uk-fashion-market",
+          "source_domain": "www.theguardian.com",
+          "source_lang": "英语",
+          "evidence_tier": "T2 权威媒体/具名词条学术"
+        },
+        {
+          "case_id": "case_b2663813da233245",
+          "kp_id": "reczz28kfZ9ksuGL",
+          "polarity": "negative",
+          "case_category": "负向-公关灾难",
+          "case_title": "退货球鞋被GPS暗访追踪至粉碎厂销毁遭批虚假环保回收",
+          "brand_or_entity": "Nike",
+          "event_year": "2021",
+          "source_market": "美国",
+          "target_market": "德国/比利时/欧洲",
+          "what_happened": "2021年底，德国调查纪录片团队在退回Nike欧洲门店的全新及微磨损球鞋中暗置GPS定位器，追踪发现这些鞋履并未进入宣传的Nike Grind球场回收项目，而是被直接运往比利时工业粉碎厂销毁，被批存在严重洗绿与虚假循环承诺。",
+          "business_impact": "欧洲环保公信力遭受重创，迫使Nike加速推广官方翻新项目以修补退货处理机制的舆论信任裂痕。",
+          "localization_lesson": "欧洲媒体与环保组织善于用技术暗访验证供应链真相，闭环回收宣传必须经得起全程实物追溯。",
+          "source_url": "https://www.fastcompany.com/90697259/nike-appears-to-be-shredding-brand-new-shoes-at-a-european-recycling-center",
+          "source_domain": "www.fastcompany.com",
+          "source_lang": "英语",
+          "evidence_tier": "T2 权威媒体/具名词条学术"
+        },
+        {
+          "case_id": "case_b757d04462a8cdbd",
+          "kp_id": "reczz28kfZ9ksuGL",
+          "polarity": "negative",
+          "case_category": "负向-商业受挫",
+          "case_title": "英国ASOS积压库存迫使企业宣布核销逾1亿英镑商品",
+          "brand_or_entity": "ASOS",
+          "event_year": "2022",
+          "source_market": "英国",
+          "target_market": "英国",
+          "what_happened": "英国时尚电商ASOS受到生活成本上涨和消费者缩减服装支出的冲击，销售增长接近停滞。企业宣布核销超过1亿英镑库存，并计划提高采购频率、缩短采购与上架之间的时间。",
+          "business_impact": "企业宣布超过1亿英镑的库存核销计划，并重新调整采购及库存管理模式。",
+          "localization_lesson": "按当地消费变化调整采购批量，提前设置积压预警和折价分销渠道，区分核销与实物销毁。",
+          "source_url": "https://www.theguardian.com/business/2022/oct/19/asos-write-off-stock-cut-costs-shoppers-rein-in-spending-fashion",
+          "source_domain": "www.theguardian.com",
+          "source_lang": "英语",
+          "evidence_tier": "T2 权威媒体/具名词条学术"
+        },
+        {
+          "case_id": "case_89d8852dbbd243e4",
+          "kp_id": "reczz28kfZ9ksuGL",
+          "polarity": "negative",
+          "case_category": "负向-法律判例",
+          "case_title": "加州仓库违规弃置滞销危废品及未碎隐私单据被重罚和解",
+          "brand_or_entity": "Amazon",
+          "event_year": "2021",
+          "source_market": "美国",
+          "target_market": "美国（加州）",
+          "what_happened": "2021年底至2022年初，电商巨头Amazon因在加州履约环节长期违规处置含危废成分的滞销退货商品、医疗废物及未粉碎处理的客户隐私单据，遭到加州总检察长及地方监管联合调查，最终与加州政府达成高额环境合规执法和解协议。",
+          "business_impact": "缴纳2059万美元巨额和解罚金，且仓库退货销毁与客户信息脱敏合规运营成本大幅上浮。",
+          "localization_lesson": "大型电商平台高频退货若习惯性一毁了之，在环保强监管州极易触及危废处置与隐私双重红线。",
+          "source_url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-and-district-attorney-partners-secure-over-20-million",
+          "source_domain": "oag.ca.gov",
+          "source_lang": "英语",
+          "evidence_tier": "T1 一手法规/判例/官方公告"
+        }
+      ],
+      "rules": [
+        {
+          "rule_id": "rule_c97f6d100348fdf8",
+          "rule_layer": "L3-文化符号与合规红线",
+          "target_markets": "法国, 欧盟, 英国, 美国",
+          "applicable_vertical": "品牌与公关, 电商与零售",
+          "check_trigger": "制定滞销库存、退货商品、过季服饰、鞋履、美妆日化及生产余料的清仓、捐赠、回收或销毁策略时。",
+          "test_step": "按销售地、库存所在地、企业规模、商品类别及法规生效日期建立适用性清单。依据法国环境法典L541-15-8条、欧盟适用规定及各目标市场废物管理要求，分别模拟完好滞销商品、消费者退货、危险化学品和安全召回商品的处置流程，测试转售、捐赠、再利用、回收及销毁审批，并核验对外环保宣传。",
+          "acceptance_criteria": "适用禁止销毁规定的商品无法直接进入焚烧或填埋流程。依法需要优先再利用或捐赠的品类按规定执行。危险品和安全例外具有独立处置路径及书面依据。每批库存均可追溯数量、处置原因、接收方和最终凭证，对外宣传数据与实际记录一致。",
+          "triage_default": "配置化适配",
+          "severity": "Critical"
+        },
+        {
+          "rule_id": "rule_338e7e39314f31be",
+          "rule_layer": "L3-文化符号与合规红线",
+          "target_markets": "法国、欧盟、英国、美国（加州）",
+          "applicable_vertical": "时尚服饰、奢侈品、美妆日化、综合电商与零售",
+          "check_trigger": "品牌清理季节性滞销库存、门店退货品、残次品或涉电池气雾剂等日化尾货时",
+          "test_step": "审计滞销及退货商品逆向物流路径，确认禁止在法国及欧盟市场直接焚烧或填埋未售出非食品库存，并核查美国加州危废分类处置合规记录。",
+          "acceptance_criteria": "100%非危废滞销库存接入合规转售、翻新、面料再利用或公益捐赠渠道，危废退货交由持证机构处理，实现零非法毁货与零环保罚单。",
           "triage_default": "配置化适配",
           "severity": "Critical"
         }
