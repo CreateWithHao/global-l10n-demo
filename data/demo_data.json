@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-30 00:51 UTC",
+    "generated_at": "2026-12-30 13:03 UTC",
     "brand": "CreateWithHao · Global Business Expansion Pre-Flight & Strategy Engine",
     "master_db_stats": {
       "total_knowledge_points": 17474,
       "s_tier_knowledge_points": 12312,
-      "unique_canonical_cases": 202805,
-      "unique_canonical_urls": 193990,
-      "kp_case_links": 227333,
-      "total_cases_in_local_db": 202805,
-      "real_case_rows": 227333,
+      "unique_canonical_cases": 204114,
+      "unique_canonical_urls": 195434,
+      "kp_case_links": 228970,
+      "total_cases_in_local_db": 204114,
+      "real_case_rows": 228970,
       "kps_with_non_seed_cases": 17474,
-      "kps_with_all_four_quadrants": 16094,
-      "canonical_cases_with_t1_evidence": 85679,
-      "crawled_4quad_cases_in_local_db": 209859,
-      "unique_commercial_brands": 135617,
-      "unique_authoritative_domains": 59608,
-      "total_executable_rules": 37828,
+      "kps_with_all_four_quadrants": 16128,
+      "canonical_cases_with_t1_evidence": 86764,
+      "crawled_4quad_cases_in_local_db": 211496,
+      "unique_commercial_brands": 136948,
+      "unique_authoritative_domains": 60129,
+      "total_executable_rules": 38426,
       "canonical_regions": 224,
       "canonical_languages_incl_zh": 63,
       "commercial_verticals": 12
@@ -720,7 +720,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 1465,
-        "master_matched_cases": 18020,
+        "master_matched_cases": 18130,
         "active_work_orders": 13
       },
       "verdict": {
@@ -734,9 +734,9 @@
           "count": 9,
           "headline": "命中 9 项合规阻断红线",
           "benchmarks": [
-            "法国监管机构处罚Cityscoot每30秒采集一次骑行位置",
             "本田澳洲误称原授权经销商停业被罚600万澳元",
-            "任天堂欧洲因未如实告知Switch手柄漂移缺陷遭法国重罚3500万欧元"
+            "任天堂欧洲因未如实告知Switch手柄漂移缺陷遭法国重罚3500万欧元",
+            "三星电子因软件更新降速问题受欧洲反报废监管重罚与法国审视"
           ]
         },
         "friction_saver_card": {
@@ -766,7 +766,7 @@
         },
         {
           "region": "法国",
-          "redlines": 5,
+          "redlines": 4,
           "frictions": 1,
           "local_rebuilds": 1,
           "arbitrage_ops": 1,
@@ -774,7 +774,7 @@
         },
         {
           "region": "澳大利亚",
-          "redlines": 1,
+          "redlines": 2,
           "frictions": 0,
           "local_rebuilds": 0,
           "arbitrage_ops": 0,
@@ -811,27 +811,9 @@
           "test_step": "开展电磁隔离抓包与静态外连审计，核查GDPR数据本地化中心部署（如法兰克福）、车外摄像头默认关闭状态及远程OTA权限移交机制",
           "acceptance_criteria": "欧盟用户个人与位置数据100%留存本地数据中心、外部监控抓拍默认关闭且有显性提示、高敏诊断外连可由本地车主或运营商物理切断",
           "execution_routing": "内部配置整改 + 目标国合规法务/持牌代理复核",
-          "meeting_line": "周会定调：Cityscoot／法国国家信息与自由委员会（2023）已因同类问题遭遇法律判例；建议参考 Mercedes-Benz 的做法，按【当地独立设计】派单闭环，验收达标后放行。",
+          "meeting_line": "周会定调：蔚来汽车 (NIO)（2024）已因同类问题遭遇公关灾难；建议参考 Mercedes-Benz 的做法，按【当地独立设计】派单闭环，验收达标后放行。",
           "default_status": "待裁决",
           "cases": [
-            {
-              "case_id": "case_4f384d174f457dc3",
-              "kp_id": "reczz28kfZbBkiiI",
-              "polarity": "negative",
-              "case_category": "负向-法律判例",
-              "case_title": "法国监管机构处罚Cityscoot每30秒采集一次骑行位置",
-              "brand_or_entity": "Cityscoot／法国国家信息与自由委员会",
-              "event_year": "2023",
-              "source_market": "法国",
-              "target_market": "法国",
-              "what_happened": "法国共享电动摩托车企业Cityscoot在租赁过程中每30秒采集一次车辆位置，并保存用户行程记录。法国数据保护监管机构认定，处理交通违法、客户投诉等经营目的不足以证明持续定位和保留全部轨迹的必要性。",
-              "business_impact": "监管机构对Cityscoot处以125000欧元罚款，持续定位及行程数据保存机制面临整改要求。",
-              "localization_lesson": "根据防盗、计费和事故处理分别设定定位频率与保存期限，验证能否用事件触发替代持续追踪。",
-              "source_url": "https://www.cnil.fr/sites/default/files/2024-05/cnil_44e_rapport_annuel_2023.pdf#page=80",
-              "source_domain": "www.cnil.fr",
-              "source_lang": "法语",
-              "evidence_tier": "T1 一手法规/判例/官方公告"
-            },
             {
               "case_id": "case_98d1ed857b35da9f",
               "kp_id": "reczz28kfZbBkiiI",
@@ -920,6 +902,24 @@
               "source_url": "https://www.volkswagen-newsroom.com/en/press-releases/chatgpt-is-now-available-in-many-volkswagen-models-18459",
               "source_domain": "www.volkswagen-newsroom.com",
               "source_lang": "英语",
+              "evidence_tier": "T1 一手法规/判例/官方公告"
+            },
+            {
+              "case_id": "case_ab2eb2a3abf74012",
+              "kp_id": "reczz28kfZbBkiiI",
+              "polarity": "positive",
+              "case_category": "正向-产品成功",
+              "case_title": "苹果在德国市场提供Siri设备端语音处理和离线指令",
+              "brand_or_entity": "Apple",
+              "event_year": "2021",
+              "source_market": "美国",
+              "target_market": "德国",
+              "what_happened": "苹果通过iOS 15在支持的设备和语言环境中引入Siri设备端语音处理，使请求音频默认留在本机，并允许用户在没有互联网连接时执行部分操作。德国官方更新说明列出了本地语音处理与离线请求能力。",
+              "business_impact": "兼容设备获得无需持续联网的语音交互能力，减少部分日常指令对云端处理服务的依赖。",
+              "localization_lesson": "为当地语言建立离线高频指令集，分别验证语音识别、指令执行及音频是否离开设备。",
+              "source_url": "https://support.apple.com/de-de/108051",
+              "source_domain": "support.apple.com",
+              "source_lang": "德语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             }
           ]
@@ -2053,141 +2053,141 @@
         },
         {
           "order_id": "WO-10",
-          "kp_id": "reczz28pcXs0mKKT",
-          "rule_id": "rule_45b91e267b79a706",
+          "kp_id": "reczz28q69G3Hj0t",
+          "rule_id": "rule_49c450180f4c0940",
           "diagnostic_track": "致命红线",
           "severity": "Critical",
           "triage": "配置化适配",
           "cost_saver_badge": "低成本开关即可合规 · 勿独立重写",
-          "role": "服务与合规运营",
-          "rule_layer": "L3-AI与智能体行为",
+          "role": "品牌与市场推广",
+          "rule_layer": "L3-文化符号与合规红线",
           "regions": [
-            "法国"
+            "澳大利亚"
           ],
           "biz_scenes": [
-            "SaaS与AI产品",
+            "实体产品与硬件",
             "电商与零售"
           ],
           "mechanisms": [
             "明文法规 vs 日常惯例",
             "交易习惯、消费契约与互惠礼数"
           ],
-          "kp_summary": "在法国电商与SaaS运营中，用失灵AI机器人阻挡售后维权将触发双重监管重罚。法国数据保护机构CNIL与反欺诈总局DGCCRF建立联合执法协议，若客服AI故障或设计缺陷导致消费者无法行使退货与质保权利，企业将被认定为欺诈性商业行为并受行政处罚。",
-          "primary_url": "https://www.cnil.fr/fr/protection-des-consommateurs-et-des-donnees-personnelles-la-cnil-et-la-dgccrf-cooperation",
-          "check_trigger": "上线或更新面向法国用户的AI客服机器人、售后工单系统、退换货及在线订阅退订流程前",
-          "test_step": "1.以法语在AI客服对话中输入退货、法定质保索赔或取消订阅指令并连续触发2次异常或未解决状态；2.核查订阅页面是否无需登录即可直达三步退订入口，并验证Cookie授权及促销价格界面是否存在不对称暗黑模式",
-          "acceptance_criteria": "AI客服须明示AI身份且在2轮未解决时100%露出直达人工客服或合法退货工单入口，不得出现死循环阻断；在线退订不超过3步且无诱导性视觉遮蔽；全流程符合CNIL与DGCCRF联合执法标准",
-          "execution_routing": "内部配置整改 + 目标国合规法务/持牌代理复核",
-          "meeting_line": "周会定调：Shein（ISEL运营主体）（2025）已因同类问题遭遇法律判例；建议参考 Crisp 的做法，按【配置化适配】派单闭环，验收达标后放行。",
+          "kp_summary": "澳大利亚品牌Cygnett多款环形补光灯所附遥控器因纽扣电池仓固定不足遭到召回，补光灯主体仍可保留。企业为消费者提供采用螺钉锁定电池仓的新遥控器，并安排寄回旧件销毁，独立附件设计有效限定了召回更换范围。",
+          "primary_url": "https://www.productsafety.gov.au/system/files/recall/Recall%20advertisement_2119.pdf",
+          "check_trigger": "拟向澳大利亚市场销售或随主商品附赠任何内置纽扣或硬币型电池的电子主机、遥控器、智能标签或小型配件时触发",
+          "test_step": "1. 核查商品及全部附赠配件是否含纽扣电池，确认电池仓是否采用螺钉锁定或双动作工具开启设计并完成防跌落挤压测试；2. 核验外包装与说明书是否印制澳大利亚强制急救警示语及警示图标；3. 在BOM与售后备件架构中评估将含纽扣电池的遥控器等附件设为独立可替换SKU，以隔离潜在召回范围",
+          "acceptance_criteria": "所有含纽扣电池部件均通过独立物理防儿童开启锁定及警示标签核验，且附件具备独立可寄回替换的SKU编码与逆向销毁预案，确保异常召回不波及主产品",
+          "execution_routing": "内部产研/运营参数开关配置（预计 1–3 人天）",
+          "meeting_line": "周会定调：City Beach（2024-2025）已因同类问题遭遇法律判例；建议参考 Duracell Australia 的做法，按【配置化适配】派单闭环，验收达标后放行。",
           "default_status": "待裁决",
           "cases": [
             {
-              "case_id": "case_e4088640c08b8d9a",
-              "kp_id": "reczz28pcXs0mKKT",
+              "case_id": "case_4ea3c09722709197",
+              "kp_id": "reczz28q69G3Hj0t",
               "polarity": "negative",
               "case_category": "负向-法律判例",
-              "case_title": "Shein因虚假促销与环保误导遭法国DGCCRF重罚四千万欧元",
-              "brand_or_entity": "Shein（ISEL运营主体）",
-              "event_year": "2025",
-              "source_market": "新加坡/中国跨境",
-              "target_market": "法国",
-              "what_happened": "法国反欺诈总局DGCCRF结束对2022至2023年期间商业行为的调查后，认定快时尚平台Shein运营方ISEL存在虚假降价促销行为，未遵守近30天最低参考价规定，同时发布误导性环保声明，遂对其开出4000万欧元行政罚单。",
-              "business_impact": "面临4000万欧元巨额罚款并被迫整改法国站价格展示与促销逻辑，合规成本大幅飙升。",
-              "localization_lesson": "出海法国电商切勿照搬虚假划线价与模糊环保话术，价格历史与宣传口径必须严格合乎法标。",
-              "source_url": "https://www.economie.gouv.fr/files/files/directions_services/dgccrf/media-document/cp-dgccrf-SHEIN-sanctionne-amende-40millions.pdf",
-              "source_domain": "www.economie.gouv.fr",
-              "source_lang": "法语",
-              "evidence_tier": "T1 一手法规/判例/官方公告"
+              "case_title": "澳洲零售商City Beach因售卖未锁仓纽扣电池饰品被重罚1400万澳元",
+              "brand_or_entity": "City Beach",
+              "event_year": "2024-2025",
+              "source_market": "澳大利亚",
+              "target_market": "澳大利亚",
+              "what_happened": "澳大利亚潮流零售商 City Beach 因在全澳门店及线上销售数万件含纽扣电池的发光玩具、饰品与钥匙扣，既未配备需工具开启的锁定电池仓，也未在包装印制合规急救警示语，遭澳大利亚竞争与消费者委员会起诉至联邦法院，成为纽扣电池强制标准首例司法判罚。",
+              "business_impact": "联邦法院裁定其缴纳1400万澳元巨额罚金并在上诉后维持原判，远超涉事低价小商品的自身营收规模。",
+              "localization_lesson": "含纽扣电池的附赠品或低客单价配件同样适用强制安全法规，零售商不能轻信上游供货商承诺而省略本地合规检测。",
+              "source_url": "https://www.thelawyermag.com/au/practice-areas/corporate-and-ma/federal-court-sets-14m-penalty-in-acccs-first-suit-for-breaches-of-button-battery-safety-standards/561001",
+              "source_domain": "www.thelawyermag.com",
+              "source_lang": "英语",
+              "evidence_tier": "T2 权威媒体/具名词条学术"
             },
             {
-              "case_id": "case_d941fdfab1963f06",
-              "kp_id": "reczz28pcXs0mKKT",
+              "case_id": "case_8a98d960171c428a",
+              "kp_id": "reczz28q69G3Hj0t",
               "polarity": "positive",
               "case_category": "正向-产品成功",
-              "case_title": "法国SaaS客服平台Crisp以聊天窗直办退货与物流追踪破局电商售后",
-              "brand_or_entity": "Crisp",
-              "event_year": "2024",
-              "source_market": "法国",
-              "target_market": "法国及欧美",
-              "what_happened": "创立于法国的SaaS客服平台Crisp深度适配电商与无头商城架构，将网页即时聊天、WhatsApp及社媒消息整合至统一工作台，其AI自动化代理不再只靠静态问答挡客，而是直接联动实时物流追踪与订单改退功能。",
-              "business_impact": "助力大批跨境及独立站电商在聊天窗口直接完成退换货与改单，减少客服工单积压并提升复购率。",
-              "localization_lesson": "客服AI不应充当退货拦路虎，而需打通订单与物流接口直接在对话内履行售后与质保流程。",
-              "source_url": "https://www.flozic.ai/blog/best-ecommerce-chatbots",
-              "source_domain": "www.flozic.ai",
+              "case_title": "金霸王在澳推行纽扣电池苦味涂层与剪刀级防儿童包装改造",
+              "brand_or_entity": "Duracell Australia",
+              "event_year": "2022",
+              "source_market": "美国",
+              "target_market": "澳大利亚",
+              "what_happened": "面对澳大利亚严苛的纽扣电池强制安全标准，金霸王在本地市场推出本体与包装双重防误吞改造方案。企业在硬币型纽扣电池正反两面涂覆无毒苦味剂以阻断幼童吞咽反射，并将吸塑泡壳加厚为需用剪刀剪开的防儿童开启结构，全面适配当地零售准入要求。",
+              "business_impact": "顺利通过澳大利亚强制标准合规审查并稳定占据商超货架份额，规避了千万澳元级的下架召回与诉讼风险。",
+              "localization_lesson": "针对高风险硬件配件，不应仅在说明书补充警告，而应从物理材料与包装结构层面同步完成本地合规改造。",
+              "source_url": "https://www.duracell.com.au/technology/lithium-coin-battery-safety/",
+              "source_domain": "www.duracell.com.au",
               "source_lang": "英语",
-              "evidence_tier": "T2 权威媒体/具名词条学术"
+              "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_c1d62bd786c18f9c",
-              "kp_id": "reczz28pcXs0mKKT",
-              "polarity": "positive",
-              "case_category": "正向-营销成功",
-              "case_title": "家乐福与迪卡侬依托AI个性化与市场架构提振法国转化",
-              "brand_or_entity": "Carrefour与Decathlon（家乐福与迪卡侬）",
-              "event_year": "2024",
-              "source_market": "法国",
-              "target_market": "法国",
-              "what_happened": "法国零售龙头家乐福与迪卡侬借助Mirakl等第三方平台架构，并将AI深度嵌入购物路径个性化推荐、库存协同与自动化客户关系管理，在法国本地高频电商场景中为买家提供贴合需求且履约透明的购买与售后体验。",
-              "business_impact": "显著扩大了平台长尾商品供给并提高复购转化率，巩固了两大品牌在法国电商市场的头部份额。",
-              "localization_lesson": "大型零售商推进AI自动化营销时，须同步夯实库存透明与售后关系管理才能沉淀长期复购。",
-              "source_url": "https://juble.io/marketplaces/fnac/",
-              "source_domain": "juble.io",
-              "source_lang": "英语",
-              "evidence_tier": "T2 权威媒体/具名词条学术"
-            },
-            {
-              "case_id": "case_34485cd09d9ef684",
-              "kp_id": "reczz28pcXs0mKKT",
+              "case_id": "case_ca1e41864ead7f4d",
+              "kp_id": "reczz28q69G3Hj0t",
               "polarity": "negative",
               "case_category": "负向-公关灾难",
-              "case_title": "法国AI助手Lucie上线即闹出荒诞数学与常识笑话被迫数日内紧急下线",
-              "brand_or_entity": "Linagora（Lucie AI）",
-              "event_year": "2025",
-              "source_market": "法国",
-              "target_market": "法国",
-              "what_happened": "法国软件商Linagora牵头推出的法国2030计划资助AI助手Lucie面向公众开放后，因缺少基础护栏在回答简单算术及常识问题时频出荒诞错误，迅速在法国社交媒体沦为群嘲对象，运营方不得不在上线数日后紧急关停下线。",
-              "business_impact": "上线数日即因基础逻辑错误遭全网群嘲被迫紧急下线停服，本土开源AI品牌公信力受挫。",
-              "localization_lesson": "在法国市场仓促上线未设严格输出护栏的对话AI，极易因荒诞错答引爆舆论反噬并迫使产品撤回。",
-              "source_url": "https://www.eweek.com/news/french-ai-chatbot-pulled/",
-              "source_domain": "www.eweek.com",
+              "case_title": "三星Galaxy Note 7在澳触发电池起火全面召回与航空公交封禁",
+              "brand_or_entity": "Samsung",
+              "event_year": "2016",
+              "source_market": "韩国",
+              "target_market": "澳大利亚",
+              "what_happened": "三星 Galaxy Note 7 智能手机因锂电池过热起火隐患在澳大利亚触发全面召回。由于多起燃损事件引发公共安全担忧，澳大利亚产品安全监管机构、多家航空公司及公共交通部门联合发布禁令，严禁旅客携带或托运该机型登机与乘车，迫使企业全网停售回收。",
+              "business_impact": "全澳终端库存与已售设备彻底下架销毁，核心旗舰系列被迫停产并承受巨额渠道退赔与品牌信任重创。",
+              "localization_lesson": "一旦便携硬件电池出现起火风险，航空与公共交通禁令会瞬间切断产品使用场景，企业必须具备整机全量逆向召回能力。",
+              "source_url": "https://www.productsafety.gov.au/about-us/product-safety-news/news/samsung-galaxy-note7",
+              "source_domain": "www.productsafety.gov.au",
               "source_lang": "英语",
-              "evidence_tier": "T2 权威媒体/具名词条学术"
+              "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_e62c985b3dc3ff8e",
-              "kp_id": "reczz28pcXs0mKKT",
+              "case_id": "case_ba57ebc566dd5b47",
+              "kp_id": "reczz28q69G3Hj0t",
               "polarity": "negative",
               "case_category": "负向-商业受挫",
-              "case_title": "法国三步退订强制令封堵订阅与客服迷宫并设最高七万五千欧罚金",
-              "brand_or_entity": "法国反欺诈总局DGCCRF",
-              "event_year": "2023",
-              "source_market": "法国",
-              "target_market": "法国",
-              "what_happened": "法国全面落地在线合同三步退订新规并由DGCCRF严查执行，要求所有支持线上签约的电商会员、流媒体与SaaS企业必须在页面永久显著展示退订功能且不得强制注册或用机器人层层挽留阻挠，违法企业每次最高可被处以75000欧元行政罚款。",
-              "business_impact": "依赖高摩擦挽留流程维持续费率的订阅业务流失率上升，并产生全站交互重构与合规审计成本。",
-              "localization_lesson": "进入法国市场的SaaS与订阅制电商必须将退订与售后入口置于显眼位置，严禁用AI拖延拦截。",
-              "source_url": "https://www.francenum.gouv.fr/guides-et-conseils/developpement-commercial/gestion-de-la-relation-client/resiliation-en-3-clics",
-              "source_domain": "www.francenum.gouv.fr",
-              "source_lang": "法语",
+              "case_title": "Cheap as Chips因塑料恐龙玩具缺警示标签遭召回",
+              "brand_or_entity": "Cheap as Chips (Palcove Pty Ltd)",
+              "event_year": "2024",
+              "source_market": "澳大利亚",
+              "target_market": "澳大利亚",
+              "what_happened": "2024年4月澳洲折扣连锁Cheap as Chips经供应商Palcove引入的塑料恐龙系列电动玩具被ACCC通报召回，虽然玩具内部使用纽扣电池，但外包装和本体未按澳洲强制信息标准印制规定的儿童误吞警示与急救指引。",
+              "business_impact": "平价日用零售渠道承担全店下架清退与消费者退款损失，供应商标签审核漏洞直接传导至零售端。",
+              "localization_lesson": "低客单价玩具切忌沿用未本地化的通用出口彩盒，进入澳洲前须强制核验正面警示图标与13 11 26急救信息。",
+              "source_url": "https://www.productsafety.gov.au/recalls/plastic-dinosaur-collection",
+              "source_domain": "www.productsafety.gov.au",
+              "source_lang": "英语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_692765aefdb99a23",
-              "kp_id": "reczz28pcXs0mKKT",
+              "case_id": "case_8ff7a42e657318d5",
+              "kp_id": "reczz28q69G3Hj0t",
               "polarity": "negative",
-              "case_category": "负向-法律判例",
-              "case_title": "亚马逊法国物流因过度算法监控员工遭CNIL与最高行政法院裁罚",
-              "brand_or_entity": "Amazon France Logistique",
-              "event_year": "2025",
+              "case_category": "负向-商业受挫",
+              "case_title": "苹果在澳因Error 53更新锁死第三方维修设备遭消费者法执法整改",
+              "brand_or_entity": "Apple Australia",
+              "event_year": "2016-2018",
               "source_market": "美国",
-              "target_market": "法国",
-              "what_happened": "法国数据保护机构CNIL认定亚马逊法国物流部门通过手持扫描仪过度监控仓储员工绩效，精确追踪秒级空闲时间并长期留存数据，对其罚款3200万欧元。企业上诉后，法国最高行政法院仍维持违法定性，仅将罚金调减至1500万欧元。",
-              "business_impact": "企业支付1500万欧元罚金并被迫废除高频算法绩效指标，仓储数字化管理与用工合规承压。",
-              "localization_lesson": "SaaS与自动化系统落地法国时，数据最小化与员工隐私红线不可逾越，否则将触发CNIL重罚。",
-              "source_url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2025-12-23/492830",
-              "source_domain": "www.conseil-etat.fr",
-              "source_lang": "法语",
+              "target_market": "澳大利亚",
+              "what_happened": "苹果公司在澳大利亚遭遇消费者保障执法冲击，起因是其系统更新触发的 Error 53 机制导致曾由第三方维修店更换部件的设备彻底无法使用，同时拒绝为部分故障设备履行《澳大利亚消费者法》规定的修理、换新或退款法定保障义务，遭到监管机构查处。",
+              "business_impact": "迫使企业修改当地售后政策并恢复受影响设备功能，并在澳大利亚面临更严格的消费者法定保修赔偿约束。",
+              "localization_lesson": "在消费者法定保障权严格的市场，硬件厂商不能以第三方维修为由单方面锁死设备或架空当地法定退换规则。",
+              "source_url": "https://www.accc.gov.au/media-release/rising-contacts-raise-concerns-about-electronics-and-whitegoods-sector-compliance-with-consumer-guarantee-rights",
+              "source_domain": "www.accc.gov.au",
+              "source_lang": "英语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
+            },
+            {
+              "case_id": "case_ec07c52612073b55",
+              "kp_id": "reczz28q69G3Hj0t",
+              "polarity": "negative",
+              "case_category": "负向-公关灾难",
+              "case_title": "AliExpress澳洲抽检全军覆没并因驳回投诉遭舆论批评",
+              "brand_or_entity": "AliExpress (澳洲站点)",
+              "event_year": "2025",
+              "source_market": "中国",
+              "target_market": "澳大利亚",
+              "what_happened": "2025年11月澳洲消保机构CHOICE购买并检测AliExpress平台上5款含纽扣电池儿童及新奇商品，发现全部违反澳洲强制标准，主因是缺少警示标签以及仓盖螺钉未做防脱设计。接到通报后AliExpress数小时内以缺乏依据为由驳回并拒绝申诉。",
+              "business_impact": "拒绝下架与强硬驳回的态度遭CHOICE公开点名批评并上报ACCC，严重冲击跨境平台在澳公信力并加剧监管修法呼声。",
+              "localization_lesson": "面对海外权威消保机构关于螺钉防脱与儿童安全缺陷的实测通报，平台若机械套用自动驳回机制将迅速升级为舆论危机。",
+              "source_url": "https://www.choice.com.au/babies-and-kids/children-and-safety/avoiding-common-dangers/articles/button-battery-safety-failures-online-marketplaces",
+              "source_domain": "www.choice.com.au",
+              "source_lang": "英语",
+              "evidence_tier": "T2 权威媒体/具名词条学术"
             }
           ]
         },
@@ -2609,7 +2609,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 6258,
-        "master_matched_cases": 74891,
+        "master_matched_cases": 75652,
         "active_work_orders": 13
       },
       "verdict": {
@@ -3046,24 +3046,6 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_0d1485bb28b41706",
-              "kp_id": "reczz28kfRzRHym2",
-              "polarity": "negative",
-              "case_category": "负向-公关灾难",
-              "case_title": "星巴克美国门店刷卡小费提示引发顾客与员工争议",
-              "brand_or_entity": "Starbucks",
-              "event_year": "2022",
-              "source_market": "美国",
-              "target_market": "美国",
-              "what_happened": "星巴克在美国符合条件的门店推广信用卡小费功能，支付屏幕提供从1美元到5美元的小费建议。部分员工通过社交媒体反映当面要求顾客操作屏幕令人尴尬，消费者也对新增提示产生明显分歧。",
-              "business_impact": "新功能引发社交媒体争议及媒体报道，部分顾客认可便利性，另一些顾客反感支付压力。",
-              "localization_lesson": "即使在美国也应区分柜台服务与桌边服务，测试小费提示对顾客和收银员造成的压力。",
-              "source_url": "https://www.the-independent.com/life-style/starbucks-tips-screen-card-gratuity-tiktok-b2244046.html",
-              "source_domain": "www.the-independent.com",
-              "source_lang": "英语",
-              "evidence_tier": "T2 权威媒体/具名词条学术"
-            },
-            {
               "case_id": "case_2e1360e9dd37575f",
               "kp_id": "reczz28kfRzRHym2",
               "polarity": "positive",
@@ -3098,6 +3080,24 @@
               "source_domain": "www.bfmtv.com",
               "source_lang": "法语",
               "evidence_tier": "T2 权威媒体/具名词条学术"
+            },
+            {
+              "case_id": "case_e1ab357b81acc631",
+              "kp_id": "reczz28kfRzRHym2",
+              "polarity": "negative",
+              "case_category": "负向-法律判例",
+              "case_title": "纽约新银宫餐厅强制服务员与管理层分享小费被判承担责任",
+              "brand_or_entity": "New Silver Palace Restaurant及纽约南区联邦地区法院",
+              "event_year": "2002",
+              "source_market": "美国",
+              "target_market": "美国",
+              "what_happened": "纽约新银宫餐厅要求服务员将部分小费分给拥有企业权益或实际管理权限的人员。服务员提起诉讼，联邦地区法院审查人员持股关系、招聘解雇权限及小费分配制度后，就相关违法责任作出支持员工的简易判决。",
+              "business_impact": "餐厅被判承担违法分配小费的责任，员工获得追偿依据，具体损害赔偿留待后续程序确定。",
+              "localization_lesson": "美国餐饮小费池应校验参与者实际管理权限和所有权关系，防止管理人员通过岗位名称规避限制。",
+              "source_url": "https://law.justia.com/cases/federal/district-courts/FSupp2/246/220/2435328/",
+              "source_domain": "law.justia.com",
+              "source_lang": "英语",
+              "evidence_tier": "T1 一手法规/判例/官方公告"
             }
           ]
         },
@@ -4349,20 +4349,20 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_b55f9b70e8e39b24",
+              "case_id": "case_d06b855ecdb1b03a",
               "kp_id": "reczz28q69Nc8NdO",
               "polarity": "positive",
-              "case_category": "正向-产品成功",
-              "case_title": "美联航在丹佛机场推出面向赶飞机旅客的快捷贵宾厅",
-              "brand_or_entity": "美国联合航空（United Airlines）",
+              "case_category": "正向-营销成功",
+              "case_title": "Pure Leaf在费城机场以节日休息厅推广茶饮调酒体验",
+              "brand_or_entity": "Pure Leaf Iced Tea",
               "event_year": "2022",
               "source_market": "美国",
               "target_market": "美国",
-              "what_happened": "美联航在丹佛国际机场开设United Club Fly，为没有时间进入传统贵宾厅长时间休息的合资格旅客提供快捷服务。旅客可以领取小吃、饮料及咖啡师制作的咖啡，随后直接前往登机口，形成不同于传统休闲空间的会员体验。",
-              "business_impact": "美联航正式落地美国航空公司首个此类快捷贵宾厅概念，将会员餐饮服务扩展至短暂停留场景。",
-              "localization_lesson": "按照当地机场转机时间和旅客停留需求划分服务区域，同时测试快捷领取、开放交流及安静休息流程。",
-              "source_url": "https://www.prnewswire.com/news-releases/united-customers-can-grab-and-go-at-new-airport-club-in-denver-301669645.html",
-              "source_domain": "www.prnewswire.com",
+              "what_happened": "Pure Leaf与费城国际机场合作推出首个节日主题休息厅，向所有持票旅客开放。品牌利用节假日出行压力设计安静休憩空间，并安排推广人员在高峰时段派发小礼物以及含酒精和无酒精茶饮调制配方卡。",
+              "business_impact": "品牌获得机场专属体验空间，活动覆盖2022年11月21日至2023年1月15日的节日出行季。",
+              "localization_lesson": "在美国机场开展饮品营销时，可将免费休憩服务与酒精及无酒精双版本配方体验结合。",
+              "source_url": "https://www.phl.org/newsroom/Pure-Leaf-Oasis-Lounge",
+              "source_domain": "www.phl.org",
               "source_lang": "英语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             }
@@ -4454,22 +4454,22 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_0d1485bb28b41706",
+              "case_id": "case_2e1360e9dd37575f",
               "kp_id": "reczz28kfRzRHym2",
-              "polarity": "negative",
-              "case_category": "负向-公关灾难",
-              "case_title": "星巴克美国门店刷卡小费提示引发顾客与员工争议",
-              "brand_or_entity": "Starbucks",
-              "event_year": "2022",
+              "polarity": "positive",
+              "case_category": "正向-产品成功",
+              "case_title": "Lyft调整高额订单小费界面使司机小费收入提高近13%",
+              "brand_or_entity": "Lyft",
+              "event_year": "2017",
               "source_market": "美国",
               "target_market": "美国",
-              "what_happened": "星巴克在美国符合条件的门店推广信用卡小费功能，支付屏幕提供从1美元到5美元的小费建议。部分员工通过社交媒体反映当面要求顾客操作屏幕令人尴尬，消费者也对新增提示产生明显分歧。",
-              "business_impact": "新功能引发社交媒体争议及媒体报道，部分顾客认可便利性，另一些顾客反感支付压力。",
-              "localization_lesson": "即使在美国也应区分柜台服务与桌边服务，测试小费提示对顾客和收银员造成的压力。",
-              "source_url": "https://www.the-independent.com/life-style/starbucks-tips-screen-card-gratuity-tiktok-b2244046.html",
-              "source_domain": "www.the-independent.com",
+              "what_happened": "美国网约车平台Lyft根据司机反馈调整应用内的小费支付界面，针对车费超过25美元的订单测试新的小费选项。平台同时披露，司机通过应用内小费功能获得的累计收入已超过2.5亿美元。",
+              "business_impact": "平台初步测试显示，超过25美元的订单中，司机平均小费收入提高近13%。",
+              "localization_lesson": "针对美国市场按订单金额测试小费建议档位，同时保留自主输入和零小费选项。",
+              "source_url": "https://www.lyft.com/hub/posts/highertips",
+              "source_domain": "www.lyft.com",
               "source_lang": "英语",
-              "evidence_tier": "T2 权威媒体/具名词条学术"
+              "evidence_tier": "T1 一手法规/判例/官方公告"
             }
           ]
         }
@@ -4505,7 +4505,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 1995,
-        "master_matched_cases": 24247,
+        "master_matched_cases": 24380,
         "active_work_orders": 13
       },
       "verdict": {
@@ -4812,24 +4812,6 @@
               "evidence_tier": "T2 权威媒体/具名词条学术"
             },
             {
-              "case_id": "case_969c77c98bf0a27a",
-              "kp_id": "reczz28mZm87pC5u",
-              "polarity": "negative",
-              "case_category": "负向-商业受挫",
-              "case_title": "Booking.com因虚假房源稀缺提示与隐藏费用遭英国监管整顿被迫重构展示流",
-              "brand_or_entity": "Booking.com / 英国CMA",
-              "event_year": "2019",
-              "source_market": "荷兰",
-              "target_market": "英国",
-              "what_happened": "英国竞争与市场管理局对在线订房行业展开执法行动，指出Booking.com等平台高频弹出仅剩1间房或多人正在浏览的施压文案制造虚假稀缺，并将高佣金酒店排在搜索前列且结账前隐藏必缴税费。平台最终签署正式合规承诺，全面整改房态提示并改用含税全包展示价格。",
-              "business_impact": "主流酒旅平台在英被迫整体下架误导性紧迫文案并取消隐藏税费套路，短期高转化催单漏斗失效。",
-              "localization_lesson": "OTA库存稀缺提示必须严格对应平台真实可售房量，且搜索默认排序与含税总价不得刻意误导比价。",
-              "source_url": "https://www.gov.uk/government/news/hotel-booking-sites-to-make-major-changes-after-cma-probe",
-              "source_domain": "www.gov.uk",
-              "source_lang": "英语",
-              "evidence_tier": "T1 一手法规/判例/官方公告"
-            },
-            {
               "case_id": "case_5ae462e721badb89",
               "kp_id": "reczz28mZm87pC5u",
               "polarity": "negative",
@@ -4844,6 +4826,24 @@
               "localization_lesson": "无限滚动与自动连播不再只是增长技巧，出海欧盟前必须将未成年人防沉迷与休息中断设为默认架构。",
               "source_url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act",
               "source_domain": "digital-strategy.ec.europa.eu",
+              "source_lang": "英语",
+              "evidence_tier": "T1 一手法规/判例/官方公告"
+            },
+            {
+              "case_id": "case_728f7b2a869827bc",
+              "kp_id": "reczz28mZm87pC5u",
+              "polarity": "negative",
+              "case_category": "负向-公关灾难",
+              "case_title": "Temu因大转盘强制抽奖与虚假折扣紧迫提示遭欧盟消费者监管点名整改",
+              "brand_or_entity": "Temu / 欧盟消费者保护合作网络 (CPC)",
+              "event_year": "2024-2025",
+              "source_market": "中国/爱尔兰",
+              "target_market": "欧盟",
+              "what_happened": "欧盟委员会与各国消费者保护合作网络联合点名跨境平台Temu，公开批评其利用虚拟大转盘强制游戏化弹窗、虚抬划线参考价以及虚假低库存催单诱导用户冲动消费，引发欧洲主流舆论广泛质疑。Temu随后向欧盟作出全面合规承诺，取消强制游戏化门槛与虚假稀缺标签。",
+              "business_impact": "平台被迫在欧盟全区下架大转盘等核心增长裂变玩法并整改标价逻辑，海外高增长模型承压。",
+              "localization_lesson": "亚洲社交电商惯用的游戏化弹窗与拼单倒计时出海欧洲前，须拆除强制抽奖门槛并经受价格溯源审计。",
+              "source_url": "https://transition-pathways.europa.eu/retail/news/online-marketplace-commits-end-fake-discounts-and-pressure-selling-after-eu-consumer",
+              "source_domain": "transition-pathways.europa.eu",
               "source_lang": "英语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             }
@@ -5159,7 +5159,7 @@
           "test_step": "使用目标市场网络环境和全新浏览器配置，分别在桌面端与移动端测试首次访问、全部接受、全部拒绝、分类授权和撤回授权五种状态。记录按钮位置、尺寸、视觉层级、点击次数、默认选项、Cookie写入及第三方网络请求，并由当地合规人员核对各项处理目的与法律依据。",
           "acceptance_criteria": "适用同意要求的非必要追踪在授权前及拒绝后均不得启动。作为内部验收标准，首层同时提供尺寸相当、视觉权重相当的接受与拒绝按钮，两者均可一次点击完成。可选授权不得预先勾选，各处理目的清晰可辨，撤回操作与给予同意同样便捷，所有测试状态均有可复核记录。",
           "execution_routing": "内部配置整改 + 目标国合规法务/持牌代理复核",
-          "meeting_line": "周会定调：Microsoft Ireland Operations Limited（2022）已因同类问题遭遇法律判例；建议参考 Brave Software 的做法，按【配置化适配】派单闭环，验收达标后放行。",
+          "meeting_line": "周会定调：Microsoft Ireland Operations Limited（2022）已因同类问题遭遇法律判例；建议参考 France Médias Monde 的做法，按【配置化适配】派单闭环，验收达标后放行。",
           "default_status": "待裁决",
           "cases": [
             {
@@ -5181,21 +5181,21 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_fd58cbc98697b398",
+              "case_id": "case_6c08d5ade0fb8ea6",
               "kp_id": "reczz28iBjjHl2ZZ",
               "polarity": "positive",
               "case_category": "正向-产品成功",
-              "case_title": "Brave浏览器默认启用Cookie弹窗拦截功能",
-              "brand_or_entity": "Brave Software",
-              "event_year": "2023",
-              "source_market": "美国",
-              "target_market": "全球",
-              "what_happened": "Brave针对网站反复展示Cookie授权弹窗带来的使用干扰，开发了浏览器级拦截功能。经过初期提供用户自主选择的阶段，2023年6月正式将该功能调整为默认启用。",
-              "business_impact": "隐私保护功能由可选设置升级为默认产品能力，减少用户配置和重复操作成本。",
-              "localization_lesson": "面向隐私敏感市场推出浏览器产品时，可将拒绝非必要追踪设计为默认保护能力。",
-              "source_url": "https://brave.com/privacy-updates/21-blocking-cookie-notices/",
-              "source_domain": "brave.com",
-              "source_lang": "英语",
+              "case_title": "France Médias Monde将接受与拒绝按钮设计为同色同尺寸",
+              "brand_or_entity": "France Médias Monde",
+              "event_year": "2021",
+              "source_market": "法国",
+              "target_market": "法国",
+              "what_happened": "法国国际媒体集团France Médias Monde采用Didomi同意管理方案，将接受、拒绝和设置三个按钮放在同一行并使用相同尺寸。其中接受与拒绝采用相同颜色，同时精简说明文字，避免利用视觉层级影响用户选择。",
+              "business_impact": "集团完成网站同意管理界面改版，在保留广告授权入口的同时提供直接拒绝路径，并适配移动端浏览。",
+              "localization_lesson": "法国市场的授权弹窗应让接受与拒绝具备相当的视觉权重，结合简明文案降低用户理解和操作成本。",
+              "source_url": "https://www.didomi.io/fr/blog/recommandations-cnil-taux-de-consentement",
+              "source_domain": "www.didomi.io",
+              "source_lang": "法语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
@@ -5235,6 +5235,24 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
+              "case_id": "case_65fcaebab319b5fa",
+              "kp_id": "reczz28iBjjHl2ZZ",
+              "polarity": "negative",
+              "case_category": "负向-法律判例",
+              "case_title": "Yahoo以失去服务访问权警示撤回授权遭法国最高行政法院维持千万欧元罚款",
+              "brand_or_entity": "Yahoo EMEA Limited",
+              "event_year": "2025",
+              "source_market": "爱尔兰",
+              "target_market": "法国",
+              "what_happened": "法国监管机构检查发现，Yahoo用户撤回Cookie授权前会看到提示，称撤回将导致无法访问相关产品和服务。法国最高行政法院于2025年10月7日驳回Yahoo撤销处罚的请求，认定原处罚金额并未失衡。",
+              "business_impact": "法国最高行政法院维持监管机构2023年作出的1000万欧元罚款，Yahoo未能通过行政诉讼撤销处罚。",
+              "localization_lesson": "撤回授权流程应避免使用夸大服务损失的警示文案，并逐项核验撤回后真正受影响的产品功能。",
+              "source_url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2025-10-07/494300",
+              "source_domain": "www.conseil-etat.fr",
+              "source_lang": "法语",
+              "evidence_tier": "T1 一手法规/判例/官方公告"
+            },
+            {
               "case_id": "case_6c6a8c7397a721b4",
               "kp_id": "reczz28iBjjHl2ZZ",
               "polarity": "negative",
@@ -5248,24 +5266,6 @@
               "business_impact": "法国监管机构对网站运营实体处以1.5亿欧元罚款，形成直接跨境合规成本。",
               "localization_lesson": "法国站上线前同时检查首屏授权设计和实际网络请求，确保拒绝及撤回后广告追踪停止。",
               "source_url": "https://www.cnil.fr/fr/cookies-deposes-sans-consentement-la-cnil-sanctionne-shein-dune-amende-de-150-millions-deuros",
-              "source_domain": "www.cnil.fr",
-              "source_lang": "法语",
-              "evidence_tier": "T1 一手法规/判例/官方公告"
-            },
-            {
-              "case_id": "case_1b1595c8c1e572a8",
-              "kp_id": "reczz28iBjjHl2ZZ",
-              "polarity": "negative",
-              "case_category": "负向-法律判例",
-              "case_title": "TikTok因拒绝Cookie困难及告知不足被罚500万欧元",
-              "brand_or_entity": "TikTok",
-              "event_year": "2022",
-              "source_market": "中国",
-              "target_market": "法国",
-              "what_happened": "法国国家信息与自由委员会检查TikTok网页版的Cookie管理机制，发现用户无法像接受一样方便地拒绝Cookie，网站也没有充分说明不同Cookie的使用目的。监管机构于2022年12月作出处罚，并于次年公布。",
-              "business_impact": "TikTok相关运营主体合计被罚500万欧元，交互设计与信息披露同时受到监管追究。",
-              "localization_lesson": "授权弹窗应分别说明追踪用途并提供便捷拒绝入口，避免仅靠复杂的隐私政策补充关键信息。",
-              "source_url": "https://www.cnil.fr/sites/cnil/files/atoms/files/lettre_information_cnil_janvier_2023.html",
               "source_domain": "www.cnil.fr",
               "source_lang": "法语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
@@ -6392,7 +6392,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 4469,
-        "master_matched_cases": 53262,
+        "master_matched_cases": 53818,
         "active_work_orders": 13
       },
       "verdict": {
@@ -6423,7 +6423,7 @@
           "benchmarks": [
             "拳头游戏强化《无畏契约》内购二次确认与账单透明",
             "Slack以公平计费退还闲置席位费驱动PLG增长",
-            "Roblox上线独立家长账户与儿童通信保护机制"
+            "苹果应用内购采用侧边键双击配合面容识别实现安全防误触确认"
           ]
         }
       },
@@ -6566,24 +6566,6 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_6fe37ebf3b67482c",
-              "kp_id": "reczz28kfZOdG7mO",
-              "polarity": "negative",
-              "case_category": "负向-商业受挫",
-              "case_title": "EA《星球大战：前线2》内购风波致上线前撤功能且市值大跌",
-              "brand_or_entity": "Electronic Arts（EA）",
-              "event_year": "2017",
-              "source_market": "美国",
-              "target_market": "美国、全球",
-              "what_happened": "2017年EA在全价60美元的3A大作《星球大战：前线2》中深度绑定随机付费宝箱并赋予数值优势，引发欧美玩家大规模退订潮与多国监管介入审查，迫使EA在游戏全球正式上线前数小时紧急撤除全部微交易功能。",
-              "business_impact": "该事件重创游戏预期销量并彻底打乱服务型游戏长期创收节奏，导致EA股价单周下挫近一成，市值蒸发约31亿美元。",
-              "localization_lesson": "欧美核心主机与PC玩家对买断制叠加诱导氪金零容忍，跨区发行必须重构数值变现边界而非照搬高强度抽卡逻辑。",
-              "source_url": "https://www.forbes.com/sites/erikkain/2017/11/28/ea-shares-plummet-after-star-wars-battlefront-ii-loot-box-fiasco/",
-              "source_domain": "www.forbes.com",
-              "source_lang": "英语",
-              "evidence_tier": "T2 权威媒体/具名词条学术"
-            },
-            {
               "case_id": "case_1157f40cbb644724",
               "kp_id": "reczz28kfZOdG7mO",
               "polarity": "negative",
@@ -6598,6 +6580,24 @@
               "localization_lesson": "用零确认摩擦追求内购转化在欧美消费监管眼中属于非法暗黑诱导，不可逆扣款前必须设置显性意图校验。",
               "source_url": "https://www.ftc.gov/business-guidance/blog/2022/12/245-million-ftc-settlement-alleges-fortnite-owner-epic-games-used-digital-dark-patterns-charge",
               "source_domain": "www.ftc.gov",
+              "source_lang": "英语",
+              "evidence_tier": "T1 一手法规/判例/官方公告"
+            },
+            {
+              "case_id": "case_7b0c501d1577b405",
+              "kp_id": "reczz28kfZOdG7mO",
+              "polarity": "positive",
+              "case_category": "正向-产品成功",
+              "case_title": "苹果应用内购采用侧边键双击配合面容识别实现安全防误触确认",
+              "brand_or_entity": "苹果（Apple）",
+              "event_year": "2024",
+              "source_market": "美国",
+              "target_market": "全球",
+              "what_happened": "为杜绝单纯注视屏幕或单次误触引发无意识消费，苹果在系统级应用内购弹窗中强制要求用户先物理双击机身侧边按钮，随后再完成生物特征核验并辅以触觉震动与绿勾回执确认，从源头杜绝误扣。",
+              "business_impact": "在免去繁琐密码输入的同时几乎消除误触扣款投诉，成为全球移动支付兼顾效率与合规验证的标杆范式。",
+              "localization_lesson": "高风险资金交易需要适度引入刻意物理确认动作，既能满足欧美消费者保护要求又能稳固用户信任。",
+              "source_url": "https://www.apple.com/business-docs/FaceID_Security_Guide.pdf",
+              "source_domain": "www.apple.com",
               "source_lang": "英语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             }
@@ -6670,20 +6670,38 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_de25d7efb5a86e44",
+              "case_id": "case_68afb2acf92ab0c2",
               "kp_id": "reczz28mUqzMCDX1",
               "polarity": "positive",
               "case_category": "正向-营销成功",
-              "case_title": "Disney+美国广告订阅方案上线吸引百余广告主",
-              "brand_or_entity": "Disney+",
-              "event_year": "2022",
+              "case_title": "Instagram青少年账户保护机制获得美国家长积极评价",
+              "brand_or_entity": "Meta / Instagram",
+              "event_year": "2025",
               "source_market": "美国",
               "target_market": "美国",
-              "what_happened": "Disney+在美国推出较低价格的含广告订阅方案，同时保留无广告方案，为消费者提供明确的价格与广告体验选择。平台面向广告主推广品牌及文娱内容资源，并对儿童档案实施广告投放限制。",
-              "business_impact": "含广告方案在美国正式上线时即吸引超过100家广告主参与，覆盖多个主要商业类别。",
-              "localization_lesson": "在订阅营销中明确展示价格与广告体验差异，单独配置儿童档案的广告资格及商业内容限制。",
-              "source_url": "https://thewaltdisneycompany.com/news/ad-supported-disney-plan-launches-with-more-than-100-advertisers/",
-              "source_domain": "thewaltdisneycompany.com",
+              "what_happened": "Meta推广青少年账户，将隐私保护、陌生人联系限制和家长监督整合为默认产品配置。公司披露，94%的受访美国家长认为青少年账户具有帮助，全球13至15岁用户中有97%保留默认限制。",
+              "business_impact": "官方调查显示青少年安全卖点获得美国家长积极评价，未披露由此产生的付费转化。",
+              "localization_lesson": "面向美国家庭推广社交产品时，应展示可验证的默认保护措施，并分别衡量家长认可度与用户留存。",
+              "source_url": "https://about.fb.com/news/2025/04/introducing-new-built-in-restrictions-instagram-teen-accounts-expanding-facebook-messenger/?trk=article-ssr-frontend-pulse_little-text-block",
+              "source_domain": "about.fb.com",
+              "source_lang": "英语",
+              "evidence_tier": "T1 一手法规/判例/官方公告"
+            },
+            {
+              "case_id": "case_9ef3b7d4afa4500b",
+              "kp_id": "reczz28mUqzMCDX1",
+              "polarity": "negative",
+              "case_category": "负向-商业受挫",
+              "case_title": "Character.AI宣布向未成年人关闭开放式AI聊天",
+              "brand_or_entity": "Character.AI",
+              "event_year": "2025",
+              "source_market": "美国",
+              "target_market": "美国",
+              "what_happened": "Character.AI在评估青少年使用AI聊天的相关研究及监管机构、安全专家和家长反馈后，宣布取消未满18岁用户的开放式AI聊天能力。过渡期间先将每日聊天限制为两小时，再逐步缩短，同时开发替代创作体验。",
+              "business_impact": "平台宣布收缩未成年人核心聊天功能，并投入年龄识别及替代内容创作体验的开发。",
+              "localization_lesson": "陪伴型AI进入美国市场前应预设年龄分层、互动时长控制及高风险聊天功能的独立关闭能力。",
+              "source_url": "https://blog.character.ai/u18-chat-announcement/",
+              "source_domain": "blog.character.ai",
               "source_lang": "英语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
@@ -6722,24 +6740,6 @@
               "source_domain": "www.stateagreport.com",
               "source_lang": "英语",
               "evidence_tier": "T2 权威媒体/具名词条学术"
-            },
-            {
-              "case_id": "case_e3f113e92ebddaf3",
-              "kp_id": "reczz28mUqzMCDX1",
-              "polarity": "negative",
-              "case_category": "负向-法律判例",
-              "case_title": "Tilting Point《海绵宝宝》手游因误配广告SDK与年龄门禁被罚",
-              "brand_or_entity": "Tilting Point Media",
-              "event_year": "2024",
-              "source_market": "美国",
-              "target_market": "美国",
-              "what_happened": "2024年加州总检察长与洛杉矶检察官指控游戏发行商Tilting Point在《海绵宝宝》手游中明知有儿童玩家，仍未正确配置第三方广告追踪SDK导致非法共享儿童数据，且年龄校验默认填写早年出生年份诱导跳过审核。",
-              "business_impact": "公司支付50万美元和解金，并被勒令全面排查第三方广告SDK合规配置及重构年龄门禁弹窗。",
-              "localization_lesson": "年龄选择弹窗若预设成年出生年份会被认定为暗黑引导，且发行商须对第三方广告SDK合规负全责。",
-              "source_url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-la-city-attorney-feldstein-soto-announce-500000",
-              "source_domain": "oag.ca.gov",
-              "source_lang": "英语",
-              "evidence_tier": "T1 一手法规/判例/官方公告"
             }
           ]
         },
@@ -7092,38 +7092,38 @@
               "evidence_tier": "T2 权威媒体/具名词条学术"
             },
             {
-              "case_id": "case_bcb1b5c7641bd934",
+              "case_id": "case_b1700a56bdff25ea",
               "kp_id": "reczz28kfZOdHEaf",
               "polarity": "positive",
               "case_category": "正向-营销成功",
-              "case_title": "《马力欧卡丁车 巡回赛》主动废除抽卡改明码直购",
-              "brand_or_entity": "Nintendo",
-              "event_year": "2022",
-              "source_market": "日本",
-              "target_market": "全球",
-              "what_happened": "任天堂于 2022 年主动宣布彻底移除热门手游《马力欧卡丁车 巡回赛》中延续三年的随机抽卡水管系统，改为全员可见、明码标价的直购商店，以放弃高波动随机消费换取对未成年及家庭用户的品牌安全保障。",
-              "business_impact": "虽削弱了单次脉冲式抽卡流水，却有效平息了核心粉丝对消费陷阱的长期诟病并护住了主品牌声誉。",
-              "localization_lesson": "当手游变现设计开始侵蚀全年龄主品牌好感度时，主动去随机化比盲目追求高客单价更具长期价值。",
-              "source_url": "https://nintendosoup.com/mario-kart-tour-reportedly-removing-gacha-system-in-future-update/",
-              "source_domain": "nintendosoup.com",
-              "source_lang": "英语",
-              "evidence_tier": "T2 权威媒体/具名词条学术"
+              "case_title": "网石《我独自升级》手游预注册两天突破百万",
+              "brand_or_entity": "Netmarble",
+              "event_year": "2024",
+              "source_market": "韩国",
+              "target_market": "日本及全球",
+              "what_happened": "网石为漫画IP改编游戏《我独自升级：ARISE》开启全球预注册，通过应用商店和电脑启动器接受预约，提供主角服装、装备与游戏货币等奖励，并为官网邮箱预约用户提供额外角色。",
+              "business_impact": "企业公告确认全球预注册人数在开放两天内突破100万，未将预约人数等同付费用户。",
+              "localization_lesson": "在IP手游上线前测试确定性角色和外观奖励的预约转化，分别追踪预约、安装及首次付费。",
+              "source_url": "https://prtimes.jp/main/html/rd/p/000002042.000007736.html",
+              "source_domain": "prtimes.jp",
+              "source_lang": "日语",
+              "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_9ab841bc2e8747b9",
+              "case_id": "case_c8fee2d83599993b",
               "kp_id": "reczz28kfZOdHEaf",
               "polarity": "negative",
               "case_category": "负向-公关灾难",
-              "case_title": "EA《星球大战：前线2》战利品箱逼氪引爆全球公关危机",
-              "brand_or_entity": "Electronic Arts",
-              "event_year": "2017",
-              "source_market": "美国",
+              "case_title": "卡普空《龙之信条2》首发内购拆卖便利功能遭全球差评轰炸",
+              "brand_or_entity": "Capcom",
+              "event_year": "2024",
+              "source_market": "日本",
               "target_market": "全球",
-              "what_happened": "2017年EA推出买断制射击游戏《星球大战：前线2》，却将核心战力卡片与卢克、达斯维达等经典角色锁进高随机战利品箱或漫长肝度中。面对玩家不满，EA社区团队在网络辩解称此举旨在提供成就感，引发全球玩家群嘲并创下社区史上最高点踩纪录。",
-              "business_impact": "EA被迫在游戏正式发售前几小时紧急关闭微交易系统，多国监管机构随之启动战利品箱涉赌调查，直接重创品牌口碑与首发商业预期。",
-              "localization_lesson": "在欧美主机核心买断制市场，绝不能将高强度随机抽卡与数值付费强行嫁接至全价作品，否则将直接触发社区反噬与合规审查。",
-              "source_url": "https://www.gamesindustry.biz/ea-suspends-micro-transactions-in-star-wars-battlefront-ii-hours-before-game-launch",
-              "source_domain": "www.gamesindustry.biz",
+              "what_happened": "2024年卡普空发售70美元单机大作《龙之信条2》，玩家在发售首日即发现商店上架大量便利性付费DLC，涵盖角色捏脸券、复活石、快速传送水晶与露营装备等。由于游戏内本身旅行受限，大量海外玩家质疑官方故意制造不便以兜售微交易。",
+              "business_impact": "游戏在PC平台遭遇大规模差评轰炸，评分跌至褒贬不一，迫使卡普空公开澄清这些道具均可在游戏内免费获取以平息舆情。",
+              "localization_lesson": "单机买断大作切忌在发售首日密集上架看似削弱核心体验的便利性微交易，海外玩家对全价再收费的容忍度远低于亚洲手游圈。",
+              "source_url": "https://www.businessinsider.com/star-wars-battlefront-2-electronic-arts-removes-microtransactions-2017-11",
+              "source_domain": "www.businessinsider.com",
               "source_lang": "英语",
               "evidence_tier": "T2 权威媒体/具名词条学术"
             },
@@ -8287,7 +8287,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 2487,
-        "master_matched_cases": 30177,
+        "master_matched_cases": 30405,
         "active_work_orders": 13
       },
       "verdict": {
@@ -9511,7 +9511,7 @@
           "test_step": "使用目标市场网络环境和全新浏览器配置，分别在桌面端与移动端测试首次访问、全部接受、全部拒绝、分类授权和撤回授权五种状态。记录按钮位置、尺寸、视觉层级、点击次数、默认选项、Cookie写入及第三方网络请求，并由当地合规人员核对各项处理目的与法律依据。",
           "acceptance_criteria": "适用同意要求的非必要追踪在授权前及拒绝后均不得启动。作为内部验收标准，首层同时提供尺寸相当、视觉权重相当的接受与拒绝按钮，两者均可一次点击完成。可选授权不得预先勾选，各处理目的清晰可辨，撤回操作与给予同意同样便捷，所有测试状态均有可复核记录。",
           "execution_routing": "内部配置整改 + 目标国合规法务/持牌代理复核",
-          "meeting_line": "周会定调：Microsoft Ireland Operations Limited（2022）已因同类问题遭遇法律判例；建议参考 Brave Software 的做法，按【配置化适配】派单闭环，验收达标后放行。",
+          "meeting_line": "周会定调：Microsoft Ireland Operations Limited（2022）已因同类问题遭遇法律判例；建议参考 France Médias Monde 的做法，按【配置化适配】派单闭环，验收达标后放行。",
           "default_status": "待裁决",
           "cases": [
             {
@@ -9533,21 +9533,21 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_fd58cbc98697b398",
+              "case_id": "case_6c08d5ade0fb8ea6",
               "kp_id": "reczz28iBjjHl2ZZ",
               "polarity": "positive",
               "case_category": "正向-产品成功",
-              "case_title": "Brave浏览器默认启用Cookie弹窗拦截功能",
-              "brand_or_entity": "Brave Software",
-              "event_year": "2023",
-              "source_market": "美国",
-              "target_market": "全球",
-              "what_happened": "Brave针对网站反复展示Cookie授权弹窗带来的使用干扰，开发了浏览器级拦截功能。经过初期提供用户自主选择的阶段，2023年6月正式将该功能调整为默认启用。",
-              "business_impact": "隐私保护功能由可选设置升级为默认产品能力，减少用户配置和重复操作成本。",
-              "localization_lesson": "面向隐私敏感市场推出浏览器产品时，可将拒绝非必要追踪设计为默认保护能力。",
-              "source_url": "https://brave.com/privacy-updates/21-blocking-cookie-notices/",
-              "source_domain": "brave.com",
-              "source_lang": "英语",
+              "case_title": "France Médias Monde将接受与拒绝按钮设计为同色同尺寸",
+              "brand_or_entity": "France Médias Monde",
+              "event_year": "2021",
+              "source_market": "法国",
+              "target_market": "法国",
+              "what_happened": "法国国际媒体集团France Médias Monde采用Didomi同意管理方案，将接受、拒绝和设置三个按钮放在同一行并使用相同尺寸。其中接受与拒绝采用相同颜色，同时精简说明文字，避免利用视觉层级影响用户选择。",
+              "business_impact": "集团完成网站同意管理界面改版，在保留广告授权入口的同时提供直接拒绝路径，并适配移动端浏览。",
+              "localization_lesson": "法国市场的授权弹窗应让接受与拒绝具备相当的视觉权重，结合简明文案降低用户理解和操作成本。",
+              "source_url": "https://www.didomi.io/fr/blog/recommandations-cnil-taux-de-consentement",
+              "source_domain": "www.didomi.io",
+              "source_lang": "法语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
@@ -9587,6 +9587,24 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
+              "case_id": "case_65fcaebab319b5fa",
+              "kp_id": "reczz28iBjjHl2ZZ",
+              "polarity": "negative",
+              "case_category": "负向-法律判例",
+              "case_title": "Yahoo以失去服务访问权警示撤回授权遭法国最高行政法院维持千万欧元罚款",
+              "brand_or_entity": "Yahoo EMEA Limited",
+              "event_year": "2025",
+              "source_market": "爱尔兰",
+              "target_market": "法国",
+              "what_happened": "法国监管机构检查发现，Yahoo用户撤回Cookie授权前会看到提示，称撤回将导致无法访问相关产品和服务。法国最高行政法院于2025年10月7日驳回Yahoo撤销处罚的请求，认定原处罚金额并未失衡。",
+              "business_impact": "法国最高行政法院维持监管机构2023年作出的1000万欧元罚款，Yahoo未能通过行政诉讼撤销处罚。",
+              "localization_lesson": "撤回授权流程应避免使用夸大服务损失的警示文案，并逐项核验撤回后真正受影响的产品功能。",
+              "source_url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2025-10-07/494300",
+              "source_domain": "www.conseil-etat.fr",
+              "source_lang": "法语",
+              "evidence_tier": "T1 一手法规/判例/官方公告"
+            },
+            {
               "case_id": "case_6c6a8c7397a721b4",
               "kp_id": "reczz28iBjjHl2ZZ",
               "polarity": "negative",
@@ -9600,24 +9618,6 @@
               "business_impact": "法国监管机构对网站运营实体处以1.5亿欧元罚款，形成直接跨境合规成本。",
               "localization_lesson": "法国站上线前同时检查首屏授权设计和实际网络请求，确保拒绝及撤回后广告追踪停止。",
               "source_url": "https://www.cnil.fr/fr/cookies-deposes-sans-consentement-la-cnil-sanctionne-shein-dune-amende-de-150-millions-deuros",
-              "source_domain": "www.cnil.fr",
-              "source_lang": "法语",
-              "evidence_tier": "T1 一手法规/判例/官方公告"
-            },
-            {
-              "case_id": "case_1b1595c8c1e572a8",
-              "kp_id": "reczz28iBjjHl2ZZ",
-              "polarity": "negative",
-              "case_category": "负向-法律判例",
-              "case_title": "TikTok因拒绝Cookie困难及告知不足被罚500万欧元",
-              "brand_or_entity": "TikTok",
-              "event_year": "2022",
-              "source_market": "中国",
-              "target_market": "法国",
-              "what_happened": "法国国家信息与自由委员会检查TikTok网页版的Cookie管理机制，发现用户无法像接受一样方便地拒绝Cookie，网站也没有充分说明不同Cookie的使用目的。监管机构于2022年12月作出处罚，并于次年公布。",
-              "business_impact": "TikTok相关运营主体合计被罚500万欧元，交互设计与信息披露同时受到监管追究。",
-              "localization_lesson": "授权弹窗应分别说明追踪用途并提供便捷拒绝入口，避免仅靠复杂的隐私政策补充关键信息。",
-              "source_url": "https://www.cnil.fr/sites/cnil/files/atoms/files/lettre_information_cnil_janvier_2023.html",
               "source_domain": "www.cnil.fr",
               "source_lang": "法语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
@@ -10156,51 +10156,51 @@
   "region_vertical_counts": {
     "马来西亚": {
       "kps": 237,
-      "cases": 2942
+      "cases": 2983
     },
     "沙特阿拉伯": {
       "kps": 485,
-      "cases": 6091
+      "cases": 6176
     },
     "瑞典": {
       "kps": 329,
-      "cases": 4231
+      "cases": 4268
     },
     "澳大利亚": {
       "kps": 612,
-      "cases": 8019
+      "cases": 8092
     },
     "中国": {
       "kps": 2264,
-      "cases": 29568
+      "cases": 29822
     },
     "美国": {
       "kps": 6946,
-      "cases": 90655
+      "cases": 91495
     },
     "法国": {
       "kps": 1441,
-      "cases": 18655
+      "cases": 18770
     },
     "德国": {
       "kps": 1807,
-      "cases": 23644
+      "cases": 23763
     },
     "印度尼西亚": {
       "kps": 370,
-      "cases": 4706
+      "cases": 4726
     },
     "埃及": {
       "kps": 146,
-      "cases": 1821
+      "cases": 1836
     },
     "利比亚": {
       "kps": 3,
-      "cases": 35
+      "cases": 34
     },
     "尼泊尔": {
       "kps": 36,
-      "cases": 445
+      "cases": 447
     },
     "埃塞俄比亚": {
       "kps": 35,
@@ -10216,19 +10216,19 @@
     },
     "日本": {
       "kps": 2573,
-      "cases": 33426
+      "cases": 33721
     },
     "尼日利亚": {
       "kps": 109,
-      "cases": 1424
+      "cases": 1440
     },
     "英国": {
       "kps": 2611,
-      "cases": 34318
+      "cases": 34607
     },
     "俄罗斯": {
       "kps": 160,
-      "cases": 2041
+      "cases": 2054
     },
     "萨摩亚": {
       "kps": 21,
@@ -10236,15 +10236,15 @@
     },
     "新西兰": {
       "kps": 160,
-      "cases": 1992
+      "cases": 2017
     },
     "丹麦": {
       "kps": 159,
-      "cases": 1974
+      "cases": 1981
     },
     "巴拿马": {
       "kps": 13,
-      "cases": 158
+      "cases": 159
     },
     "波多黎各": {
       "kps": 5,
@@ -10252,7 +10252,7 @@
     },
     "哥伦比亚": {
       "kps": 89,
-      "cases": 1116
+      "cases": 1136
     },
     "奥斯曼帝国": {
       "kps": 1,
@@ -10260,7 +10260,7 @@
     },
     "瑞士": {
       "kps": 292,
-      "cases": 3759
+      "cases": 3788
     },
     "俄罗斯帝国": {
       "kps": 1,
@@ -10272,7 +10272,7 @@
     },
     "以色列": {
       "kps": 130,
-      "cases": 1637
+      "cases": 1647
     },
     "巴勒斯坦": {
       "kps": 15,
@@ -10280,23 +10280,23 @@
     },
     "韩国": {
       "kps": 967,
-      "cases": 12506
+      "cases": 12620
     },
     "南非": {
       "kps": 118,
-      "cases": 1514
+      "cases": 1533
     },
     "芬兰": {
       "kps": 104,
-      "cases": 1327
+      "cases": 1334
     },
     "挪威": {
       "kps": 150,
-      "cases": 1883
+      "cases": 1900
     },
     "葡萄牙": {
       "kps": 119,
-      "cases": 1475
+      "cases": 1490
     },
     "北爱尔兰": {
       "kps": 6,
@@ -10304,27 +10304,27 @@
     },
     "印度": {
       "kps": 756,
-      "cases": 9706
+      "cases": 9805
     },
     "巴基斯坦": {
       "kps": 64,
-      "cases": 787
+      "cases": 785
     },
     "墨西哥": {
       "kps": 401,
-      "cases": 5110
+      "cases": 5152
     },
     "约旦": {
       "kps": 37,
-      "cases": 439
+      "cases": 444
     },
     "黎巴嫩": {
       "kps": 32,
-      "cases": 368
+      "cases": 370
     },
     "叙利亚": {
       "kps": 23,
-      "cases": 262
+      "cases": 267
     },
     "伊拉克": {
       "kps": 28,
@@ -10332,15 +10332,15 @@
     },
     "孟加拉国": {
       "kps": 55,
-      "cases": 677
+      "cases": 675
     },
     "加拿大": {
       "kps": 376,
-      "cases": 4835
+      "cases": 4861
     },
     "格陵兰": {
       "kps": 6,
-      "cases": 68
+      "cases": 67
     },
     "尼日尔": {
       "kps": 5,
@@ -10348,23 +10348,23 @@
     },
     "土耳其": {
       "kps": 156,
-      "cases": 1962
+      "cases": 1987
     },
     "泰国": {
       "kps": 249,
-      "cases": 3230
+      "cases": 3239
     },
     "菲律宾": {
       "kps": 122,
-      "cases": 1600
+      "cases": 1609
     },
     "比利时": {
       "kps": 161,
-      "cases": 2004
+      "cases": 2012
     },
     "阿尔及利亚": {
       "kps": 23,
-      "cases": 253
+      "cases": 255
     },
     "科特迪瓦": {
       "kps": 23,
@@ -10372,11 +10372,11 @@
     },
     "伊朗": {
       "kps": 74,
-      "cases": 891
+      "cases": 889
     },
     "摩洛哥": {
       "kps": 85,
-      "cases": 1070
+      "cases": 1077
     },
     "东帝汶": {
       "kps": 2,
@@ -10384,23 +10384,23 @@
     },
     "意大利": {
       "kps": 531,
-      "cases": 6866
+      "cases": 6938
     },
     "西班牙": {
       "kps": 526,
-      "cases": 6717
+      "cases": 6760
     },
     "缅甸": {
       "kps": 22,
-      "cases": 265
+      "cases": 266
     },
     "古巴": {
       "kps": 21,
-      "cases": 253
+      "cases": 254
     },
     "保加利亚": {
       "kps": 20,
-      "cases": 226
+      "cases": 230
     },
     "塞拉利昂": {
       "kps": 2,
@@ -10408,43 +10408,43 @@
     },
     "新加坡": {
       "kps": 296,
-      "cases": 3917
+      "cases": 3951
     },
     "中国台湾": {
       "kps": 105,
-      "cases": 1340
+      "cases": 1349
     },
     "阿联酋": {
       "kps": 456,
-      "cases": 5816
+      "cases": 5905
     },
     "爱尔兰": {
       "kps": 150,
-      "cases": 1932
+      "cases": 1950
     },
     "肯尼亚": {
       "kps": 84,
-      "cases": 1111
+      "cases": 1106
     },
     "奥地利": {
       "kps": 128,
-      "cases": 1586
+      "cases": 1600
     },
     "波兰": {
       "kps": 127,
-      "cases": 1673
+      "cases": 1680
     },
     "荷兰": {
       "kps": 365,
-      "cases": 4672
+      "cases": 4689
     },
     "立陶宛": {
       "kps": 16,
-      "cases": 181
+      "cases": 189
     },
     "阿根廷": {
       "kps": 155,
-      "cases": 2035
+      "cases": 2060
     },
     "苏格兰": {
       "kps": 14,
@@ -10452,11 +10452,11 @@
     },
     "赞比亚": {
       "kps": 7,
-      "cases": 82
+      "cases": 81
     },
     "吉尔吉斯斯坦": {
       "kps": 13,
-      "cases": 133
+      "cases": 137
     },
     "斐济": {
       "kps": 15,
@@ -10464,11 +10464,11 @@
     },
     "乌克兰": {
       "kps": 53,
-      "cases": 663
+      "cases": 667
     },
     "老挝": {
       "kps": 15,
-      "cases": 190
+      "cases": 189
     },
     "布隆迪": {
       "kps": 2,
@@ -10484,7 +10484,7 @@
     },
     "卢森堡": {
       "kps": 15,
-      "cases": 191
+      "cases": 190
     },
     "佛得角": {
       "kps": 7,
@@ -10496,11 +10496,11 @@
     },
     "克罗地亚": {
       "kps": 21,
-      "cases": 264
+      "cases": 262
     },
     "塞内加尔": {
       "kps": 24,
-      "cases": 298
+      "cases": 303
     },
     "罗马尼亚": {
       "kps": 21,
@@ -10508,19 +10508,19 @@
     },
     "希腊": {
       "kps": 70,
-      "cases": 902
+      "cases": 908
     },
     "欧盟": {
       "kps": 910,
-      "cases": 12719
+      "cases": 12710
     },
     "文莱": {
       "kps": 7,
-      "cases": 87
+      "cases": 86
     },
     "科威特": {
       "kps": 38,
-      "cases": 480
+      "cases": 485
     },
     "阿曼": {
       "kps": 18,
@@ -10532,11 +10532,11 @@
     },
     "厄瓜多尔": {
       "kps": 14,
-      "cases": 176
+      "cases": 181
     },
     "加纳": {
       "kps": 47,
-      "cases": 599
+      "cases": 601
     },
     "北美": {
       "kps": 3,
@@ -10544,11 +10544,11 @@
     },
     "巴西": {
       "kps": 474,
-      "cases": 6320
+      "cases": 6334
     },
     "贝宁": {
       "kps": 9,
-      "cases": 112
+      "cases": 113
     },
     "特立尼达和多巴哥": {
       "kps": 8,
@@ -10556,7 +10556,7 @@
     },
     "中国香港": {
       "kps": 104,
-      "cases": 1339
+      "cases": 1354
     },
     "英格兰": {
       "kps": 26,
@@ -10564,7 +10564,7 @@
     },
     "阿富汗": {
       "kps": 22,
-      "cases": 257
+      "cases": 256
     },
     "南斯拉夫": {
       "kps": 2,
@@ -10572,15 +10572,15 @@
     },
     "欧洲": {
       "kps": 331,
-      "cases": 4279
+      "cases": 4319
     },
     "卡塔尔": {
       "kps": 66,
-      "cases": 830
+      "cases": 839
     },
     "越南": {
       "kps": 173,
-      "cases": 2239
+      "cases": 2248
     },
     "百慕大": {
       "kps": 1,
@@ -10604,7 +10604,7 @@
     },
     "冰岛": {
       "kps": 33,
-      "cases": 411
+      "cases": 415
     },
     "索马里": {
       "kps": 14,
@@ -10612,7 +10612,7 @@
     },
     "乌干达": {
       "kps": 16,
-      "cases": 209
+      "cases": 212
     },
     "坦桑尼亚": {
       "kps": 21,
@@ -10624,7 +10624,7 @@
     },
     "牙买加": {
       "kps": 17,
-      "cases": 205
+      "cases": 204
     },
     "尼加拉瓜": {
       "kps": 1,
@@ -10632,11 +10632,11 @@
     },
     "玻利维亚": {
       "kps": 9,
-      "cases": 107
+      "cases": 106
     },
     "柬埔寨": {
       "kps": 19,
-      "cases": 260
+      "cases": 259
     },
     "美属萨摩亚": {
       "kps": 1,
@@ -10648,27 +10648,27 @@
     },
     "捷克": {
       "kps": 60,
-      "cases": 761
+      "cases": 758
     },
     "智利": {
       "kps": 75,
-      "cases": 984
+      "cases": 986
     },
     "秘鲁": {
       "kps": 54,
-      "cases": 702
+      "cases": 706
     },
     "匈牙利": {
       "kps": 60,
-      "cases": 800
+      "cases": 803
     },
     "全球": {
       "kps": 706,
-      "cases": 9112
+      "cases": 9212
     },
     "危地马拉": {
       "kps": 12,
-      "cases": 140
+      "cases": 142
     },
     "布基纳法索": {
       "kps": 5,
@@ -10676,7 +10676,7 @@
     },
     "喀麦隆": {
       "kps": 14,
-      "cases": 163
+      "cases": 168
     },
     "马里": {
       "kps": 4,
@@ -10684,7 +10684,7 @@
     },
     "科摩罗": {
       "kps": 3,
-      "cases": 33
+      "cases": 38
     },
     "巴布亚新几内亚": {
       "kps": 4,
@@ -10692,7 +10692,7 @@
     },
     "阿尔巴尼亚": {
       "kps": 8,
-      "cases": 103
+      "cases": 102
     },
     "马尔代夫": {
       "kps": 7,
@@ -10700,7 +10700,7 @@
     },
     "津巴布韦": {
       "kps": 7,
-      "cases": 81
+      "cases": 80
     },
     "朝鲜": {
       "kps": 7,
@@ -10708,11 +10708,11 @@
     },
     "斯里兰卡": {
       "kps": 31,
-      "cases": 370
+      "cases": 374
     },
     "蒙古": {
       "kps": 14,
-      "cases": 155
+      "cases": 157
     },
     "中国澳门": {
       "kps": 4,
@@ -10732,11 +10732,11 @@
     },
     "刚果（金）": {
       "kps": 12,
-      "cases": 142
+      "cases": 140
     },
     "爱沙尼亚": {
       "kps": 29,
-      "cases": 381
+      "cases": 386
     },
     "拉脱维亚": {
       "kps": 13,
@@ -10744,11 +10744,11 @@
     },
     "海地": {
       "kps": 10,
-      "cases": 107
+      "cases": 112
     },
     "塞尔维亚": {
       "kps": 28,
-      "cases": 358
+      "cases": 356
     },
     "科索沃": {
       "kps": 3,
@@ -10760,11 +10760,11 @@
     },
     "塔吉克斯坦": {
       "kps": 12,
-      "cases": 136
+      "cases": 135
     },
     "巴林": {
       "kps": 21,
-      "cases": 244
+      "cases": 248
     },
     "魁北克": {
       "kps": 3,
@@ -10776,15 +10776,15 @@
     },
     "亚美尼亚": {
       "kps": 6,
-      "cases": 66
+      "cases": 65
     },
     "哈萨克斯坦": {
       "kps": 44,
-      "cases": 575
+      "cases": 584
     },
     "博茨瓦纳": {
       "kps": 6,
-      "cases": 64
+      "cases": 70
     },
     "委内瑞拉": {
       "kps": 11,
@@ -10792,7 +10792,7 @@
     },
     "泽西岛": {
       "kps": 2,
-      "cases": 20
+      "cases": 22
     },
     "马拉维": {
       "kps": 3,
@@ -10800,7 +10800,7 @@
     },
     "莫桑比克": {
       "kps": 4,
-      "cases": 43
+      "cases": 47
     },
     "所罗门群岛": {
       "kps": 4,
@@ -10812,7 +10812,7 @@
     },
     "中东": {
       "kps": 32,
-      "cases": 403
+      "cases": 404
     },
     "安道尔": {
       "kps": 1,
@@ -10832,7 +10832,7 @@
     },
     "中亚": {
       "kps": 2,
-      "cases": 27
+      "cases": 26
     },
     "瓦努阿图": {
       "kps": 5,
@@ -10848,7 +10848,7 @@
     },
     "东南亚": {
       "kps": 10,
-      "cases": 114
+      "cases": 117
     },
     "法罗群岛": {
       "kps": 1,
@@ -10856,7 +10856,7 @@
     },
     "基里巴斯": {
       "kps": 2,
-      "cases": 22
+      "cases": 21
     },
     "马达加斯加": {
       "kps": 4,
@@ -10864,7 +10864,7 @@
     },
     "不丹": {
       "kps": 7,
-      "cases": 82
+      "cases": 81
     },
     "几内亚": {
       "kps": 2,
@@ -10876,7 +10876,7 @@
     },
     "苏里南": {
       "kps": 2,
-      "cases": 20
+      "cases": 25
     },
     "白俄罗斯": {
       "kps": 3,
@@ -10884,7 +10884,7 @@
     },
     "突尼斯": {
       "kps": 14,
-      "cases": 163
+      "cases": 161
     },
     "汤加": {
       "kps": 9,
@@ -10900,7 +10900,7 @@
     },
     "波黑": {
       "kps": 7,
-      "cases": 75
+      "cases": 74
     },
     "摩尔多瓦": {
       "kps": 1,
@@ -10928,11 +10928,11 @@
     },
     "马约特": {
       "kps": 2,
-      "cases": 19
+      "cases": 24
     },
     "留尼汪": {
       "kps": 1,
-      "cases": 9
+      "cases": 14
     },
     "圣多美和普林西比": {
       "kps": 1,
@@ -10944,7 +10944,7 @@
     },
     "塞浦路斯": {
       "kps": 11,
-      "cases": 127
+      "cases": 130
     },
     "圣皮埃尔和密克隆": {
       "kps": 1,
@@ -10960,7 +10960,7 @@
     },
     "列支敦士登": {
       "kps": 1,
-      "cases": 13
+      "cases": 12
     },
     "马耳他": {
       "kps": 6,
@@ -10992,11 +10992,11 @@
     },
     "北马其顿": {
       "kps": 5,
-      "cases": 60
+      "cases": 59
     },
     "乌拉圭": {
       "kps": 21,
-      "cases": 261
+      "cases": 269
     },
     "巴哈马": {
       "kps": 1,
@@ -11020,7 +11020,7 @@
     },
     "斯洛伐克": {
       "kps": 13,
-      "cases": 160
+      "cases": 167
     },
     "东亚文化圈": {
       "kps": 6,
@@ -11048,7 +11048,7 @@
     },
     "拉美": {
       "kps": 4,
-      "cases": 54
+      "cases": 53
     }
   },
   "items": [
@@ -11093,21 +11093,21 @@
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
-          "case_id": "case_fd58cbc98697b398",
+          "case_id": "case_6c08d5ade0fb8ea6",
           "kp_id": "reczz28iBjjHl2ZZ",
           "polarity": "positive",
           "case_category": "正向-产品成功",
-          "case_title": "Brave浏览器默认启用Cookie弹窗拦截功能",
-          "brand_or_entity": "Brave Software",
-          "event_year": "2023",
-          "source_market": "美国",
-          "target_market": "全球",
-          "what_happened": "Brave针对网站反复展示Cookie授权弹窗带来的使用干扰，开发了浏览器级拦截功能。经过初期提供用户自主选择的阶段，2023年6月正式将该功能调整为默认启用。",
-          "business_impact": "隐私保护功能由可选设置升级为默认产品能力，减少用户配置和重复操作成本。",
-          "localization_lesson": "面向隐私敏感市场推出浏览器产品时，可将拒绝非必要追踪设计为默认保护能力。",
-          "source_url": "https://brave.com/privacy-updates/21-blocking-cookie-notices/",
-          "source_domain": "brave.com",
-          "source_lang": "英语",
+          "case_title": "France Médias Monde将接受与拒绝按钮设计为同色同尺寸",
+          "brand_or_entity": "France Médias Monde",
+          "event_year": "2021",
+          "source_market": "法国",
+          "target_market": "法国",
+          "what_happened": "法国国际媒体集团France Médias Monde采用Didomi同意管理方案，将接受、拒绝和设置三个按钮放在同一行并使用相同尺寸。其中接受与拒绝采用相同颜色，同时精简说明文字，避免利用视觉层级影响用户选择。",
+          "business_impact": "集团完成网站同意管理界面改版，在保留广告授权入口的同时提供直接拒绝路径，并适配移动端浏览。",
+          "localization_lesson": "法国市场的授权弹窗应让接受与拒绝具备相当的视觉权重，结合简明文案降低用户理解和操作成本。",
+          "source_url": "https://www.didomi.io/fr/blog/recommandations-cnil-taux-de-consentement",
+          "source_domain": "www.didomi.io",
+          "source_lang": "法语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
@@ -11147,6 +11147,24 @@
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
+          "case_id": "case_65fcaebab319b5fa",
+          "kp_id": "reczz28iBjjHl2ZZ",
+          "polarity": "negative",
+          "case_category": "负向-法律判例",
+          "case_title": "Yahoo以失去服务访问权警示撤回授权遭法国最高行政法院维持千万欧元罚款",
+          "brand_or_entity": "Yahoo EMEA Limited",
+          "event_year": "2025",
+          "source_market": "爱尔兰",
+          "target_market": "法国",
+          "what_happened": "法国监管机构检查发现，Yahoo用户撤回Cookie授权前会看到提示，称撤回将导致无法访问相关产品和服务。法国最高行政法院于2025年10月7日驳回Yahoo撤销处罚的请求，认定原处罚金额并未失衡。",
+          "business_impact": "法国最高行政法院维持监管机构2023年作出的1000万欧元罚款，Yahoo未能通过行政诉讼撤销处罚。",
+          "localization_lesson": "撤回授权流程应避免使用夸大服务损失的警示文案，并逐项核验撤回后真正受影响的产品功能。",
+          "source_url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2025-10-07/494300",
+          "source_domain": "www.conseil-etat.fr",
+          "source_lang": "法语",
+          "evidence_tier": "T1 一手法规/判例/官方公告"
+        },
+        {
           "case_id": "case_6c6a8c7397a721b4",
           "kp_id": "reczz28iBjjHl2ZZ",
           "polarity": "negative",
@@ -11160,24 +11178,6 @@
           "business_impact": "法国监管机构对网站运营实体处以1.5亿欧元罚款，形成直接跨境合规成本。",
           "localization_lesson": "法国站上线前同时检查首屏授权设计和实际网络请求，确保拒绝及撤回后广告追踪停止。",
           "source_url": "https://www.cnil.fr/fr/cookies-deposes-sans-consentement-la-cnil-sanctionne-shein-dune-amende-de-150-millions-deuros",
-          "source_domain": "www.cnil.fr",
-          "source_lang": "法语",
-          "evidence_tier": "T1 一手法规/判例/官方公告"
-        },
-        {
-          "case_id": "case_1b1595c8c1e572a8",
-          "kp_id": "reczz28iBjjHl2ZZ",
-          "polarity": "negative",
-          "case_category": "负向-法律判例",
-          "case_title": "TikTok因拒绝Cookie困难及告知不足被罚500万欧元",
-          "brand_or_entity": "TikTok",
-          "event_year": "2022",
-          "source_market": "中国",
-          "target_market": "法国",
-          "what_happened": "法国国家信息与自由委员会检查TikTok网页版的Cookie管理机制，发现用户无法像接受一样方便地拒绝Cookie，网站也没有充分说明不同Cookie的使用目的。监管机构于2022年12月作出处罚，并于次年公布。",
-          "business_impact": "TikTok相关运营主体合计被罚500万欧元，交互设计与信息披露同时受到监管追究。",
-          "localization_lesson": "授权弹窗应分别说明追踪用途并提供便捷拒绝入口，避免仅靠复杂的隐私政策补充关键信息。",
-          "source_url": "https://www.cnil.fr/sites/cnil/files/atoms/files/lettre_information_cnil_janvier_2023.html",
           "source_domain": "www.cnil.fr",
           "source_lang": "法语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
@@ -13459,24 +13459,6 @@
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
-          "case_id": "case_0d1485bb28b41706",
-          "kp_id": "reczz28kfRzRHym2",
-          "polarity": "negative",
-          "case_category": "负向-公关灾难",
-          "case_title": "星巴克美国门店刷卡小费提示引发顾客与员工争议",
-          "brand_or_entity": "Starbucks",
-          "event_year": "2022",
-          "source_market": "美国",
-          "target_market": "美国",
-          "what_happened": "星巴克在美国符合条件的门店推广信用卡小费功能，支付屏幕提供从1美元到5美元的小费建议。部分员工通过社交媒体反映当面要求顾客操作屏幕令人尴尬，消费者也对新增提示产生明显分歧。",
-          "business_impact": "新功能引发社交媒体争议及媒体报道，部分顾客认可便利性，另一些顾客反感支付压力。",
-          "localization_lesson": "即使在美国也应区分柜台服务与桌边服务，测试小费提示对顾客和收银员造成的压力。",
-          "source_url": "https://www.the-independent.com/life-style/starbucks-tips-screen-card-gratuity-tiktok-b2244046.html",
-          "source_domain": "www.the-independent.com",
-          "source_lang": "英语",
-          "evidence_tier": "T2 权威媒体/具名词条学术"
-        },
-        {
           "case_id": "case_2e1360e9dd37575f",
           "kp_id": "reczz28kfRzRHym2",
           "polarity": "positive",
@@ -13511,6 +13493,24 @@
           "source_domain": "www.bfmtv.com",
           "source_lang": "法语",
           "evidence_tier": "T2 权威媒体/具名词条学术"
+        },
+        {
+          "case_id": "case_e1ab357b81acc631",
+          "kp_id": "reczz28kfRzRHym2",
+          "polarity": "negative",
+          "case_category": "负向-法律判例",
+          "case_title": "纽约新银宫餐厅强制服务员与管理层分享小费被判承担责任",
+          "brand_or_entity": "New Silver Palace Restaurant及纽约南区联邦地区法院",
+          "event_year": "2002",
+          "source_market": "美国",
+          "target_market": "美国",
+          "what_happened": "纽约新银宫餐厅要求服务员将部分小费分给拥有企业权益或实际管理权限的人员。服务员提起诉讼，联邦地区法院审查人员持股关系、招聘解雇权限及小费分配制度后，就相关违法责任作出支持员工的简易判决。",
+          "business_impact": "餐厅被判承担违法分配小费的责任，员工获得追偿依据，具体损害赔偿留待后续程序确定。",
+          "localization_lesson": "美国餐饮小费池应校验参与者实际管理权限和所有权关系，防止管理人员通过岗位名称规避限制。",
+          "source_url": "https://law.justia.com/cases/federal/district-courts/FSupp2/246/220/2435328/",
+          "source_domain": "law.justia.com",
+          "source_lang": "英语",
+          "evidence_tier": "T1 一手法规/判例/官方公告"
         }
       ],
       "rules": [
@@ -14412,24 +14412,6 @@
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
-          "case_id": "case_6fe37ebf3b67482c",
-          "kp_id": "reczz28kfZOdG7mO",
-          "polarity": "negative",
-          "case_category": "负向-商业受挫",
-          "case_title": "EA《星球大战：前线2》内购风波致上线前撤功能且市值大跌",
-          "brand_or_entity": "Electronic Arts（EA）",
-          "event_year": "2017",
-          "source_market": "美国",
-          "target_market": "美国、全球",
-          "what_happened": "2017年EA在全价60美元的3A大作《星球大战：前线2》中深度绑定随机付费宝箱并赋予数值优势，引发欧美玩家大规模退订潮与多国监管介入审查，迫使EA在游戏全球正式上线前数小时紧急撤除全部微交易功能。",
-          "business_impact": "该事件重创游戏预期销量并彻底打乱服务型游戏长期创收节奏，导致EA股价单周下挫近一成，市值蒸发约31亿美元。",
-          "localization_lesson": "欧美核心主机与PC玩家对买断制叠加诱导氪金零容忍，跨区发行必须重构数值变现边界而非照搬高强度抽卡逻辑。",
-          "source_url": "https://www.forbes.com/sites/erikkain/2017/11/28/ea-shares-plummet-after-star-wars-battlefront-ii-loot-box-fiasco/",
-          "source_domain": "www.forbes.com",
-          "source_lang": "英语",
-          "evidence_tier": "T2 权威媒体/具名词条学术"
-        },
-        {
           "case_id": "case_1157f40cbb644724",
           "kp_id": "reczz28kfZOdG7mO",
           "polarity": "negative",
@@ -14444,6 +14426,24 @@
           "localization_lesson": "用零确认摩擦追求内购转化在欧美消费监管眼中属于非法暗黑诱导，不可逆扣款前必须设置显性意图校验。",
           "source_url": "https://www.ftc.gov/business-guidance/blog/2022/12/245-million-ftc-settlement-alleges-fortnite-owner-epic-games-used-digital-dark-patterns-charge",
           "source_domain": "www.ftc.gov",
+          "source_lang": "英语",
+          "evidence_tier": "T1 一手法规/判例/官方公告"
+        },
+        {
+          "case_id": "case_7b0c501d1577b405",
+          "kp_id": "reczz28kfZOdG7mO",
+          "polarity": "positive",
+          "case_category": "正向-产品成功",
+          "case_title": "苹果应用内购采用侧边键双击配合面容识别实现安全防误触确认",
+          "brand_or_entity": "苹果（Apple）",
+          "event_year": "2024",
+          "source_market": "美国",
+          "target_market": "全球",
+          "what_happened": "为杜绝单纯注视屏幕或单次误触引发无意识消费，苹果在系统级应用内购弹窗中强制要求用户先物理双击机身侧边按钮，随后再完成生物特征核验并辅以触觉震动与绿勾回执确认，从源头杜绝误扣。",
+          "business_impact": "在免去繁琐密码输入的同时几乎消除误触扣款投诉，成为全球移动支付兼顾效率与合规验证的标杆范式。",
+          "localization_lesson": "高风险资金交易需要适度引入刻意物理确认动作，既能满足欧美消费者保护要求又能稳固用户信任。",
+          "source_url": "https://www.apple.com/business-docs/FaceID_Security_Guide.pdf",
+          "source_domain": "www.apple.com",
           "source_lang": "英语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         }
@@ -14532,38 +14532,38 @@
           "evidence_tier": "T2 权威媒体/具名词条学术"
         },
         {
-          "case_id": "case_bcb1b5c7641bd934",
+          "case_id": "case_b1700a56bdff25ea",
           "kp_id": "reczz28kfZOdHEaf",
           "polarity": "positive",
           "case_category": "正向-营销成功",
-          "case_title": "《马力欧卡丁车 巡回赛》主动废除抽卡改明码直购",
-          "brand_or_entity": "Nintendo",
-          "event_year": "2022",
-          "source_market": "日本",
-          "target_market": "全球",
-          "what_happened": "任天堂于 2022 年主动宣布彻底移除热门手游《马力欧卡丁车 巡回赛》中延续三年的随机抽卡水管系统，改为全员可见、明码标价的直购商店，以放弃高波动随机消费换取对未成年及家庭用户的品牌安全保障。",
-          "business_impact": "虽削弱了单次脉冲式抽卡流水，却有效平息了核心粉丝对消费陷阱的长期诟病并护住了主品牌声誉。",
-          "localization_lesson": "当手游变现设计开始侵蚀全年龄主品牌好感度时，主动去随机化比盲目追求高客单价更具长期价值。",
-          "source_url": "https://nintendosoup.com/mario-kart-tour-reportedly-removing-gacha-system-in-future-update/",
-          "source_domain": "nintendosoup.com",
-          "source_lang": "英语",
-          "evidence_tier": "T2 权威媒体/具名词条学术"
+          "case_title": "网石《我独自升级》手游预注册两天突破百万",
+          "brand_or_entity": "Netmarble",
+          "event_year": "2024",
+          "source_market": "韩国",
+          "target_market": "日本及全球",
+          "what_happened": "网石为漫画IP改编游戏《我独自升级：ARISE》开启全球预注册，通过应用商店和电脑启动器接受预约，提供主角服装、装备与游戏货币等奖励，并为官网邮箱预约用户提供额外角色。",
+          "business_impact": "企业公告确认全球预注册人数在开放两天内突破100万，未将预约人数等同付费用户。",
+          "localization_lesson": "在IP手游上线前测试确定性角色和外观奖励的预约转化，分别追踪预约、安装及首次付费。",
+          "source_url": "https://prtimes.jp/main/html/rd/p/000002042.000007736.html",
+          "source_domain": "prtimes.jp",
+          "source_lang": "日语",
+          "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
-          "case_id": "case_9ab841bc2e8747b9",
+          "case_id": "case_c8fee2d83599993b",
           "kp_id": "reczz28kfZOdHEaf",
           "polarity": "negative",
           "case_category": "负向-公关灾难",
-          "case_title": "EA《星球大战：前线2》战利品箱逼氪引爆全球公关危机",
-          "brand_or_entity": "Electronic Arts",
-          "event_year": "2017",
-          "source_market": "美国",
+          "case_title": "卡普空《龙之信条2》首发内购拆卖便利功能遭全球差评轰炸",
+          "brand_or_entity": "Capcom",
+          "event_year": "2024",
+          "source_market": "日本",
           "target_market": "全球",
-          "what_happened": "2017年EA推出买断制射击游戏《星球大战：前线2》，却将核心战力卡片与卢克、达斯维达等经典角色锁进高随机战利品箱或漫长肝度中。面对玩家不满，EA社区团队在网络辩解称此举旨在提供成就感，引发全球玩家群嘲并创下社区史上最高点踩纪录。",
-          "business_impact": "EA被迫在游戏正式发售前几小时紧急关闭微交易系统，多国监管机构随之启动战利品箱涉赌调查，直接重创品牌口碑与首发商业预期。",
-          "localization_lesson": "在欧美主机核心买断制市场，绝不能将高强度随机抽卡与数值付费强行嫁接至全价作品，否则将直接触发社区反噬与合规审查。",
-          "source_url": "https://www.gamesindustry.biz/ea-suspends-micro-transactions-in-star-wars-battlefront-ii-hours-before-game-launch",
-          "source_domain": "www.gamesindustry.biz",
+          "what_happened": "2024年卡普空发售70美元单机大作《龙之信条2》，玩家在发售首日即发现商店上架大量便利性付费DLC，涵盖角色捏脸券、复活石、快速传送水晶与露营装备等。由于游戏内本身旅行受限，大量海外玩家质疑官方故意制造不便以兜售微交易。",
+          "business_impact": "游戏在PC平台遭遇大规模差评轰炸，评分跌至褒贬不一，迫使卡普空公开澄清这些道具均可在游戏内免费获取以平息舆情。",
+          "localization_lesson": "单机买断大作切忌在发售首日密集上架看似削弱核心体验的便利性微交易，海外玩家对全价再收费的容忍度远低于亚洲手游圈。",
+          "source_url": "https://www.businessinsider.com/star-wars-battlefront-2-electronic-arts-removes-microtransactions-2017-11",
+          "source_domain": "www.businessinsider.com",
           "source_lang": "英语",
           "evidence_tier": "T2 权威媒体/具名词条学术"
         },
@@ -15111,24 +15111,6 @@
       "primary_url": "https://www.taxi-heute.de/en/news/chinese-electric-cars-under-scrutiny-nio-es8-case-reveals-lot-about-data-data-privacy-and-connected-vehicles-32133.html",
       "cases": [
         {
-          "case_id": "case_4f384d174f457dc3",
-          "kp_id": "reczz28kfZbBkiiI",
-          "polarity": "negative",
-          "case_category": "负向-法律判例",
-          "case_title": "法国监管机构处罚Cityscoot每30秒采集一次骑行位置",
-          "brand_or_entity": "Cityscoot／法国国家信息与自由委员会",
-          "event_year": "2023",
-          "source_market": "法国",
-          "target_market": "法国",
-          "what_happened": "法国共享电动摩托车企业Cityscoot在租赁过程中每30秒采集一次车辆位置，并保存用户行程记录。法国数据保护监管机构认定，处理交通违法、客户投诉等经营目的不足以证明持续定位和保留全部轨迹的必要性。",
-          "business_impact": "监管机构对Cityscoot处以125000欧元罚款，持续定位及行程数据保存机制面临整改要求。",
-          "localization_lesson": "根据防盗、计费和事故处理分别设定定位频率与保存期限，验证能否用事件触发替代持续追踪。",
-          "source_url": "https://www.cnil.fr/sites/default/files/2024-05/cnil_44e_rapport_annuel_2023.pdf#page=80",
-          "source_domain": "www.cnil.fr",
-          "source_lang": "法语",
-          "evidence_tier": "T1 一手法规/判例/官方公告"
-        },
-        {
           "case_id": "case_98d1ed857b35da9f",
           "kp_id": "reczz28kfZbBkiiI",
           "polarity": "positive",
@@ -15216,6 +15198,24 @@
           "source_url": "https://www.volkswagen-newsroom.com/en/press-releases/chatgpt-is-now-available-in-many-volkswagen-models-18459",
           "source_domain": "www.volkswagen-newsroom.com",
           "source_lang": "英语",
+          "evidence_tier": "T1 一手法规/判例/官方公告"
+        },
+        {
+          "case_id": "case_ab2eb2a3abf74012",
+          "kp_id": "reczz28kfZbBkiiI",
+          "polarity": "positive",
+          "case_category": "正向-产品成功",
+          "case_title": "苹果在德国市场提供Siri设备端语音处理和离线指令",
+          "brand_or_entity": "Apple",
+          "event_year": "2021",
+          "source_market": "美国",
+          "target_market": "德国",
+          "what_happened": "苹果通过iOS 15在支持的设备和语言环境中引入Siri设备端语音处理，使请求音频默认留在本机，并允许用户在没有互联网连接时执行部分操作。德国官方更新说明列出了本地语音处理与离线请求能力。",
+          "business_impact": "兼容设备获得无需持续联网的语音交互能力，减少部分日常指令对云端处理服务的依赖。",
+          "localization_lesson": "为当地语言建立离线高频指令集，分别验证语音识别、指令执行及音频是否离开设备。",
+          "source_url": "https://support.apple.com/de-de/108051",
+          "source_domain": "support.apple.com",
+          "source_lang": "德语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         }
       ],
@@ -16692,20 +16692,38 @@
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
-          "case_id": "case_de25d7efb5a86e44",
+          "case_id": "case_68afb2acf92ab0c2",
           "kp_id": "reczz28mUqzMCDX1",
           "polarity": "positive",
           "case_category": "正向-营销成功",
-          "case_title": "Disney+美国广告订阅方案上线吸引百余广告主",
-          "brand_or_entity": "Disney+",
-          "event_year": "2022",
+          "case_title": "Instagram青少年账户保护机制获得美国家长积极评价",
+          "brand_or_entity": "Meta / Instagram",
+          "event_year": "2025",
           "source_market": "美国",
           "target_market": "美国",
-          "what_happened": "Disney+在美国推出较低价格的含广告订阅方案，同时保留无广告方案，为消费者提供明确的价格与广告体验选择。平台面向广告主推广品牌及文娱内容资源，并对儿童档案实施广告投放限制。",
-          "business_impact": "含广告方案在美国正式上线时即吸引超过100家广告主参与，覆盖多个主要商业类别。",
-          "localization_lesson": "在订阅营销中明确展示价格与广告体验差异，单独配置儿童档案的广告资格及商业内容限制。",
-          "source_url": "https://thewaltdisneycompany.com/news/ad-supported-disney-plan-launches-with-more-than-100-advertisers/",
-          "source_domain": "thewaltdisneycompany.com",
+          "what_happened": "Meta推广青少年账户，将隐私保护、陌生人联系限制和家长监督整合为默认产品配置。公司披露，94%的受访美国家长认为青少年账户具有帮助，全球13至15岁用户中有97%保留默认限制。",
+          "business_impact": "官方调查显示青少年安全卖点获得美国家长积极评价，未披露由此产生的付费转化。",
+          "localization_lesson": "面向美国家庭推广社交产品时，应展示可验证的默认保护措施，并分别衡量家长认可度与用户留存。",
+          "source_url": "https://about.fb.com/news/2025/04/introducing-new-built-in-restrictions-instagram-teen-accounts-expanding-facebook-messenger/?trk=article-ssr-frontend-pulse_little-text-block",
+          "source_domain": "about.fb.com",
+          "source_lang": "英语",
+          "evidence_tier": "T1 一手法规/判例/官方公告"
+        },
+        {
+          "case_id": "case_9ef3b7d4afa4500b",
+          "kp_id": "reczz28mUqzMCDX1",
+          "polarity": "negative",
+          "case_category": "负向-商业受挫",
+          "case_title": "Character.AI宣布向未成年人关闭开放式AI聊天",
+          "brand_or_entity": "Character.AI",
+          "event_year": "2025",
+          "source_market": "美国",
+          "target_market": "美国",
+          "what_happened": "Character.AI在评估青少年使用AI聊天的相关研究及监管机构、安全专家和家长反馈后，宣布取消未满18岁用户的开放式AI聊天能力。过渡期间先将每日聊天限制为两小时，再逐步缩短，同时开发替代创作体验。",
+          "business_impact": "平台宣布收缩未成年人核心聊天功能，并投入年龄识别及替代内容创作体验的开发。",
+          "localization_lesson": "陪伴型AI进入美国市场前应预设年龄分层、互动时长控制及高风险聊天功能的独立关闭能力。",
+          "source_url": "https://blog.character.ai/u18-chat-announcement/",
+          "source_domain": "blog.character.ai",
           "source_lang": "英语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
@@ -16744,24 +16762,6 @@
           "source_domain": "www.stateagreport.com",
           "source_lang": "英语",
           "evidence_tier": "T2 权威媒体/具名词条学术"
-        },
-        {
-          "case_id": "case_e3f113e92ebddaf3",
-          "kp_id": "reczz28mUqzMCDX1",
-          "polarity": "negative",
-          "case_category": "负向-法律判例",
-          "case_title": "Tilting Point《海绵宝宝》手游因误配广告SDK与年龄门禁被罚",
-          "brand_or_entity": "Tilting Point Media",
-          "event_year": "2024",
-          "source_market": "美国",
-          "target_market": "美国",
-          "what_happened": "2024年加州总检察长与洛杉矶检察官指控游戏发行商Tilting Point在《海绵宝宝》手游中明知有儿童玩家，仍未正确配置第三方广告追踪SDK导致非法共享儿童数据，且年龄校验默认填写早年出生年份诱导跳过审核。",
-          "business_impact": "公司支付50万美元和解金，并被勒令全面排查第三方广告SDK合规配置及重构年龄门禁弹窗。",
-          "localization_lesson": "年龄选择弹窗若预设成年出生年份会被认定为暗黑引导，且发行商须对第三方广告SDK合规负全责。",
-          "source_url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-la-city-attorney-feldstein-soto-announce-500000",
-          "source_domain": "oag.ca.gov",
-          "source_lang": "英语",
-          "evidence_tier": "T1 一手法规/判例/官方公告"
         }
       ],
       "rules": [
@@ -18278,24 +18278,6 @@
           "evidence_tier": "T2 权威媒体/具名词条学术"
         },
         {
-          "case_id": "case_969c77c98bf0a27a",
-          "kp_id": "reczz28mZm87pC5u",
-          "polarity": "negative",
-          "case_category": "负向-商业受挫",
-          "case_title": "Booking.com因虚假房源稀缺提示与隐藏费用遭英国监管整顿被迫重构展示流",
-          "brand_or_entity": "Booking.com / 英国CMA",
-          "event_year": "2019",
-          "source_market": "荷兰",
-          "target_market": "英国",
-          "what_happened": "英国竞争与市场管理局对在线订房行业展开执法行动，指出Booking.com等平台高频弹出仅剩1间房或多人正在浏览的施压文案制造虚假稀缺，并将高佣金酒店排在搜索前列且结账前隐藏必缴税费。平台最终签署正式合规承诺，全面整改房态提示并改用含税全包展示价格。",
-          "business_impact": "主流酒旅平台在英被迫整体下架误导性紧迫文案并取消隐藏税费套路，短期高转化催单漏斗失效。",
-          "localization_lesson": "OTA库存稀缺提示必须严格对应平台真实可售房量，且搜索默认排序与含税总价不得刻意误导比价。",
-          "source_url": "https://www.gov.uk/government/news/hotel-booking-sites-to-make-major-changes-after-cma-probe",
-          "source_domain": "www.gov.uk",
-          "source_lang": "英语",
-          "evidence_tier": "T1 一手法规/判例/官方公告"
-        },
-        {
           "case_id": "case_5ae462e721badb89",
           "kp_id": "reczz28mZm87pC5u",
           "polarity": "negative",
@@ -18310,6 +18292,24 @@
           "localization_lesson": "无限滚动与自动连播不再只是增长技巧，出海欧盟前必须将未成年人防沉迷与休息中断设为默认架构。",
           "source_url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act",
           "source_domain": "digital-strategy.ec.europa.eu",
+          "source_lang": "英语",
+          "evidence_tier": "T1 一手法规/判例/官方公告"
+        },
+        {
+          "case_id": "case_728f7b2a869827bc",
+          "kp_id": "reczz28mZm87pC5u",
+          "polarity": "negative",
+          "case_category": "负向-公关灾难",
+          "case_title": "Temu因大转盘强制抽奖与虚假折扣紧迫提示遭欧盟消费者监管点名整改",
+          "brand_or_entity": "Temu / 欧盟消费者保护合作网络 (CPC)",
+          "event_year": "2024-2025",
+          "source_market": "中国/爱尔兰",
+          "target_market": "欧盟",
+          "what_happened": "欧盟委员会与各国消费者保护合作网络联合点名跨境平台Temu，公开批评其利用虚拟大转盘强制游戏化弹窗、虚抬划线参考价以及虚假低库存催单诱导用户冲动消费，引发欧洲主流舆论广泛质疑。Temu随后向欧盟作出全面合规承诺，取消强制游戏化门槛与虚假稀缺标签。",
+          "business_impact": "平台被迫在欧盟全区下架大转盘等核心增长裂变玩法并整改标价逻辑，海外高增长模型承压。",
+          "localization_lesson": "亚洲社交电商惯用的游戏化弹窗与拼单倒计时出海欧洲前，须拆除强制抽奖门槛并经受价格溯源审计。",
+          "source_url": "https://transition-pathways.europa.eu/retail/news/online-marketplace-commits-end-fake-discounts-and-pressure-selling-after-eu-consumer",
+          "source_domain": "transition-pathways.europa.eu",
           "source_lang": "英语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         }
@@ -18652,156 +18652,156 @@
       ]
     },
     {
-      "kp_id": "reczz28pcXs0mKKT",
-      "summary": "在法国电商与SaaS运营中，用失灵AI机器人阻挡售后维权将触发双重监管重罚。法国数据保护机构CNIL与反欺诈总局DGCCRF建立联合执法协议，若客服AI故障或设计缺陷导致消费者无法行使退货与质保权利，企业将被认定为欺诈性商业行为并受行政处罚。",
+      "kp_id": "reczz28q69G3Hj0t",
+      "summary": "澳大利亚品牌Cygnett多款环形补光灯所附遥控器因纽扣电池仓固定不足遭到召回，补光灯主体仍可保留。企业为消费者提供采用螺钉锁定电池仓的新遥控器，并安排寄回旧件销毁，独立附件设计有效限定了召回更换范围。",
       "tier": "S 标杆必知",
       "impact_score": 95,
-      "theme": "K 社会议题与敏感区",
+      "theme": "H 家庭与教育",
       "regions": [
-        "法国"
+        "澳大利亚"
       ],
       "biz_scenes": [
-        "SaaS与AI产品",
+        "实体产品与硬件",
         "电商与零售"
       ],
       "mechanisms": [
         "明文法规 vs 日常惯例",
         "交易习惯、消费契约与互惠礼数"
       ],
-      "source_lang": "法语",
+      "source_lang": "英语",
       "evidence_tier": "T1 一手官方/判例/实证",
-      "primary_url": "https://www.cnil.fr/fr/protection-des-consommateurs-et-des-donnees-personnelles-la-cnil-et-la-dgccrf-cooperation",
+      "primary_url": "https://www.productsafety.gov.au/system/files/recall/Recall%20advertisement_2119.pdf",
       "cases": [
         {
-          "case_id": "case_e4088640c08b8d9a",
-          "kp_id": "reczz28pcXs0mKKT",
+          "case_id": "case_4ea3c09722709197",
+          "kp_id": "reczz28q69G3Hj0t",
           "polarity": "negative",
           "case_category": "负向-法律判例",
-          "case_title": "Shein因虚假促销与环保误导遭法国DGCCRF重罚四千万欧元",
-          "brand_or_entity": "Shein（ISEL运营主体）",
-          "event_year": "2025",
-          "source_market": "新加坡/中国跨境",
-          "target_market": "法国",
-          "what_happened": "法国反欺诈总局DGCCRF结束对2022至2023年期间商业行为的调查后，认定快时尚平台Shein运营方ISEL存在虚假降价促销行为，未遵守近30天最低参考价规定，同时发布误导性环保声明，遂对其开出4000万欧元行政罚单。",
-          "business_impact": "面临4000万欧元巨额罚款并被迫整改法国站价格展示与促销逻辑，合规成本大幅飙升。",
-          "localization_lesson": "出海法国电商切勿照搬虚假划线价与模糊环保话术，价格历史与宣传口径必须严格合乎法标。",
-          "source_url": "https://www.economie.gouv.fr/files/files/directions_services/dgccrf/media-document/cp-dgccrf-SHEIN-sanctionne-amende-40millions.pdf",
-          "source_domain": "www.economie.gouv.fr",
-          "source_lang": "法语",
-          "evidence_tier": "T1 一手法规/判例/官方公告"
+          "case_title": "澳洲零售商City Beach因售卖未锁仓纽扣电池饰品被重罚1400万澳元",
+          "brand_or_entity": "City Beach",
+          "event_year": "2024-2025",
+          "source_market": "澳大利亚",
+          "target_market": "澳大利亚",
+          "what_happened": "澳大利亚潮流零售商 City Beach 因在全澳门店及线上销售数万件含纽扣电池的发光玩具、饰品与钥匙扣，既未配备需工具开启的锁定电池仓，也未在包装印制合规急救警示语，遭澳大利亚竞争与消费者委员会起诉至联邦法院，成为纽扣电池强制标准首例司法判罚。",
+          "business_impact": "联邦法院裁定其缴纳1400万澳元巨额罚金并在上诉后维持原判，远超涉事低价小商品的自身营收规模。",
+          "localization_lesson": "含纽扣电池的附赠品或低客单价配件同样适用强制安全法规，零售商不能轻信上游供货商承诺而省略本地合规检测。",
+          "source_url": "https://www.thelawyermag.com/au/practice-areas/corporate-and-ma/federal-court-sets-14m-penalty-in-acccs-first-suit-for-breaches-of-button-battery-safety-standards/561001",
+          "source_domain": "www.thelawyermag.com",
+          "source_lang": "英语",
+          "evidence_tier": "T2 权威媒体/具名词条学术"
         },
         {
-          "case_id": "case_d941fdfab1963f06",
-          "kp_id": "reczz28pcXs0mKKT",
+          "case_id": "case_8a98d960171c428a",
+          "kp_id": "reczz28q69G3Hj0t",
           "polarity": "positive",
           "case_category": "正向-产品成功",
-          "case_title": "法国SaaS客服平台Crisp以聊天窗直办退货与物流追踪破局电商售后",
-          "brand_or_entity": "Crisp",
-          "event_year": "2024",
-          "source_market": "法国",
-          "target_market": "法国及欧美",
-          "what_happened": "创立于法国的SaaS客服平台Crisp深度适配电商与无头商城架构，将网页即时聊天、WhatsApp及社媒消息整合至统一工作台，其AI自动化代理不再只靠静态问答挡客，而是直接联动实时物流追踪与订单改退功能。",
-          "business_impact": "助力大批跨境及独立站电商在聊天窗口直接完成退换货与改单，减少客服工单积压并提升复购率。",
-          "localization_lesson": "客服AI不应充当退货拦路虎，而需打通订单与物流接口直接在对话内履行售后与质保流程。",
-          "source_url": "https://www.flozic.ai/blog/best-ecommerce-chatbots",
-          "source_domain": "www.flozic.ai",
+          "case_title": "金霸王在澳推行纽扣电池苦味涂层与剪刀级防儿童包装改造",
+          "brand_or_entity": "Duracell Australia",
+          "event_year": "2022",
+          "source_market": "美国",
+          "target_market": "澳大利亚",
+          "what_happened": "面对澳大利亚严苛的纽扣电池强制安全标准，金霸王在本地市场推出本体与包装双重防误吞改造方案。企业在硬币型纽扣电池正反两面涂覆无毒苦味剂以阻断幼童吞咽反射，并将吸塑泡壳加厚为需用剪刀剪开的防儿童开启结构，全面适配当地零售准入要求。",
+          "business_impact": "顺利通过澳大利亚强制标准合规审查并稳定占据商超货架份额，规避了千万澳元级的下架召回与诉讼风险。",
+          "localization_lesson": "针对高风险硬件配件，不应仅在说明书补充警告，而应从物理材料与包装结构层面同步完成本地合规改造。",
+          "source_url": "https://www.duracell.com.au/technology/lithium-coin-battery-safety/",
+          "source_domain": "www.duracell.com.au",
           "source_lang": "英语",
-          "evidence_tier": "T2 权威媒体/具名词条学术"
+          "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
-          "case_id": "case_c1d62bd786c18f9c",
-          "kp_id": "reczz28pcXs0mKKT",
-          "polarity": "positive",
-          "case_category": "正向-营销成功",
-          "case_title": "家乐福与迪卡侬依托AI个性化与市场架构提振法国转化",
-          "brand_or_entity": "Carrefour与Decathlon（家乐福与迪卡侬）",
-          "event_year": "2024",
-          "source_market": "法国",
-          "target_market": "法国",
-          "what_happened": "法国零售龙头家乐福与迪卡侬借助Mirakl等第三方平台架构，并将AI深度嵌入购物路径个性化推荐、库存协同与自动化客户关系管理，在法国本地高频电商场景中为买家提供贴合需求且履约透明的购买与售后体验。",
-          "business_impact": "显著扩大了平台长尾商品供给并提高复购转化率，巩固了两大品牌在法国电商市场的头部份额。",
-          "localization_lesson": "大型零售商推进AI自动化营销时，须同步夯实库存透明与售后关系管理才能沉淀长期复购。",
-          "source_url": "https://juble.io/marketplaces/fnac/",
-          "source_domain": "juble.io",
-          "source_lang": "英语",
-          "evidence_tier": "T2 权威媒体/具名词条学术"
-        },
-        {
-          "case_id": "case_34485cd09d9ef684",
-          "kp_id": "reczz28pcXs0mKKT",
+          "case_id": "case_ca1e41864ead7f4d",
+          "kp_id": "reczz28q69G3Hj0t",
           "polarity": "negative",
           "case_category": "负向-公关灾难",
-          "case_title": "法国AI助手Lucie上线即闹出荒诞数学与常识笑话被迫数日内紧急下线",
-          "brand_or_entity": "Linagora（Lucie AI）",
-          "event_year": "2025",
-          "source_market": "法国",
-          "target_market": "法国",
-          "what_happened": "法国软件商Linagora牵头推出的法国2030计划资助AI助手Lucie面向公众开放后，因缺少基础护栏在回答简单算术及常识问题时频出荒诞错误，迅速在法国社交媒体沦为群嘲对象，运营方不得不在上线数日后紧急关停下线。",
-          "business_impact": "上线数日即因基础逻辑错误遭全网群嘲被迫紧急下线停服，本土开源AI品牌公信力受挫。",
-          "localization_lesson": "在法国市场仓促上线未设严格输出护栏的对话AI，极易因荒诞错答引爆舆论反噬并迫使产品撤回。",
-          "source_url": "https://www.eweek.com/news/french-ai-chatbot-pulled/",
-          "source_domain": "www.eweek.com",
+          "case_title": "三星Galaxy Note 7在澳触发电池起火全面召回与航空公交封禁",
+          "brand_or_entity": "Samsung",
+          "event_year": "2016",
+          "source_market": "韩国",
+          "target_market": "澳大利亚",
+          "what_happened": "三星 Galaxy Note 7 智能手机因锂电池过热起火隐患在澳大利亚触发全面召回。由于多起燃损事件引发公共安全担忧，澳大利亚产品安全监管机构、多家航空公司及公共交通部门联合发布禁令，严禁旅客携带或托运该机型登机与乘车，迫使企业全网停售回收。",
+          "business_impact": "全澳终端库存与已售设备彻底下架销毁，核心旗舰系列被迫停产并承受巨额渠道退赔与品牌信任重创。",
+          "localization_lesson": "一旦便携硬件电池出现起火风险，航空与公共交通禁令会瞬间切断产品使用场景，企业必须具备整机全量逆向召回能力。",
+          "source_url": "https://www.productsafety.gov.au/about-us/product-safety-news/news/samsung-galaxy-note7",
+          "source_domain": "www.productsafety.gov.au",
           "source_lang": "英语",
-          "evidence_tier": "T2 权威媒体/具名词条学术"
+          "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
-          "case_id": "case_e62c985b3dc3ff8e",
-          "kp_id": "reczz28pcXs0mKKT",
+          "case_id": "case_ba57ebc566dd5b47",
+          "kp_id": "reczz28q69G3Hj0t",
           "polarity": "negative",
           "case_category": "负向-商业受挫",
-          "case_title": "法国三步退订强制令封堵订阅与客服迷宫并设最高七万五千欧罚金",
-          "brand_or_entity": "法国反欺诈总局DGCCRF",
-          "event_year": "2023",
-          "source_market": "法国",
-          "target_market": "法国",
-          "what_happened": "法国全面落地在线合同三步退订新规并由DGCCRF严查执行，要求所有支持线上签约的电商会员、流媒体与SaaS企业必须在页面永久显著展示退订功能且不得强制注册或用机器人层层挽留阻挠，违法企业每次最高可被处以75000欧元行政罚款。",
-          "business_impact": "依赖高摩擦挽留流程维持续费率的订阅业务流失率上升，并产生全站交互重构与合规审计成本。",
-          "localization_lesson": "进入法国市场的SaaS与订阅制电商必须将退订与售后入口置于显眼位置，严禁用AI拖延拦截。",
-          "source_url": "https://www.francenum.gouv.fr/guides-et-conseils/developpement-commercial/gestion-de-la-relation-client/resiliation-en-3-clics",
-          "source_domain": "www.francenum.gouv.fr",
-          "source_lang": "法语",
+          "case_title": "Cheap as Chips因塑料恐龙玩具缺警示标签遭召回",
+          "brand_or_entity": "Cheap as Chips (Palcove Pty Ltd)",
+          "event_year": "2024",
+          "source_market": "澳大利亚",
+          "target_market": "澳大利亚",
+          "what_happened": "2024年4月澳洲折扣连锁Cheap as Chips经供应商Palcove引入的塑料恐龙系列电动玩具被ACCC通报召回，虽然玩具内部使用纽扣电池，但外包装和本体未按澳洲强制信息标准印制规定的儿童误吞警示与急救指引。",
+          "business_impact": "平价日用零售渠道承担全店下架清退与消费者退款损失，供应商标签审核漏洞直接传导至零售端。",
+          "localization_lesson": "低客单价玩具切忌沿用未本地化的通用出口彩盒，进入澳洲前须强制核验正面警示图标与13 11 26急救信息。",
+          "source_url": "https://www.productsafety.gov.au/recalls/plastic-dinosaur-collection",
+          "source_domain": "www.productsafety.gov.au",
+          "source_lang": "英语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
-          "case_id": "case_692765aefdb99a23",
-          "kp_id": "reczz28pcXs0mKKT",
+          "case_id": "case_8ff7a42e657318d5",
+          "kp_id": "reczz28q69G3Hj0t",
           "polarity": "negative",
-          "case_category": "负向-法律判例",
-          "case_title": "亚马逊法国物流因过度算法监控员工遭CNIL与最高行政法院裁罚",
-          "brand_or_entity": "Amazon France Logistique",
-          "event_year": "2025",
+          "case_category": "负向-商业受挫",
+          "case_title": "苹果在澳因Error 53更新锁死第三方维修设备遭消费者法执法整改",
+          "brand_or_entity": "Apple Australia",
+          "event_year": "2016-2018",
           "source_market": "美国",
-          "target_market": "法国",
-          "what_happened": "法国数据保护机构CNIL认定亚马逊法国物流部门通过手持扫描仪过度监控仓储员工绩效，精确追踪秒级空闲时间并长期留存数据，对其罚款3200万欧元。企业上诉后，法国最高行政法院仍维持违法定性，仅将罚金调减至1500万欧元。",
-          "business_impact": "企业支付1500万欧元罚金并被迫废除高频算法绩效指标，仓储数字化管理与用工合规承压。",
-          "localization_lesson": "SaaS与自动化系统落地法国时，数据最小化与员工隐私红线不可逾越，否则将触发CNIL重罚。",
-          "source_url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2025-12-23/492830",
-          "source_domain": "www.conseil-etat.fr",
-          "source_lang": "法语",
+          "target_market": "澳大利亚",
+          "what_happened": "苹果公司在澳大利亚遭遇消费者保障执法冲击，起因是其系统更新触发的 Error 53 机制导致曾由第三方维修店更换部件的设备彻底无法使用，同时拒绝为部分故障设备履行《澳大利亚消费者法》规定的修理、换新或退款法定保障义务，遭到监管机构查处。",
+          "business_impact": "迫使企业修改当地售后政策并恢复受影响设备功能，并在澳大利亚面临更严格的消费者法定保修赔偿约束。",
+          "localization_lesson": "在消费者法定保障权严格的市场，硬件厂商不能以第三方维修为由单方面锁死设备或架空当地法定退换规则。",
+          "source_url": "https://www.accc.gov.au/media-release/rising-contacts-raise-concerns-about-electronics-and-whitegoods-sector-compliance-with-consumer-guarantee-rights",
+          "source_domain": "www.accc.gov.au",
+          "source_lang": "英语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
+        },
+        {
+          "case_id": "case_ec07c52612073b55",
+          "kp_id": "reczz28q69G3Hj0t",
+          "polarity": "negative",
+          "case_category": "负向-公关灾难",
+          "case_title": "AliExpress澳洲抽检全军覆没并因驳回投诉遭舆论批评",
+          "brand_or_entity": "AliExpress (澳洲站点)",
+          "event_year": "2025",
+          "source_market": "中国",
+          "target_market": "澳大利亚",
+          "what_happened": "2025年11月澳洲消保机构CHOICE购买并检测AliExpress平台上5款含纽扣电池儿童及新奇商品，发现全部违反澳洲强制标准，主因是缺少警示标签以及仓盖螺钉未做防脱设计。接到通报后AliExpress数小时内以缺乏依据为由驳回并拒绝申诉。",
+          "business_impact": "拒绝下架与强硬驳回的态度遭CHOICE公开点名批评并上报ACCC，严重冲击跨境平台在澳公信力并加剧监管修法呼声。",
+          "localization_lesson": "面对海外权威消保机构关于螺钉防脱与儿童安全缺陷的实测通报，平台若机械套用自动驳回机制将迅速升级为舆论危机。",
+          "source_url": "https://www.choice.com.au/babies-and-kids/children-and-safety/avoiding-common-dangers/articles/button-battery-safety-failures-online-marketplaces",
+          "source_domain": "www.choice.com.au",
+          "source_lang": "英语",
+          "evidence_tier": "T2 权威媒体/具名词条学术"
         }
       ],
       "rules": [
         {
-          "rule_id": "rule_45b91e267b79a706",
-          "rule_layer": "L3-AI与智能体行为",
-          "target_markets": "法国（及欧盟适用区）",
-          "applicable_vertical": "SaaS与AI产品 电商与零售",
-          "check_trigger": "上线或更新面向法国用户的AI客服机器人、售后工单系统、退换货及在线订阅退订流程前",
-          "test_step": "1.以法语在AI客服对话中输入退货、法定质保索赔或取消订阅指令并连续触发2次异常或未解决状态；2.核查订阅页面是否无需登录即可直达三步退订入口，并验证Cookie授权及促销价格界面是否存在不对称暗黑模式",
-          "acceptance_criteria": "AI客服须明示AI身份且在2轮未解决时100%露出直达人工客服或合法退货工单入口，不得出现死循环阻断；在线退订不超过3步且无诱导性视觉遮蔽；全流程符合CNIL与DGCCRF联合执法标准",
+          "rule_id": "rule_49c450180f4c0940",
+          "rule_layer": "L3-文化符号与合规红线",
+          "target_markets": "澳大利亚",
+          "applicable_vertical": "实体产品与硬件 电商与零售",
+          "check_trigger": "拟向澳大利亚市场销售或随主商品附赠任何内置纽扣或硬币型电池的电子主机、遥控器、智能标签或小型配件时触发",
+          "test_step": "1. 核查商品及全部附赠配件是否含纽扣电池，确认电池仓是否采用螺钉锁定或双动作工具开启设计并完成防跌落挤压测试；2. 核验外包装与说明书是否印制澳大利亚强制急救警示语及警示图标；3. 在BOM与售后备件架构中评估将含纽扣电池的遥控器等附件设为独立可替换SKU，以隔离潜在召回范围",
+          "acceptance_criteria": "所有含纽扣电池部件均通过独立物理防儿童开启锁定及警示标签核验，且附件具备独立可寄回替换的SKU编码与逆向销毁预案，确保异常召回不波及主产品",
           "triage_default": "配置化适配",
           "severity": "Critical"
         },
         {
-          "rule_id": "rule_4f5e723c140c27c2",
-          "rule_layer": "L3-AI与智能体行为",
-          "target_markets": "法国及欧盟",
-          "applicable_vertical": "SaaS与AI产品 电商与零售",
-          "check_trigger": "上线面向法国市场的电商平台、订阅制SaaS及AI客服/导购机器人前，以及法语版退订与售后流程改造时。",
-          "test_step": "在法语生产预发布环境中模拟三类高频售后测试：法定十四天撤回权退货、商品质保故障报修、订阅制套餐取消；核查AI客服连续两轮无法解决时是否自动提供直连人工入口，并检验价格展示页与退订按钮是否一步直达。",
-          "acceptance_criteria": "1. AI客服涉及退货、法定撤回权或质保请求时须直连工单或人工通道且24小时内可达；2. 价格与续费展示不得拆分隐藏费用，线上退订路径不超过3步；3. 生成式导购配置合规护栏，严禁擅自虚构折扣或售后承诺。",
-          "triage_default": "当地独立设计",
+          "rule_id": "rule_365ca37704d903b5",
+          "rule_layer": "L3-文化符号与合规红线",
+          "target_markets": "澳大利亚",
+          "applicable_vertical": "实体产品与硬件; 电商与零售",
+          "check_trigger": "面向澳大利亚零售门店或跨境电商平台上架任何含纽扣或硬币电池的商品及其附带遥控器、节日灯饰与玩具配件时",
+          "test_step": "核查每条SKU是否在首次供货前已完成澳洲强制安全与信息标准测试而非后补检测，校验主机与独立遥控器等附件的电池仓防儿童开启结构、独立防脱螺钉、防误吞警示标签及13 11 26中毒急救信息，并评估将纽扣电池模块隔离为可单独更换的独立附件",
+          "acceptance_criteria": "全部SKU在上市供货前取得完整预测试报告且警示信息无遗漏，附带遥控器采用螺钉锁固设计以支持缺陷时仅替换附件",
+          "triage_default": "全球统一改进",
           "severity": "Critical"
         }
       ]
@@ -18918,20 +18918,20 @@
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
-          "case_id": "case_b55f9b70e8e39b24",
+          "case_id": "case_d06b855ecdb1b03a",
           "kp_id": "reczz28q69Nc8NdO",
           "polarity": "positive",
-          "case_category": "正向-产品成功",
-          "case_title": "美联航在丹佛机场推出面向赶飞机旅客的快捷贵宾厅",
-          "brand_or_entity": "美国联合航空（United Airlines）",
+          "case_category": "正向-营销成功",
+          "case_title": "Pure Leaf在费城机场以节日休息厅推广茶饮调酒体验",
+          "brand_or_entity": "Pure Leaf Iced Tea",
           "event_year": "2022",
           "source_market": "美国",
           "target_market": "美国",
-          "what_happened": "美联航在丹佛国际机场开设United Club Fly，为没有时间进入传统贵宾厅长时间休息的合资格旅客提供快捷服务。旅客可以领取小吃、饮料及咖啡师制作的咖啡，随后直接前往登机口，形成不同于传统休闲空间的会员体验。",
-          "business_impact": "美联航正式落地美国航空公司首个此类快捷贵宾厅概念，将会员餐饮服务扩展至短暂停留场景。",
-          "localization_lesson": "按照当地机场转机时间和旅客停留需求划分服务区域，同时测试快捷领取、开放交流及安静休息流程。",
-          "source_url": "https://www.prnewswire.com/news-releases/united-customers-can-grab-and-go-at-new-airport-club-in-denver-301669645.html",
-          "source_domain": "www.prnewswire.com",
+          "what_happened": "Pure Leaf与费城国际机场合作推出首个节日主题休息厅，向所有持票旅客开放。品牌利用节假日出行压力设计安静休憩空间，并安排推广人员在高峰时段派发小礼物以及含酒精和无酒精茶饮调制配方卡。",
+          "business_impact": "品牌获得机场专属体验空间，活动覆盖2022年11月21日至2023年1月15日的节日出行季。",
+          "localization_lesson": "在美国机场开展饮品营销时，可将免费休憩服务与酒精及无酒精双版本配方体验结合。",
+          "source_url": "https://www.phl.org/newsroom/Pure-Leaf-Oasis-Lounge",
+          "source_domain": "www.phl.org",
           "source_lang": "英语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         }
