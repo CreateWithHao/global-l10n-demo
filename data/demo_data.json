@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-30 19:25 UTC",
+    "generated_at": "2026-12-30 22:24 UTC",
     "brand": "CreateWithHao · Global Business Expansion Pre-Flight & Strategy Engine",
     "master_db_stats": {
       "total_knowledge_points": 17474,
       "s_tier_knowledge_points": 12312,
-      "unique_canonical_cases": 205604,
-      "unique_canonical_urls": 196973,
-      "kp_case_links": 230691,
-      "total_cases_in_local_db": 205604,
-      "real_case_rows": 230691,
+      "unique_canonical_cases": 206861,
+      "unique_canonical_urls": 198276,
+      "kp_case_links": 232174,
+      "total_cases_in_local_db": 206861,
+      "real_case_rows": 232174,
       "kps_with_non_seed_cases": 17474,
-      "kps_with_all_four_quadrants": 16136,
-      "canonical_cases_with_t1_evidence": 87907,
-      "crawled_4quad_cases_in_local_db": 213217,
-      "unique_commercial_brands": 138369,
-      "unique_authoritative_domains": 60747,
-      "total_executable_rules": 39022,
+      "kps_with_all_four_quadrants": 16142,
+      "canonical_cases_with_t1_evidence": 88797,
+      "crawled_4quad_cases_in_local_db": 214700,
+      "unique_commercial_brands": 139526,
+      "unique_authoritative_domains": 61303,
+      "total_executable_rules": 39616,
       "canonical_regions": 224,
       "canonical_languages_incl_zh": 63,
       "commercial_verticals": 12
@@ -25,7 +25,7 @@
       "flagship_playbooks": 5,
       "flagship_kps": 54,
       "flagship_cases": 324,
-      "flagship_rules": 103,
+      "flagship_rules": 104,
       "exposure_ratio_pct": 0.31,
       "case_exposure_ratio_pct": 0.16
     }
@@ -720,7 +720,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 1465,
-        "master_matched_cases": 18276,
+        "master_matched_cases": 18356,
         "active_work_orders": 13
       },
       "verdict": {
@@ -2609,7 +2609,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 6258,
-        "master_matched_cases": 76405,
+        "master_matched_cases": 76905,
         "active_work_orders": 13
       },
       "verdict": {
@@ -4505,7 +4505,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 1995,
-        "master_matched_cases": 24577,
+        "master_matched_cases": 24729,
         "active_work_orders": 13
       },
       "verdict": {
@@ -5299,7 +5299,7 @@
           "test_step": "1. 审计全量数据流向图，核验是否存在非欧盟工程师、客服或关联方远程访问欧洲用户明文数据；2. 验证网站及App在用户点击同意前是否零投放非必要追踪Cookie，且点击全部拒绝后追踪脚本完全停止；3. 核查隐私政策与DSAR访问请求通道是否在法定时限内完整披露存储地与第三国传输依据。",
           "acceptance_criteria": "欧洲用户个人数据存储、处理及运维访问严格隔离在欧盟数据边界内或经由独立第三方审计网关脱敏；无明确同意前非必要Cookie投放数为0；隐私条款精准列明数据控制者、跨境传输机制及用户撤回与访问路径，杜绝未设当地实体即不适用GDPR的合规误区。",
           "execution_routing": "内部配置整改 + 目标国合规法务/持牌代理复核",
-          "meeting_line": "周会定调：NOYB（欧洲数字权利中心）（2025）已因同类问题遭遇法律判例；建议参考 Alibaba Cloud（阿里云） 的做法，按【当地独立设计】派单闭环，验收达标后放行。",
+          "meeting_line": "周会定调：NOYB（欧洲数字权利中心）（2025）已因同类问题遭遇法律判例；建议参考 Dreame Innovation Technology (Suzhou) Co., Ltd. 的做法，按【当地独立设计】派单闭环，验收达标后放行。",
           "default_status": "待裁决",
           "cases": [
             {
@@ -5321,20 +5321,20 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_9d9df960a25ec055",
+              "case_id": "case_780c511553099346",
               "kp_id": "reczz28kpYlwLOXX",
               "polarity": "positive",
               "case_category": "正向-产品成功",
-              "case_title": "阿里云通过欧洲区域数据驻留与欧盟云行为准则筑牢合规底座",
-              "brand_or_entity": "Alibaba Cloud（阿里云）",
-              "event_year": "2024",
+              "case_title": "追觅为欧盟应用用户设置德国存储并按设备解绑事件管理留存",
+              "brand_or_entity": "Dreame Innovation Technology (Suzhou) Co., Ltd.",
+              "event_year": "2026",
               "source_market": "中国",
-              "target_market": "欧盟与英国",
-              "what_happened": "阿里云在法兰克福、伦敦、巴黎及阿姆斯特丹部署欧洲本地数据中心节点，为欧盟及英国客户提供专属数据处理附录，允许企业锁定数据全程留存欧洲经济区内处理，并正式遵循欧盟云行为准则满足GDPR第28条及跨境传输规范。",
-              "business_impact": "助力中国出海企业与欧洲本土客户在云基础设施层通过隐私审计，稳固欧洲政企云业务拓展。",
-              "localization_lesson": "借力权威本地行业自律准则与区域节点锁定，能有效缓解出海云厂商面临的地缘信任壁垒。",
-              "source_url": "https://www.alibabacloud.com/en/trust-center/eu-cloud-coc?_p_lc=1",
-              "source_domain": "www.alibabacloud.com",
+              "target_market": "欧盟",
+              "what_happened": "追觅苏州公司在Dreamehome隐私政策中规定，受GDPR约束的欧盟用户数据存储于德国服务器，并按账户注销、设备解绑等事件划分留存期限。政策同时说明全球关联实体可能访问或接收数据，向缺少充分性认定的地区传输时可采用标准合同条款。",
+              "business_impact": "应用已公布德国存储安排及设备数据留存条件，政策仍允许符合相关条件的境外访问。",
+              "localization_lesson": "按设备解绑、账户注销和应用删除分别测试数据清除效果，同时独立核查关联公司的访问权限。",
+              "source_url": "https://protocol.dreame.tech/p2177/en/general_privacyPolicy.html",
+              "source_domain": "protocol.dreame.tech",
               "source_lang": "英语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
@@ -5393,20 +5393,20 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_dc28b076d17ca4de",
+              "case_id": "case_4ee3687c93666513",
               "kp_id": "reczz28kpYlwLOXX",
               "polarity": "positive",
               "case_category": "正向-产品成功",
-              "case_title": "AWS打造由欧盟居民独立运营且可断网自持的欧洲主权云",
-              "brand_or_entity": "AWS（亚马逊云科技欧洲主权云）",
-              "event_year": "2025",
-              "source_market": "美国",
-              "target_market": "欧盟与德国",
-              "what_happened": "面向欧洲公共部门与强监管行业，AWS推出物理与逻辑双重隔离的欧洲主权云分区，由位于德国的独立欧洲法人实体掌控，全员由驻欧盟的欧盟公民运维，拥有独立信任根并通过切断全球主干网连接的实景断网演练及C5、SOC 2审计。",
-              "business_impact": "消除非欧盟母公司远程管辖与运维依赖顾虑，赢得欧洲政府及金融等高敏感政企客户采购。",
-              "localization_lesson": "最高等级的数字主权合规要求实现法人主体、运维人员与底层架构的三重彻底本土隔离。",
-              "source_url": "https://aws.amazon.com/blogs/security/inside-a-successful-aws-european-sovereign-cloud-exercise-to-demonstrate-independent-operation/",
-              "source_domain": "aws.amazon.com",
+              "case_title": "华为运动健康将欧洲穿戴设备激活数据与一般健康服务分开披露",
+              "brand_or_entity": "Huawei Health / Aspiegel SE",
+              "event_year": "2021",
+              "source_market": "中国",
+              "target_market": "英国",
+              "what_happened": "华为运动健康英国版隐私声明明确应用由爱尔兰子公司Aspiegel SE提供。用户关联华为运动手表等设备后，激活及升级环节会向中国的华为终端有限公司共享序列号、设备版本及网络信息等，制造商仅为一般分析目的保存序列号。",
+              "business_impact": "穿戴设备激活及升级保留跨境数据通道，同时明确制造商用于一般分析的留存字段范围。",
+              "localization_lesson": "智能硬件进入欧洲时，应单独核查激活、固件更新和健康服务的数据去向及制造商留存字段。",
+              "source_url": "https://consumer.huawei.com/minisite/cloudservice/health-web/AspiegelGroup/b0/latest/privacy-statement-en-gb.htm",
+              "source_domain": "consumer.huawei.com",
               "source_lang": "英语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             }
@@ -6392,7 +6392,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 4469,
-        "master_matched_cases": 54277,
+        "master_matched_cases": 54648,
         "active_work_orders": 13
       },
       "verdict": {
@@ -6770,7 +6770,7 @@
           "test_step": "使用法国地区测试账户完整执行充值、随机结果生成、购买确认、放弃购买、再次抽取及物品转让流程。逐项记录真实货币成本、结果确定时间、概率披露、奖励可变现性和未成年人访问限制。分别核查赌博监管、可货币化数字物品游戏制度及消费者保护要求，并测试固定价格销售、购买前预览及关闭随机付费三种备选方案。",
           "acceptance_criteria": "所有随机付费功能均具有可追溯的法国适用法规分类和合规审查记录。购买前完整展示应披露的价格、概率及限制条件。采用预览方案时，实际交付物必须与预览一致，放弃购买不得自动扣款。涉及强制领取、可变现奖励或连续付费的机制须单独通过审查。不得将预览功能本身视为监管豁免依据，未通过审查的功能禁止在法国开放。",
           "execution_routing": "内部产研/运营参数开关配置（预计 1–3 人天）",
-          "meeting_line": "周会定调：Sony Interactive Entertainment / 奥地利最高法院（2024）已因同类问题遭遇法律判例；建议参考 Epic Games / Fortnite 的做法，按【配置化适配】派单闭环，验收达标后放行。",
+          "meeting_line": "周会定调：Sony Interactive Entertainment / 奥地利最高法院（2024）已因同类问题遭遇法律判例；建议参考 Riot Games 的做法，按【配置化适配】派单闭环，验收达标后放行。",
           "default_status": "排期采纳",
           "cases": [
             {
@@ -6792,20 +6792,20 @@
               "evidence_tier": "T2 权威媒体/具名词条学术"
             },
             {
-              "case_id": "case_465b99cdadb884c1",
+              "case_id": "case_2a8caecf3696448e",
               "kp_id": "reczz28mUr2ErHiq",
               "polarity": "positive",
               "case_category": "正向-产品成功",
-              "case_title": "堡垒之夜将付费随机羊驼改为购买前透视内容",
-              "brand_or_entity": "Epic Games / Fortnite",
-              "event_year": "2019",
+              "case_title": "《云顶之弈》保留随机抽取并增加指定商品兑换",
+              "brand_or_entity": "Riot Games",
+              "event_year": "2024",
               "source_market": "美国",
               "target_market": "法国",
-              "what_happened": "Epic Games在法国市场提供的《堡垒之夜》法语公告中宣布，7.30版本将使用虚拟货币购买的战利品羊驼改为可透视形式。玩家购买前即可查看具体内容和品质升级结果，若不满意，可以等待商店刷新。该机制属于全球产品调整。",
-              "business_impact": "付费羊驼保留原有商品定价机制，玩家获得购买前查看实际奖励和放弃交易的选择。",
-              "localization_lesson": "将随机结果生成提前到付款之前，同时提供免费等待刷新路径，避免消费者必须付费才能获知商品内容。",
-              "source_url": "https://www.fortnite.com/news/loot-unboxing?lang=fr",
-              "source_domain": "www.fortnite.com",
+              "what_happened": "拳头游戏在法国官网宣布，5月30日随14.11版本推出轮换商店，保留随机宝藏系统，同时允许玩家使用神话勋章兑换明确展示的稀有装饰品，并将原有保底进度折算成兑换货币。",
+              "business_impact": "玩家获得指定稀有商品的兑换渠道，既有抽取进度也获得迁移补偿。",
+              "localization_lesson": "法国区可将随机抽取与确定性兑换并行设计，明确展示兑换商品、成本和旧进度补偿。",
+              "source_url": "https://www.leagueoflegends.com/fr-fr/news/game-updates/tft-s-rotating-shop-coming-soon/",
+              "source_domain": "www.leagueoflegends.com",
               "source_lang": "法语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
@@ -7194,7 +7194,7 @@
           "test_step": "1. 导出断肢、内脏、伤口断面、处决、血液及性感服饰相关镜头清单。2. 按写实程度、镜头距离、持续时间和玩家可操控性逐项标注。3. 分别对照日本CERO、美国ESRB及韩国适用分级要求，由当地发行负责人复核。4. 制作高风险素材替换版本并完成送审。5. 使用当地账户验证商店分级、年龄限制、宣传素材与实际发行版本的一致性。",
           "acceptance_criteria": "全部高风险镜头均具有审查记录及处理结论；各目标平台所需评级或发行许可均已取得；商店标识与实际版本一致；未解决的高风险内容为零；未通过审核的地区不得开放预购或正式发行。",
           "execution_routing": "内部配置整改 + 目标国合规法务/持牌代理复核",
-          "meeting_line": "周会定调：Sony Interactive Entertainment（2024）已因同类问题遭遇法律判例；建议参考 SHIFT UP 的做法，按【配置化适配】派单闭环，验收达标后放行。",
+          "meeting_line": "周会定调：Sony Interactive Entertainment（2024）已因同类问题遭遇法律判例；建议参考 KONAMI 的做法，按【配置化适配】派单闭环，验收达标后放行。",
           "default_status": "待裁决",
           "cases": [
             {
@@ -7216,22 +7216,22 @@
               "evidence_tier": "T2 权威媒体/具名词条学术"
             },
             {
-              "case_id": "case_851556b1c1165479",
+              "case_id": "case_cb316b79d99e3899",
               "kp_id": "reczz28mEV9qKzQA",
               "polarity": "positive",
               "case_category": "正向-产品成功",
-              "case_title": "韩国《剑星》未经地区删减获得日本CERO D级",
-              "brand_or_entity": "SHIFT UP",
-              "event_year": "2024",
-              "source_market": "韩国",
-              "target_market": "日本",
-              "what_happened": "韩国开发商SHIFT UP推出的动作游戏《剑星》包含身体切割、血腥战斗和性感服饰等内容。开发商宣布各地区发行未经地区审查删减的版本，该作品在日本获得CERO D级，引发业界对分级尺度的讨论。",
-              "business_impact": "游戏获得日本17岁以上推荐分级，无须另外制作日本专属删减版本。",
-              "localization_lesson": "逐场景评估暴力表现形式与视觉细节，避免仅凭题材预判必须删减的内容。",
-              "source_url": "https://automaton-media.com/en/news/stellar-blades-uncensored-release-in-japan-prompts-criticism-of-rating-system/",
-              "source_domain": "automaton-media.com",
-              "source_lang": "英语",
-              "evidence_tier": "T2 权威媒体/具名词条学术"
+              "case_title": "《寂静岭f》确认日本与海外版本采用相同游戏内容",
+              "brand_or_entity": "KONAMI",
+              "event_year": "2025",
+              "source_market": "日本",
+              "target_market": "日本, 美国",
+              "what_happened": "科乐美针对心理恐怖游戏《寂静岭f》是否存在地区性表现限制的问题发布官方说明，明确日本版与海外版的游戏内容没有差异，各地区均未实施额外的表现限制，玩家能够获得相同的游戏体验。",
+              "business_impact": "该恐怖游戏实现跨地区统一内容发行，日本市场无需另行提供删减版游戏内容。",
+              "localization_lesson": "恐怖题材应逐作核查实际分级结果，确认统一版本可发行后再向消费者承诺内容一致。",
+              "source_url": "https://ja-support1.konami.com/hc/ja/articles/47831504698521-Q-%E5%9B%BD%E3%82%84%E5%9C%B0%E5%9F%9F%E3%81%AB%E3%82%88%E3%82%8B%E8%A1%A8%E7%8F%BE%E3%81%AE%E8%A6%8F%E5%88%B6%E3%81%AF%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%81%8B-SILENT-HILL-f",
+              "source_domain": "ja-support1.konami.com",
+              "source_lang": "日语",
+              "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
               "case_id": "case_0fba0e5596642728",
@@ -8203,20 +8203,20 @@
               "evidence_tier": "T2 权威媒体/具名词条学术"
             },
             {
-              "case_id": "case_465b99cdadb884c1",
+              "case_id": "case_2a8caecf3696448e",
               "kp_id": "reczz28mUr2ErHiq",
               "polarity": "positive",
               "case_category": "正向-产品成功",
-              "case_title": "堡垒之夜将付费随机羊驼改为购买前透视内容",
-              "brand_or_entity": "Epic Games / Fortnite",
-              "event_year": "2019",
+              "case_title": "《云顶之弈》保留随机抽取并增加指定商品兑换",
+              "brand_or_entity": "Riot Games",
+              "event_year": "2024",
               "source_market": "美国",
               "target_market": "法国",
-              "what_happened": "Epic Games在法国市场提供的《堡垒之夜》法语公告中宣布，7.30版本将使用虚拟货币购买的战利品羊驼改为可透视形式。玩家购买前即可查看具体内容和品质升级结果，若不满意，可以等待商店刷新。该机制属于全球产品调整。",
-              "business_impact": "付费羊驼保留原有商品定价机制，玩家获得购买前查看实际奖励和放弃交易的选择。",
-              "localization_lesson": "将随机结果生成提前到付款之前，同时提供免费等待刷新路径，避免消费者必须付费才能获知商品内容。",
-              "source_url": "https://www.fortnite.com/news/loot-unboxing?lang=fr",
-              "source_domain": "www.fortnite.com",
+              "what_happened": "拳头游戏在法国官网宣布，5月30日随14.11版本推出轮换商店，保留随机宝藏系统，同时允许玩家使用神话勋章兑换明确展示的稀有装饰品，并将原有保底进度折算成兑换货币。",
+              "business_impact": "玩家获得指定稀有商品的兑换渠道，既有抽取进度也获得迁移补偿。",
+              "localization_lesson": "法国区可将随机抽取与确定性兑换并行设计，明确展示兑换商品、成本和旧进度补偿。",
+              "source_url": "https://www.leagueoflegends.com/fr-fr/news/game-updates/tft-s-rotating-shop-coming-soon/",
+              "source_domain": "www.leagueoflegends.com",
               "source_lang": "法语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
@@ -8287,7 +8287,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 2487,
-        "master_matched_cases": 30748,
+        "master_matched_cases": 30962,
         "active_work_orders": 13
       },
       "verdict": {
@@ -9651,7 +9651,7 @@
           "test_step": "1. 审计全量数据流向图，核验是否存在非欧盟工程师、客服或关联方远程访问欧洲用户明文数据；2. 验证网站及App在用户点击同意前是否零投放非必要追踪Cookie，且点击全部拒绝后追踪脚本完全停止；3. 核查隐私政策与DSAR访问请求通道是否在法定时限内完整披露存储地与第三国传输依据。",
           "acceptance_criteria": "欧洲用户个人数据存储、处理及运维访问严格隔离在欧盟数据边界内或经由独立第三方审计网关脱敏；无明确同意前非必要Cookie投放数为0；隐私条款精准列明数据控制者、跨境传输机制及用户撤回与访问路径，杜绝未设当地实体即不适用GDPR的合规误区。",
           "execution_routing": "内部配置整改 + 目标国合规法务/持牌代理复核",
-          "meeting_line": "周会定调：NOYB（欧洲数字权利中心）（2025）已因同类问题遭遇法律判例；建议参考 Alibaba Cloud（阿里云） 的做法，按【当地独立设计】派单闭环，验收达标后放行。",
+          "meeting_line": "周会定调：NOYB（欧洲数字权利中心）（2025）已因同类问题遭遇法律判例；建议参考 Dreame Innovation Technology (Suzhou) Co., Ltd. 的做法，按【当地独立设计】派单闭环，验收达标后放行。",
           "default_status": "待裁决",
           "cases": [
             {
@@ -9673,20 +9673,20 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_9d9df960a25ec055",
+              "case_id": "case_780c511553099346",
               "kp_id": "reczz28kpYlwLOXX",
               "polarity": "positive",
               "case_category": "正向-产品成功",
-              "case_title": "阿里云通过欧洲区域数据驻留与欧盟云行为准则筑牢合规底座",
-              "brand_or_entity": "Alibaba Cloud（阿里云）",
-              "event_year": "2024",
+              "case_title": "追觅为欧盟应用用户设置德国存储并按设备解绑事件管理留存",
+              "brand_or_entity": "Dreame Innovation Technology (Suzhou) Co., Ltd.",
+              "event_year": "2026",
               "source_market": "中国",
-              "target_market": "欧盟与英国",
-              "what_happened": "阿里云在法兰克福、伦敦、巴黎及阿姆斯特丹部署欧洲本地数据中心节点，为欧盟及英国客户提供专属数据处理附录，允许企业锁定数据全程留存欧洲经济区内处理，并正式遵循欧盟云行为准则满足GDPR第28条及跨境传输规范。",
-              "business_impact": "助力中国出海企业与欧洲本土客户在云基础设施层通过隐私审计，稳固欧洲政企云业务拓展。",
-              "localization_lesson": "借力权威本地行业自律准则与区域节点锁定，能有效缓解出海云厂商面临的地缘信任壁垒。",
-              "source_url": "https://www.alibabacloud.com/en/trust-center/eu-cloud-coc?_p_lc=1",
-              "source_domain": "www.alibabacloud.com",
+              "target_market": "欧盟",
+              "what_happened": "追觅苏州公司在Dreamehome隐私政策中规定，受GDPR约束的欧盟用户数据存储于德国服务器，并按账户注销、设备解绑等事件划分留存期限。政策同时说明全球关联实体可能访问或接收数据，向缺少充分性认定的地区传输时可采用标准合同条款。",
+              "business_impact": "应用已公布德国存储安排及设备数据留存条件，政策仍允许符合相关条件的境外访问。",
+              "localization_lesson": "按设备解绑、账户注销和应用删除分别测试数据清除效果，同时独立核查关联公司的访问权限。",
+              "source_url": "https://protocol.dreame.tech/p2177/en/general_privacyPolicy.html",
+              "source_domain": "protocol.dreame.tech",
               "source_lang": "英语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
@@ -9745,20 +9745,20 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_dc28b076d17ca4de",
+              "case_id": "case_4ee3687c93666513",
               "kp_id": "reczz28kpYlwLOXX",
               "polarity": "positive",
               "case_category": "正向-产品成功",
-              "case_title": "AWS打造由欧盟居民独立运营且可断网自持的欧洲主权云",
-              "brand_or_entity": "AWS（亚马逊云科技欧洲主权云）",
-              "event_year": "2025",
-              "source_market": "美国",
-              "target_market": "欧盟与德国",
-              "what_happened": "面向欧洲公共部门与强监管行业，AWS推出物理与逻辑双重隔离的欧洲主权云分区，由位于德国的独立欧洲法人实体掌控，全员由驻欧盟的欧盟公民运维，拥有独立信任根并通过切断全球主干网连接的实景断网演练及C5、SOC 2审计。",
-              "business_impact": "消除非欧盟母公司远程管辖与运维依赖顾虑，赢得欧洲政府及金融等高敏感政企客户采购。",
-              "localization_lesson": "最高等级的数字主权合规要求实现法人主体、运维人员与底层架构的三重彻底本土隔离。",
-              "source_url": "https://aws.amazon.com/blogs/security/inside-a-successful-aws-european-sovereign-cloud-exercise-to-demonstrate-independent-operation/",
-              "source_domain": "aws.amazon.com",
+              "case_title": "华为运动健康将欧洲穿戴设备激活数据与一般健康服务分开披露",
+              "brand_or_entity": "Huawei Health / Aspiegel SE",
+              "event_year": "2021",
+              "source_market": "中国",
+              "target_market": "英国",
+              "what_happened": "华为运动健康英国版隐私声明明确应用由爱尔兰子公司Aspiegel SE提供。用户关联华为运动手表等设备后，激活及升级环节会向中国的华为终端有限公司共享序列号、设备版本及网络信息等，制造商仅为一般分析目的保存序列号。",
+              "business_impact": "穿戴设备激活及升级保留跨境数据通道，同时明确制造商用于一般分析的留存字段范围。",
+              "localization_lesson": "智能硬件进入欧洲时，应单独核查激活、固件更新和健康服务的数据去向及制造商留存字段。",
+              "source_url": "https://consumer.huawei.com/minisite/cloudservice/health-web/AspiegelGroup/b0/latest/privacy-statement-en-gb.htm",
+              "source_domain": "consumer.huawei.com",
               "source_lang": "英语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             }
@@ -10156,43 +10156,43 @@
   "region_vertical_counts": {
     "马来西亚": {
       "kps": 237,
-      "cases": 2990
+      "cases": 3023
     },
     "沙特阿拉伯": {
       "kps": 485,
-      "cases": 6246
+      "cases": 6300
     },
     "瑞典": {
       "kps": 329,
-      "cases": 4299
+      "cases": 4314
     },
     "澳大利亚": {
       "kps": 612,
-      "cases": 8135
+      "cases": 8171
     },
     "中国": {
       "kps": 2264,
-      "cases": 30050
+      "cases": 30287
     },
     "美国": {
       "kps": 6946,
-      "cases": 92353
+      "cases": 92899
     },
     "法国": {
       "kps": 1441,
-      "cases": 18983
+      "cases": 19109
     },
     "德国": {
       "kps": 1807,
-      "cases": 23942
+      "cases": 24069
     },
     "印度尼西亚": {
       "kps": 370,
-      "cases": 4815
+      "cases": 4847
     },
     "埃及": {
       "kps": 146,
-      "cases": 1868
+      "cases": 1888
     },
     "利比亚": {
       "kps": 3,
@@ -10200,11 +10200,11 @@
     },
     "尼泊尔": {
       "kps": 36,
-      "cases": 456
+      "cases": 463
     },
     "埃塞俄比亚": {
       "kps": 35,
-      "cases": 451
+      "cases": 452
     },
     "苏丹": {
       "kps": 2,
@@ -10216,39 +10216,39 @@
     },
     "日本": {
       "kps": 2573,
-      "cases": 34045
+      "cases": 34323
     },
     "尼日利亚": {
       "kps": 109,
-      "cases": 1452
+      "cases": 1455
     },
     "英国": {
       "kps": 2611,
-      "cases": 34915
+      "cases": 35103
     },
     "俄罗斯": {
       "kps": 160,
-      "cases": 2067
+      "cases": 2087
     },
     "萨摩亚": {
       "kps": 21,
-      "cases": 238
+      "cases": 240
     },
     "新西兰": {
       "kps": 160,
-      "cases": 2046
+      "cases": 2051
     },
     "丹麦": {
       "kps": 159,
-      "cases": 1991
+      "cases": 2010
     },
     "巴拿马": {
       "kps": 13,
-      "cases": 156
+      "cases": 154
     },
     "波多黎各": {
       "kps": 5,
-      "cases": 53
+      "cases": 55
     },
     "哥伦比亚": {
       "kps": 89,
@@ -10260,7 +10260,7 @@
     },
     "瑞士": {
       "kps": 292,
-      "cases": 3796
+      "cases": 3836
     },
     "俄罗斯帝国": {
       "kps": 1,
@@ -10272,31 +10272,31 @@
     },
     "以色列": {
       "kps": 130,
-      "cases": 1650
+      "cases": 1647
     },
     "巴勒斯坦": {
       "kps": 15,
-      "cases": 164
+      "cases": 165
     },
     "韩国": {
       "kps": 967,
-      "cases": 12737
+      "cases": 12873
     },
     "南非": {
       "kps": 118,
-      "cases": 1538
+      "cases": 1554
     },
     "芬兰": {
       "kps": 104,
-      "cases": 1352
+      "cases": 1364
     },
     "挪威": {
       "kps": 150,
-      "cases": 1907
+      "cases": 1928
     },
     "葡萄牙": {
       "kps": 119,
-      "cases": 1492
+      "cases": 1493
     },
     "北爱尔兰": {
       "kps": 6,
@@ -10304,43 +10304,43 @@
     },
     "印度": {
       "kps": 756,
-      "cases": 9923
+      "cases": 10027
     },
     "巴基斯坦": {
       "kps": 64,
-      "cases": 785
+      "cases": 799
     },
     "墨西哥": {
       "kps": 401,
-      "cases": 5197
+      "cases": 5193
     },
     "约旦": {
       "kps": 37,
-      "cases": 449
+      "cases": 450
     },
     "黎巴嫩": {
       "kps": 32,
-      "cases": 380
+      "cases": 376
     },
     "叙利亚": {
       "kps": 23,
-      "cases": 274
+      "cases": 284
     },
     "伊拉克": {
       "kps": 28,
-      "cases": 348
+      "cases": 349
     },
     "孟加拉国": {
       "kps": 55,
-      "cases": 674
+      "cases": 684
     },
     "加拿大": {
       "kps": 376,
-      "cases": 4900
+      "cases": 4942
     },
     "格陵兰": {
       "kps": 6,
-      "cases": 67
+      "cases": 66
     },
     "尼日尔": {
       "kps": 5,
@@ -10348,59 +10348,59 @@
     },
     "土耳其": {
       "kps": 156,
-      "cases": 2003
+      "cases": 2015
     },
     "泰国": {
       "kps": 249,
-      "cases": 3247
+      "cases": 3281
     },
     "菲律宾": {
       "kps": 122,
-      "cases": 1623
+      "cases": 1628
     },
     "比利时": {
       "kps": 161,
-      "cases": 2036
+      "cases": 2074
     },
     "阿尔及利亚": {
       "kps": 23,
-      "cases": 258
+      "cases": 264
     },
     "科特迪瓦": {
       "kps": 23,
-      "cases": 296
+      "cases": 297
     },
     "伊朗": {
       "kps": 74,
-      "cases": 903
+      "cases": 908
     },
     "摩洛哥": {
       "kps": 85,
-      "cases": 1090
+      "cases": 1099
     },
     "东帝汶": {
       "kps": 2,
-      "cases": 25
+      "cases": 24
     },
     "意大利": {
       "kps": 531,
-      "cases": 6986
+      "cases": 7026
     },
     "西班牙": {
       "kps": 526,
-      "cases": 6825
+      "cases": 6862
     },
     "缅甸": {
       "kps": 22,
-      "cases": 263
+      "cases": 267
     },
     "古巴": {
       "kps": 21,
-      "cases": 259
+      "cases": 256
     },
     "保加利亚": {
       "kps": 20,
-      "cases": 233
+      "cases": 238
     },
     "塞拉利昂": {
       "kps": 2,
@@ -10408,35 +10408,35 @@
     },
     "新加坡": {
       "kps": 296,
-      "cases": 3967
+      "cases": 4008
     },
     "中国台湾": {
       "kps": 105,
-      "cases": 1367
+      "cases": 1387
     },
     "阿联酋": {
       "kps": 456,
-      "cases": 5965
+      "cases": 6024
     },
     "爱尔兰": {
       "kps": 150,
-      "cases": 1937
+      "cases": 1948
     },
     "肯尼亚": {
       "kps": 84,
-      "cases": 1127
+      "cases": 1130
     },
     "奥地利": {
       "kps": 128,
-      "cases": 1626
+      "cases": 1650
     },
     "波兰": {
       "kps": 127,
-      "cases": 1680
+      "cases": 1678
     },
     "荷兰": {
       "kps": 365,
-      "cases": 4735
+      "cases": 4761
     },
     "立陶宛": {
       "kps": 16,
@@ -10444,11 +10444,11 @@
     },
     "阿根廷": {
       "kps": 155,
-      "cases": 2052
+      "cases": 2051
     },
     "苏格兰": {
       "kps": 14,
-      "cases": 164
+      "cases": 175
     },
     "赞比亚": {
       "kps": 7,
@@ -10456,7 +10456,7 @@
     },
     "吉尔吉斯斯坦": {
       "kps": 13,
-      "cases": 137
+      "cases": 136
     },
     "斐济": {
       "kps": 15,
@@ -10464,11 +10464,11 @@
     },
     "乌克兰": {
       "kps": 53,
-      "cases": 667
+      "cases": 679
     },
     "老挝": {
       "kps": 15,
-      "cases": 189
+      "cases": 190
     },
     "布隆迪": {
       "kps": 2,
@@ -10476,7 +10476,7 @@
     },
     "卢旺达": {
       "kps": 13,
-      "cases": 167
+      "cases": 170
     },
     "冈比亚": {
       "kps": 3,
@@ -10484,7 +10484,7 @@
     },
     "卢森堡": {
       "kps": 15,
-      "cases": 195
+      "cases": 199
     },
     "佛得角": {
       "kps": 7,
@@ -10496,35 +10496,35 @@
     },
     "克罗地亚": {
       "kps": 21,
-      "cases": 266
+      "cases": 268
     },
     "塞内加尔": {
       "kps": 24,
-      "cases": 302
+      "cases": 307
     },
     "罗马尼亚": {
       "kps": 21,
-      "cases": 275
+      "cases": 276
     },
     "希腊": {
       "kps": 70,
-      "cases": 911
+      "cases": 930
     },
     "欧盟": {
       "kps": 910,
-      "cases": 12722
+      "cases": 12714
     },
     "文莱": {
       "kps": 7,
-      "cases": 87
+      "cases": 93
     },
     "科威特": {
       "kps": 38,
-      "cases": 499
+      "cases": 502
     },
     "阿曼": {
       "kps": 18,
-      "cases": 213
+      "cases": 219
     },
     "根西岛": {
       "kps": 1,
@@ -10532,7 +10532,7 @@
     },
     "厄瓜多尔": {
       "kps": 14,
-      "cases": 181
+      "cases": 179
     },
     "加纳": {
       "kps": 47,
@@ -10544,7 +10544,7 @@
     },
     "巴西": {
       "kps": 474,
-      "cases": 6373
+      "cases": 6384
     },
     "贝宁": {
       "kps": 9,
@@ -10556,15 +10556,15 @@
     },
     "中国香港": {
       "kps": 104,
-      "cases": 1374
+      "cases": 1381
     },
     "英格兰": {
       "kps": 26,
-      "cases": 318
+      "cases": 332
     },
     "阿富汗": {
       "kps": 22,
-      "cases": 254
+      "cases": 255
     },
     "南斯拉夫": {
       "kps": 2,
@@ -10572,15 +10572,15 @@
     },
     "欧洲": {
       "kps": 331,
-      "cases": 4399
+      "cases": 4420
     },
     "卡塔尔": {
       "kps": 66,
-      "cases": 834
+      "cases": 851
     },
     "越南": {
       "kps": 173,
-      "cases": 2266
+      "cases": 2284
     },
     "百慕大": {
       "kps": 1,
@@ -10600,11 +10600,11 @@
     },
     "也门": {
       "kps": 3,
-      "cases": 37
+      "cases": 36
     },
     "冰岛": {
       "kps": 33,
-      "cases": 416
+      "cases": 420
     },
     "索马里": {
       "kps": 14,
@@ -10612,7 +10612,7 @@
     },
     "乌干达": {
       "kps": 16,
-      "cases": 213
+      "cases": 214
     },
     "坦桑尼亚": {
       "kps": 21,
@@ -10620,11 +10620,11 @@
     },
     "巴拉圭": {
       "kps": 7,
-      "cases": 80
+      "cases": 81
     },
     "牙买加": {
       "kps": 17,
-      "cases": 210
+      "cases": 212
     },
     "尼加拉瓜": {
       "kps": 1,
@@ -10636,7 +10636,7 @@
     },
     "柬埔寨": {
       "kps": 19,
-      "cases": 258
+      "cases": 262
     },
     "美属萨摩亚": {
       "kps": 1,
@@ -10648,15 +10648,15 @@
     },
     "捷克": {
       "kps": 60,
-      "cases": 768
+      "cases": 774
     },
     "智利": {
       "kps": 75,
-      "cases": 985
+      "cases": 983
     },
     "秘鲁": {
       "kps": 54,
-      "cases": 708
+      "cases": 709
     },
     "匈牙利": {
       "kps": 60,
@@ -10664,11 +10664,11 @@
     },
     "全球": {
       "kps": 706,
-      "cases": 9294
+      "cases": 9323
     },
     "危地马拉": {
       "kps": 12,
-      "cases": 142
+      "cases": 146
     },
     "布基纳法索": {
       "kps": 5,
@@ -10676,11 +10676,11 @@
     },
     "喀麦隆": {
       "kps": 14,
-      "cases": 168
+      "cases": 167
     },
     "马里": {
       "kps": 4,
-      "cases": 49
+      "cases": 51
     },
     "科摩罗": {
       "kps": 3,
@@ -10692,11 +10692,11 @@
     },
     "阿尔巴尼亚": {
       "kps": 8,
-      "cases": 102
+      "cases": 103
     },
     "马尔代夫": {
       "kps": 7,
-      "cases": 82
+      "cases": 86
     },
     "津巴布韦": {
       "kps": 7,
@@ -10704,7 +10704,7 @@
     },
     "朝鲜": {
       "kps": 7,
-      "cases": 86
+      "cases": 92
     },
     "斯里兰卡": {
       "kps": 31,
@@ -10712,7 +10712,7 @@
     },
     "蒙古": {
       "kps": 14,
-      "cases": 156
+      "cases": 161
     },
     "中国澳门": {
       "kps": 4,
@@ -10732,11 +10732,11 @@
     },
     "刚果（金）": {
       "kps": 12,
-      "cases": 139
+      "cases": 143
     },
     "爱沙尼亚": {
       "kps": 29,
-      "cases": 384
+      "cases": 383
     },
     "拉脱维亚": {
       "kps": 13,
@@ -10744,11 +10744,11 @@
     },
     "海地": {
       "kps": 10,
-      "cases": 112
+      "cases": 111
     },
     "塞尔维亚": {
       "kps": 28,
-      "cases": 361
+      "cases": 364
     },
     "科索沃": {
       "kps": 3,
@@ -10764,15 +10764,15 @@
     },
     "巴林": {
       "kps": 21,
-      "cases": 256
+      "cases": 259
     },
     "魁北克": {
       "kps": 3,
-      "cases": 32
+      "cases": 31
     },
     "阿塞拜疆": {
       "kps": 25,
-      "cases": 301
+      "cases": 306
     },
     "亚美尼亚": {
       "kps": 6,
@@ -10780,7 +10780,7 @@
     },
     "哈萨克斯坦": {
       "kps": 44,
-      "cases": 583
+      "cases": 588
     },
     "博茨瓦纳": {
       "kps": 6,
@@ -10788,7 +10788,7 @@
     },
     "委内瑞拉": {
       "kps": 11,
-      "cases": 123
+      "cases": 122
     },
     "泽西岛": {
       "kps": 2,
@@ -10812,7 +10812,7 @@
     },
     "中东": {
       "kps": 32,
-      "cases": 405
+      "cases": 413
     },
     "安道尔": {
       "kps": 1,
@@ -10820,7 +10820,7 @@
     },
     "威尔士": {
       "kps": 11,
-      "cases": 136
+      "cases": 143
     },
     "几内亚比绍": {
       "kps": 1,
@@ -10840,7 +10840,7 @@
     },
     "纽埃": {
       "kps": 2,
-      "cases": 23
+      "cases": 25
     },
     "乌兹别克斯坦": {
       "kps": 32,
@@ -10856,7 +10856,7 @@
     },
     "基里巴斯": {
       "kps": 2,
-      "cases": 21
+      "cases": 24
     },
     "马达加斯加": {
       "kps": 4,
@@ -10864,7 +10864,7 @@
     },
     "不丹": {
       "kps": 7,
-      "cases": 79
+      "cases": 85
     },
     "几内亚": {
       "kps": 2,
@@ -10872,7 +10872,7 @@
     },
     "库克群岛": {
       "kps": 1,
-      "cases": 10
+      "cases": 12
     },
     "苏里南": {
       "kps": 2,
@@ -10884,15 +10884,15 @@
     },
     "突尼斯": {
       "kps": 14,
-      "cases": 163
+      "cases": 168
     },
     "汤加": {
       "kps": 9,
-      "cases": 112
+      "cases": 116
     },
     "法属波利尼西亚": {
       "kps": 2,
-      "cases": 21
+      "cases": 22
     },
     "斯洛文尼亚": {
       "kps": 5,
@@ -10900,7 +10900,7 @@
     },
     "波黑": {
       "kps": 7,
-      "cases": 79
+      "cases": 80
     },
     "摩尔多瓦": {
       "kps": 1,
@@ -10944,7 +10944,7 @@
     },
     "塞浦路斯": {
       "kps": 11,
-      "cases": 130
+      "cases": 133
     },
     "圣皮埃尔和密克隆": {
       "kps": 1,
@@ -10988,7 +10988,7 @@
     },
     "多米尼加": {
       "kps": 5,
-      "cases": 56
+      "cases": 60
     },
     "北马其顿": {
       "kps": 5,
@@ -10996,7 +10996,7 @@
     },
     "乌拉圭": {
       "kps": 21,
-      "cases": 275
+      "cases": 272
     },
     "巴哈马": {
       "kps": 1,
@@ -11004,7 +11004,7 @@
     },
     "黑山": {
       "kps": 1,
-      "cases": 9
+      "cases": 12
     },
     "塞舌尔": {
       "kps": 1,
@@ -11012,7 +11012,7 @@
     },
     "非洲": {
       "kps": 8,
-      "cases": 97
+      "cases": 96
     },
     "北欧": {
       "kps": 7,
@@ -11020,7 +11020,7 @@
     },
     "斯洛伐克": {
       "kps": 13,
-      "cases": 167
+      "cases": 169
     },
     "东亚文化圈": {
       "kps": 6,
@@ -15750,20 +15750,20 @@
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
-          "case_id": "case_9d9df960a25ec055",
+          "case_id": "case_780c511553099346",
           "kp_id": "reczz28kpYlwLOXX",
           "polarity": "positive",
           "case_category": "正向-产品成功",
-          "case_title": "阿里云通过欧洲区域数据驻留与欧盟云行为准则筑牢合规底座",
-          "brand_or_entity": "Alibaba Cloud（阿里云）",
-          "event_year": "2024",
+          "case_title": "追觅为欧盟应用用户设置德国存储并按设备解绑事件管理留存",
+          "brand_or_entity": "Dreame Innovation Technology (Suzhou) Co., Ltd.",
+          "event_year": "2026",
           "source_market": "中国",
-          "target_market": "欧盟与英国",
-          "what_happened": "阿里云在法兰克福、伦敦、巴黎及阿姆斯特丹部署欧洲本地数据中心节点，为欧盟及英国客户提供专属数据处理附录，允许企业锁定数据全程留存欧洲经济区内处理，并正式遵循欧盟云行为准则满足GDPR第28条及跨境传输规范。",
-          "business_impact": "助力中国出海企业与欧洲本土客户在云基础设施层通过隐私审计，稳固欧洲政企云业务拓展。",
-          "localization_lesson": "借力权威本地行业自律准则与区域节点锁定，能有效缓解出海云厂商面临的地缘信任壁垒。",
-          "source_url": "https://www.alibabacloud.com/en/trust-center/eu-cloud-coc?_p_lc=1",
-          "source_domain": "www.alibabacloud.com",
+          "target_market": "欧盟",
+          "what_happened": "追觅苏州公司在Dreamehome隐私政策中规定，受GDPR约束的欧盟用户数据存储于德国服务器，并按账户注销、设备解绑等事件划分留存期限。政策同时说明全球关联实体可能访问或接收数据，向缺少充分性认定的地区传输时可采用标准合同条款。",
+          "business_impact": "应用已公布德国存储安排及设备数据留存条件，政策仍允许符合相关条件的境外访问。",
+          "localization_lesson": "按设备解绑、账户注销和应用删除分别测试数据清除效果，同时独立核查关联公司的访问权限。",
+          "source_url": "https://protocol.dreame.tech/p2177/en/general_privacyPolicy.html",
+          "source_domain": "protocol.dreame.tech",
           "source_lang": "英语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
@@ -15822,20 +15822,20 @@
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
-          "case_id": "case_dc28b076d17ca4de",
+          "case_id": "case_4ee3687c93666513",
           "kp_id": "reczz28kpYlwLOXX",
           "polarity": "positive",
           "case_category": "正向-产品成功",
-          "case_title": "AWS打造由欧盟居民独立运营且可断网自持的欧洲主权云",
-          "brand_or_entity": "AWS（亚马逊云科技欧洲主权云）",
-          "event_year": "2025",
-          "source_market": "美国",
-          "target_market": "欧盟与德国",
-          "what_happened": "面向欧洲公共部门与强监管行业，AWS推出物理与逻辑双重隔离的欧洲主权云分区，由位于德国的独立欧洲法人实体掌控，全员由驻欧盟的欧盟公民运维，拥有独立信任根并通过切断全球主干网连接的实景断网演练及C5、SOC 2审计。",
-          "business_impact": "消除非欧盟母公司远程管辖与运维依赖顾虑，赢得欧洲政府及金融等高敏感政企客户采购。",
-          "localization_lesson": "最高等级的数字主权合规要求实现法人主体、运维人员与底层架构的三重彻底本土隔离。",
-          "source_url": "https://aws.amazon.com/blogs/security/inside-a-successful-aws-european-sovereign-cloud-exercise-to-demonstrate-independent-operation/",
-          "source_domain": "aws.amazon.com",
+          "case_title": "华为运动健康将欧洲穿戴设备激活数据与一般健康服务分开披露",
+          "brand_or_entity": "Huawei Health / Aspiegel SE",
+          "event_year": "2021",
+          "source_market": "中国",
+          "target_market": "英国",
+          "what_happened": "华为运动健康英国版隐私声明明确应用由爱尔兰子公司Aspiegel SE提供。用户关联华为运动手表等设备后，激活及升级环节会向中国的华为终端有限公司共享序列号、设备版本及网络信息等，制造商仅为一般分析目的保存序列号。",
+          "business_impact": "穿戴设备激活及升级保留跨境数据通道，同时明确制造商用于一般分析的留存字段范围。",
+          "localization_lesson": "智能硬件进入欧洲时，应单独核查激活、固件更新和健康服务的数据去向及制造商留存字段。",
+          "source_url": "https://consumer.huawei.com/minisite/cloudservice/health-web/AspiegelGroup/b0/latest/privacy-statement-en-gb.htm",
+          "source_domain": "consumer.huawei.com",
           "source_lang": "英语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         }
@@ -16219,22 +16219,22 @@
           "evidence_tier": "T2 权威媒体/具名词条学术"
         },
         {
-          "case_id": "case_851556b1c1165479",
+          "case_id": "case_cb316b79d99e3899",
           "kp_id": "reczz28mEV9qKzQA",
           "polarity": "positive",
           "case_category": "正向-产品成功",
-          "case_title": "韩国《剑星》未经地区删减获得日本CERO D级",
-          "brand_or_entity": "SHIFT UP",
-          "event_year": "2024",
-          "source_market": "韩国",
-          "target_market": "日本",
-          "what_happened": "韩国开发商SHIFT UP推出的动作游戏《剑星》包含身体切割、血腥战斗和性感服饰等内容。开发商宣布各地区发行未经地区审查删减的版本，该作品在日本获得CERO D级，引发业界对分级尺度的讨论。",
-          "business_impact": "游戏获得日本17岁以上推荐分级，无须另外制作日本专属删减版本。",
-          "localization_lesson": "逐场景评估暴力表现形式与视觉细节，避免仅凭题材预判必须删减的内容。",
-          "source_url": "https://automaton-media.com/en/news/stellar-blades-uncensored-release-in-japan-prompts-criticism-of-rating-system/",
-          "source_domain": "automaton-media.com",
-          "source_lang": "英语",
-          "evidence_tier": "T2 权威媒体/具名词条学术"
+          "case_title": "《寂静岭f》确认日本与海外版本采用相同游戏内容",
+          "brand_or_entity": "KONAMI",
+          "event_year": "2025",
+          "source_market": "日本",
+          "target_market": "日本, 美国",
+          "what_happened": "科乐美针对心理恐怖游戏《寂静岭f》是否存在地区性表现限制的问题发布官方说明，明确日本版与海外版的游戏内容没有差异，各地区均未实施额外的表现限制，玩家能够获得相同的游戏体验。",
+          "business_impact": "该恐怖游戏实现跨地区统一内容发行，日本市场无需另行提供删减版游戏内容。",
+          "localization_lesson": "恐怖题材应逐作核查实际分级结果，确认统一版本可发行后再向消费者承诺内容一致。",
+          "source_url": "https://ja-support1.konami.com/hc/ja/articles/47831504698521-Q-%E5%9B%BD%E3%82%84%E5%9C%B0%E5%9F%9F%E3%81%AB%E3%82%88%E3%82%8B%E8%A1%A8%E7%8F%BE%E3%81%AE%E8%A6%8F%E5%88%B6%E3%81%AF%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%81%8B-SILENT-HILL-f",
+          "source_domain": "ja-support1.konami.com",
+          "source_lang": "日语",
+          "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
           "case_id": "case_0fba0e5596642728",
@@ -16319,6 +16319,17 @@
           "test_step": "1. 导出断肢、内脏、伤口断面、处决、血液及性感服饰相关镜头清单。2. 按写实程度、镜头距离、持续时间和玩家可操控性逐项标注。3. 分别对照日本CERO、美国ESRB及韩国适用分级要求，由当地发行负责人复核。4. 制作高风险素材替换版本并完成送审。5. 使用当地账户验证商店分级、年龄限制、宣传素材与实际发行版本的一致性。",
           "acceptance_criteria": "全部高风险镜头均具有审查记录及处理结论；各目标平台所需评级或发行许可均已取得；商店标识与实际版本一致；未解决的高风险内容为零；未通过审核的地区不得开放预购或正式发行。",
           "triage_default": "配置化适配",
+          "severity": "Critical"
+        },
+        {
+          "rule_id": "rule_7ec043f6acadb127",
+          "rule_layer": "L3-文化符号与合规红线",
+          "target_markets": "日本, 美国, 韩国",
+          "applicable_vertical": "游戏与文娱IP, 品牌与公关",
+          "check_trigger": "游戏包含断肢、内脏、创面特写、裸体、性暗示、隐藏成人内容或跨地区统一发行承诺时。",
+          "test_step": "按日本CERO、美国ESRB及韩国适用分级渠道分别建立内容清单，逐项记录暴力对象、断面细节、镜头持续时间、交互方式及隐藏资源。提交对应地区和平台的实际发行版本，核对评级结果、商店描述、预约宣传及下载内容，并验证地区版本切换与退款预案。",
+          "acceptance_criteria": "所有目标渠道均取得所需评级或准入确认，发行包与送审内容一致，敏感资源全部完成披露，宣传内容与实际版本差异相符，任何尚未取得准入确认的版本不得承诺无删减发行。",
+          "triage_default": "暂缓并验证",
           "severity": "Critical"
         }
       ]
@@ -16829,20 +16840,20 @@
           "evidence_tier": "T2 权威媒体/具名词条学术"
         },
         {
-          "case_id": "case_465b99cdadb884c1",
+          "case_id": "case_2a8caecf3696448e",
           "kp_id": "reczz28mUr2ErHiq",
           "polarity": "positive",
           "case_category": "正向-产品成功",
-          "case_title": "堡垒之夜将付费随机羊驼改为购买前透视内容",
-          "brand_or_entity": "Epic Games / Fortnite",
-          "event_year": "2019",
+          "case_title": "《云顶之弈》保留随机抽取并增加指定商品兑换",
+          "brand_or_entity": "Riot Games",
+          "event_year": "2024",
           "source_market": "美国",
           "target_market": "法国",
-          "what_happened": "Epic Games在法国市场提供的《堡垒之夜》法语公告中宣布，7.30版本将使用虚拟货币购买的战利品羊驼改为可透视形式。玩家购买前即可查看具体内容和品质升级结果，若不满意，可以等待商店刷新。该机制属于全球产品调整。",
-          "business_impact": "付费羊驼保留原有商品定价机制，玩家获得购买前查看实际奖励和放弃交易的选择。",
-          "localization_lesson": "将随机结果生成提前到付款之前，同时提供免费等待刷新路径，避免消费者必须付费才能获知商品内容。",
-          "source_url": "https://www.fortnite.com/news/loot-unboxing?lang=fr",
-          "source_domain": "www.fortnite.com",
+          "what_happened": "拳头游戏在法国官网宣布，5月30日随14.11版本推出轮换商店，保留随机宝藏系统，同时允许玩家使用神话勋章兑换明确展示的稀有装饰品，并将原有保底进度折算成兑换货币。",
+          "business_impact": "玩家获得指定稀有商品的兑换渠道，既有抽取进度也获得迁移补偿。",
+          "localization_lesson": "法国区可将随机抽取与确定性兑换并行设计，明确展示兑换商品、成本和旧进度补偿。",
+          "source_url": "https://www.leagueoflegends.com/fr-fr/news/game-updates/tft-s-rotating-shop-coming-soon/",
+          "source_domain": "www.leagueoflegends.com",
           "source_lang": "法语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
