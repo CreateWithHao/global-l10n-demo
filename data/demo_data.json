@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-30 22:24 UTC",
+    "generated_at": "2026-12-31 01:25 UTC",
     "brand": "CreateWithHao · Global Business Expansion Pre-Flight & Strategy Engine",
     "master_db_stats": {
       "total_knowledge_points": 17474,
       "s_tier_knowledge_points": 12312,
-      "unique_canonical_cases": 206861,
-      "unique_canonical_urls": 198276,
-      "kp_case_links": 232174,
-      "total_cases_in_local_db": 206861,
-      "real_case_rows": 232174,
+      "unique_canonical_cases": 208143,
+      "unique_canonical_urls": 199583,
+      "kp_case_links": 233707,
+      "total_cases_in_local_db": 208143,
+      "real_case_rows": 233707,
       "kps_with_non_seed_cases": 17474,
-      "kps_with_all_four_quadrants": 16142,
-      "canonical_cases_with_t1_evidence": 88797,
-      "crawled_4quad_cases_in_local_db": 214700,
-      "unique_commercial_brands": 139526,
-      "unique_authoritative_domains": 61303,
-      "total_executable_rules": 39616,
+      "kps_with_all_four_quadrants": 16172,
+      "canonical_cases_with_t1_evidence": 89623,
+      "crawled_4quad_cases_in_local_db": 216233,
+      "unique_commercial_brands": 140717,
+      "unique_authoritative_domains": 61776,
+      "total_executable_rules": 40212,
       "canonical_regions": 224,
       "canonical_languages_incl_zh": 63,
       "commercial_verticals": 12
@@ -720,7 +720,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 1465,
-        "master_matched_cases": 18356,
+        "master_matched_cases": 18410,
         "active_work_orders": 13
       },
       "verdict": {
@@ -2609,7 +2609,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 6258,
-        "master_matched_cases": 76905,
+        "master_matched_cases": 77426,
         "active_work_orders": 13
       },
       "verdict": {
@@ -4505,7 +4505,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 1995,
-        "master_matched_cases": 24729,
+        "master_matched_cases": 24787,
         "active_work_orders": 13
       },
       "verdict": {
@@ -6202,21 +6202,21 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_7611664c684574e8",
+              "case_id": "case_f272bad4a959e9ec",
               "kp_id": "reczz28kUYO4amqU",
               "polarity": "negative",
               "case_category": "负向-公关灾难",
-              "case_title": "Groupon日本因促销图文与实际御节料理严重不符爆发全网公关危机",
-              "brand_or_entity": "Groupon Japan",
-              "event_year": "2011",
-              "source_market": "美国",
+              "case_title": "Cookpad以滑动导航替换直接入口后遭大量一星评价",
+              "brand_or_entity": "Cookpad",
+              "event_year": "2013",
+              "source_market": "日本",
               "target_market": "日本",
-              "what_happened": "美国团购网站Groupon在进入日本后推行高折扣促销页面，但2011年新年上线合作的Bird Cafe御节料理礼盒在配送延迟且实物分量寒酸、与页面精修大图落差巨大后引爆日本舆论哗然，迫使创始人出面录制视频致歉。",
-              "business_impact": "品牌在日本市场陷入信任危机并长期业绩承压，最终逐步退出日本本土团购市场。",
-              "localization_lesson": "日本用户将商品详情页视为具有契约效力的精确承诺，图文展示与履约细节任何偏差都会彻底摧毁品牌信任。",
-              "source_url": "https://japantoday.com/category/national/groupon-ceo-apologizes-to-japanese-customers-for-osechi-mess-up",
-              "source_domain": "japantoday.com",
-              "source_lang": "英语",
+              "what_happened": "日本食谱平台Cookpad重构苹果手机应用，将原来直接可见的搜索、收藏夹等底部按钮改为标签与左右滑动导航，同时撤销部分旧功能。大量老用户对操作习惯被打乱表示不满，在应用商店集中提交低分评价。",
+              "business_impact": "截至当年3月底，应用累计评价仍以一星为主，技术负责人公开承诺持续改善。",
+              "localization_lesson": "将常用文字入口改为隐藏手势前，应验证日本老用户能否在无教程情况下快速完成原有任务。",
+              "source_url": "https://www.itmedia.co.jp/news/article/1304/02/1130402033/",
+              "source_domain": "www.itmedia.co.jp",
+              "source_lang": "日语",
               "evidence_tier": "T2 权威媒体/具名词条学术"
             },
             {
@@ -6392,7 +6392,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 4469,
-        "master_matched_cases": 54648,
+        "master_matched_cases": 55071,
         "active_work_orders": 13
       },
       "verdict": {
@@ -8287,7 +8287,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 2487,
-        "master_matched_cases": 30962,
+        "master_matched_cases": 31105,
         "active_work_orders": 13
       },
       "verdict": {
@@ -9287,21 +9287,21 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_7611664c684574e8",
+              "case_id": "case_f272bad4a959e9ec",
               "kp_id": "reczz28kUYO4amqU",
               "polarity": "negative",
               "case_category": "负向-公关灾难",
-              "case_title": "Groupon日本因促销图文与实际御节料理严重不符爆发全网公关危机",
-              "brand_or_entity": "Groupon Japan",
-              "event_year": "2011",
-              "source_market": "美国",
+              "case_title": "Cookpad以滑动导航替换直接入口后遭大量一星评价",
+              "brand_or_entity": "Cookpad",
+              "event_year": "2013",
+              "source_market": "日本",
               "target_market": "日本",
-              "what_happened": "美国团购网站Groupon在进入日本后推行高折扣促销页面，但2011年新年上线合作的Bird Cafe御节料理礼盒在配送延迟且实物分量寒酸、与页面精修大图落差巨大后引爆日本舆论哗然，迫使创始人出面录制视频致歉。",
-              "business_impact": "品牌在日本市场陷入信任危机并长期业绩承压，最终逐步退出日本本土团购市场。",
-              "localization_lesson": "日本用户将商品详情页视为具有契约效力的精确承诺，图文展示与履约细节任何偏差都会彻底摧毁品牌信任。",
-              "source_url": "https://japantoday.com/category/national/groupon-ceo-apologizes-to-japanese-customers-for-osechi-mess-up",
-              "source_domain": "japantoday.com",
-              "source_lang": "英语",
+              "what_happened": "日本食谱平台Cookpad重构苹果手机应用，将原来直接可见的搜索、收藏夹等底部按钮改为标签与左右滑动导航，同时撤销部分旧功能。大量老用户对操作习惯被打乱表示不满，在应用商店集中提交低分评价。",
+              "business_impact": "截至当年3月底，应用累计评价仍以一星为主，技术负责人公开承诺持续改善。",
+              "localization_lesson": "将常用文字入口改为隐藏手势前，应验证日本老用户能否在无教程情况下快速完成原有任务。",
+              "source_url": "https://www.itmedia.co.jp/news/article/1304/02/1130402033/",
+              "source_domain": "www.itmedia.co.jp",
+              "source_lang": "日语",
               "evidence_tier": "T2 权威媒体/具名词条学术"
             },
             {
@@ -10156,55 +10156,55 @@
   "region_vertical_counts": {
     "马来西亚": {
       "kps": 237,
-      "cases": 3023
+      "cases": 3015
     },
     "沙特阿拉伯": {
       "kps": 485,
-      "cases": 6300
+      "cases": 6295
     },
     "瑞典": {
       "kps": 329,
-      "cases": 4314
+      "cases": 4346
     },
     "澳大利亚": {
       "kps": 612,
-      "cases": 8171
+      "cases": 8259
     },
     "中国": {
       "kps": 2264,
-      "cases": 30287
+      "cases": 30468
     },
     "美国": {
       "kps": 6946,
-      "cases": 92899
+      "cases": 93603
     },
     "法国": {
       "kps": 1441,
-      "cases": 19109
+      "cases": 19238
     },
     "德国": {
       "kps": 1807,
-      "cases": 24069
+      "cases": 24173
     },
     "印度尼西亚": {
       "kps": 370,
-      "cases": 4847
+      "cases": 4861
     },
     "埃及": {
       "kps": 146,
-      "cases": 1888
+      "cases": 1879
     },
     "利比亚": {
       "kps": 3,
-      "cases": 34
+      "cases": 36
     },
     "尼泊尔": {
       "kps": 36,
-      "cases": 463
+      "cases": 465
     },
     "埃塞俄比亚": {
       "kps": 35,
-      "cases": 452
+      "cases": 457
     },
     "苏丹": {
       "kps": 2,
@@ -10216,35 +10216,35 @@
     },
     "日本": {
       "kps": 2573,
-      "cases": 34323
+      "cases": 34569
     },
     "尼日利亚": {
       "kps": 109,
-      "cases": 1455
+      "cases": 1470
     },
     "英国": {
       "kps": 2611,
-      "cases": 35103
+      "cases": 35293
     },
     "俄罗斯": {
       "kps": 160,
-      "cases": 2087
+      "cases": 2098
     },
     "萨摩亚": {
       "kps": 21,
-      "cases": 240
+      "cases": 244
     },
     "新西兰": {
       "kps": 160,
-      "cases": 2051
+      "cases": 2063
     },
     "丹麦": {
       "kps": 159,
-      "cases": 2010
+      "cases": 2008
     },
     "巴拿马": {
       "kps": 13,
-      "cases": 154
+      "cases": 156
     },
     "波多黎各": {
       "kps": 5,
@@ -10252,7 +10252,7 @@
     },
     "哥伦比亚": {
       "kps": 89,
-      "cases": 1137
+      "cases": 1151
     },
     "奥斯曼帝国": {
       "kps": 1,
@@ -10260,7 +10260,7 @@
     },
     "瑞士": {
       "kps": 292,
-      "cases": 3836
+      "cases": 3849
     },
     "俄罗斯帝国": {
       "kps": 1,
@@ -10272,31 +10272,31 @@
     },
     "以色列": {
       "kps": 130,
-      "cases": 1647
+      "cases": 1688
     },
     "巴勒斯坦": {
       "kps": 15,
-      "cases": 165
+      "cases": 170
     },
     "韩国": {
       "kps": 967,
-      "cases": 12873
+      "cases": 13004
     },
     "南非": {
       "kps": 118,
-      "cases": 1554
+      "cases": 1568
     },
     "芬兰": {
       "kps": 104,
-      "cases": 1364
+      "cases": 1375
     },
     "挪威": {
       "kps": 150,
-      "cases": 1928
+      "cases": 1940
     },
     "葡萄牙": {
       "kps": 119,
-      "cases": 1493
+      "cases": 1510
     },
     "北爱尔兰": {
       "kps": 6,
@@ -10304,43 +10304,43 @@
     },
     "印度": {
       "kps": 756,
-      "cases": 10027
+      "cases": 10114
     },
     "巴基斯坦": {
       "kps": 64,
-      "cases": 799
+      "cases": 803
     },
     "墨西哥": {
       "kps": 401,
-      "cases": 5193
+      "cases": 5215
     },
     "约旦": {
       "kps": 37,
-      "cases": 450
+      "cases": 463
     },
     "黎巴嫩": {
       "kps": 32,
-      "cases": 376
+      "cases": 389
     },
     "叙利亚": {
       "kps": 23,
-      "cases": 284
+      "cases": 298
     },
     "伊拉克": {
       "kps": 28,
-      "cases": 349
+      "cases": 353
     },
     "孟加拉国": {
       "kps": 55,
-      "cases": 684
+      "cases": 695
     },
     "加拿大": {
       "kps": 376,
-      "cases": 4942
+      "cases": 4998
     },
     "格陵兰": {
       "kps": 6,
-      "cases": 66
+      "cases": 68
     },
     "尼日尔": {
       "kps": 5,
@@ -10348,55 +10348,55 @@
     },
     "土耳其": {
       "kps": 156,
-      "cases": 2015
+      "cases": 2028
     },
     "泰国": {
       "kps": 249,
-      "cases": 3281
+      "cases": 3296
     },
     "菲律宾": {
       "kps": 122,
-      "cases": 1628
+      "cases": 1632
     },
     "比利时": {
       "kps": 161,
-      "cases": 2074
+      "cases": 2094
     },
     "阿尔及利亚": {
       "kps": 23,
-      "cases": 264
+      "cases": 267
     },
     "科特迪瓦": {
       "kps": 23,
-      "cases": 297
+      "cases": 295
     },
     "伊朗": {
       "kps": 74,
-      "cases": 908
+      "cases": 920
     },
     "摩洛哥": {
       "kps": 85,
-      "cases": 1099
+      "cases": 1107
     },
     "东帝汶": {
       "kps": 2,
-      "cases": 24
+      "cases": 25
     },
     "意大利": {
       "kps": 531,
-      "cases": 7026
+      "cases": 7062
     },
     "西班牙": {
       "kps": 526,
-      "cases": 6862
+      "cases": 6914
     },
     "缅甸": {
       "kps": 22,
-      "cases": 267
+      "cases": 275
     },
     "古巴": {
       "kps": 21,
-      "cases": 256
+      "cases": 262
     },
     "保加利亚": {
       "kps": 20,
@@ -10408,23 +10408,23 @@
     },
     "新加坡": {
       "kps": 296,
-      "cases": 4008
+      "cases": 4027
     },
     "中国台湾": {
       "kps": 105,
-      "cases": 1387
+      "cases": 1395
     },
     "阿联酋": {
       "kps": 456,
-      "cases": 6024
+      "cases": 6036
     },
     "爱尔兰": {
       "kps": 150,
-      "cases": 1948
+      "cases": 1967
     },
     "肯尼亚": {
       "kps": 84,
-      "cases": 1130
+      "cases": 1131
     },
     "奥地利": {
       "kps": 128,
@@ -10432,43 +10432,43 @@
     },
     "波兰": {
       "kps": 127,
-      "cases": 1678
+      "cases": 1685
     },
     "荷兰": {
       "kps": 365,
-      "cases": 4761
+      "cases": 4794
     },
     "立陶宛": {
       "kps": 16,
-      "cases": 189
+      "cases": 192
     },
     "阿根廷": {
       "kps": 155,
-      "cases": 2051
+      "cases": 2070
     },
     "苏格兰": {
       "kps": 14,
-      "cases": 175
+      "cases": 176
     },
     "赞比亚": {
       "kps": 7,
-      "cases": 83
+      "cases": 85
     },
     "吉尔吉斯斯坦": {
       "kps": 13,
-      "cases": 136
+      "cases": 141
     },
     "斐济": {
       "kps": 15,
-      "cases": 182
+      "cases": 197
     },
     "乌克兰": {
       "kps": 53,
-      "cases": 679
+      "cases": 682
     },
     "老挝": {
       "kps": 15,
-      "cases": 190
+      "cases": 194
     },
     "布隆迪": {
       "kps": 2,
@@ -10476,19 +10476,19 @@
     },
     "卢旺达": {
       "kps": 13,
-      "cases": 170
+      "cases": 172
     },
     "冈比亚": {
       "kps": 3,
-      "cases": 35
+      "cases": 36
     },
     "卢森堡": {
       "kps": 15,
-      "cases": 199
+      "cases": 203
     },
     "佛得角": {
       "kps": 7,
-      "cases": 79
+      "cases": 83
     },
     "梵蒂冈": {
       "kps": 6,
@@ -10496,35 +10496,35 @@
     },
     "克罗地亚": {
       "kps": 21,
-      "cases": 268
+      "cases": 274
     },
     "塞内加尔": {
       "kps": 24,
-      "cases": 307
+      "cases": 310
     },
     "罗马尼亚": {
       "kps": 21,
-      "cases": 276
+      "cases": 278
     },
     "希腊": {
       "kps": 70,
-      "cases": 930
+      "cases": 934
     },
     "欧盟": {
       "kps": 910,
-      "cases": 12714
+      "cases": 12774
     },
     "文莱": {
       "kps": 7,
-      "cases": 93
+      "cases": 92
     },
     "科威特": {
       "kps": 38,
-      "cases": 502
+      "cases": 501
     },
     "阿曼": {
       "kps": 18,
-      "cases": 219
+      "cases": 221
     },
     "根西岛": {
       "kps": 1,
@@ -10532,11 +10532,11 @@
     },
     "厄瓜多尔": {
       "kps": 14,
-      "cases": 179
+      "cases": 182
     },
     "加纳": {
       "kps": 47,
-      "cases": 599
+      "cases": 606
     },
     "北美": {
       "kps": 3,
@@ -10544,19 +10544,19 @@
     },
     "巴西": {
       "kps": 474,
-      "cases": 6384
+      "cases": 6432
     },
     "贝宁": {
       "kps": 9,
-      "cases": 112
+      "cases": 113
     },
     "特立尼达和多巴哥": {
       "kps": 8,
-      "cases": 77
+      "cases": 82
     },
     "中国香港": {
       "kps": 104,
-      "cases": 1381
+      "cases": 1392
     },
     "英格兰": {
       "kps": 26,
@@ -10576,15 +10576,15 @@
     },
     "卡塔尔": {
       "kps": 66,
-      "cases": 851
+      "cases": 852
     },
     "越南": {
       "kps": 173,
-      "cases": 2284
+      "cases": 2304
     },
     "百慕大": {
       "kps": 1,
-      "cases": 10
+      "cases": 12
     },
     "苏联": {
       "kps": 5,
@@ -10592,7 +10592,7 @@
     },
     "格鲁吉亚": {
       "kps": 13,
-      "cases": 170
+      "cases": 172
     },
     "圣文森特和格林纳丁斯": {
       "kps": 1,
@@ -10604,11 +10604,11 @@
     },
     "冰岛": {
       "kps": 33,
-      "cases": 420
+      "cases": 419
     },
     "索马里": {
       "kps": 14,
-      "cases": 157
+      "cases": 173
     },
     "乌干达": {
       "kps": 16,
@@ -10616,11 +10616,11 @@
     },
     "坦桑尼亚": {
       "kps": 21,
-      "cases": 269
+      "cases": 270
     },
     "巴拉圭": {
       "kps": 7,
-      "cases": 81
+      "cases": 90
     },
     "牙买加": {
       "kps": 17,
@@ -10628,15 +10628,15 @@
     },
     "尼加拉瓜": {
       "kps": 1,
-      "cases": 14
+      "cases": 13
     },
     "玻利维亚": {
       "kps": 9,
-      "cases": 108
+      "cases": 112
     },
     "柬埔寨": {
       "kps": 19,
-      "cases": 262
+      "cases": 261
     },
     "美属萨摩亚": {
       "kps": 1,
@@ -10644,19 +10644,19 @@
     },
     "毛里塔尼亚": {
       "kps": 1,
-      "cases": 10
+      "cases": 12
     },
     "捷克": {
       "kps": 60,
-      "cases": 774
+      "cases": 779
     },
     "智利": {
       "kps": 75,
-      "cases": 983
+      "cases": 992
     },
     "秘鲁": {
       "kps": 54,
-      "cases": 709
+      "cases": 713
     },
     "匈牙利": {
       "kps": 60,
@@ -10664,11 +10664,11 @@
     },
     "全球": {
       "kps": 706,
-      "cases": 9323
+      "cases": 9429
     },
     "危地马拉": {
       "kps": 12,
-      "cases": 146
+      "cases": 145
     },
     "布基纳法索": {
       "kps": 5,
@@ -10676,7 +10676,7 @@
     },
     "喀麦隆": {
       "kps": 14,
-      "cases": 167
+      "cases": 170
     },
     "马里": {
       "kps": 4,
@@ -10696,7 +10696,7 @@
     },
     "马尔代夫": {
       "kps": 7,
-      "cases": 86
+      "cases": 88
     },
     "津巴布韦": {
       "kps": 7,
@@ -10704,15 +10704,15 @@
     },
     "朝鲜": {
       "kps": 7,
-      "cases": 92
+      "cases": 98
     },
     "斯里兰卡": {
       "kps": 31,
-      "cases": 375
+      "cases": 387
     },
     "蒙古": {
       "kps": 14,
-      "cases": 161
+      "cases": 169
     },
     "中国澳门": {
       "kps": 4,
@@ -10736,15 +10736,15 @@
     },
     "爱沙尼亚": {
       "kps": 29,
-      "cases": 383
+      "cases": 386
     },
     "拉脱维亚": {
       "kps": 13,
-      "cases": 160
+      "cases": 159
     },
     "海地": {
       "kps": 10,
-      "cases": 111
+      "cases": 112
     },
     "塞尔维亚": {
       "kps": 28,
@@ -10760,27 +10760,27 @@
     },
     "塔吉克斯坦": {
       "kps": 12,
-      "cases": 137
+      "cases": 140
     },
     "巴林": {
       "kps": 21,
-      "cases": 259
+      "cases": 258
     },
     "魁北克": {
       "kps": 3,
-      "cases": 31
+      "cases": 32
     },
     "阿塞拜疆": {
       "kps": 25,
-      "cases": 306
+      "cases": 311
     },
     "亚美尼亚": {
       "kps": 6,
-      "cases": 70
+      "cases": 76
     },
     "哈萨克斯坦": {
       "kps": 44,
-      "cases": 588
+      "cases": 597
     },
     "博茨瓦纳": {
       "kps": 6,
@@ -10788,7 +10788,7 @@
     },
     "委内瑞拉": {
       "kps": 11,
-      "cases": 122
+      "cases": 127
     },
     "泽西岛": {
       "kps": 2,
@@ -10800,11 +10800,11 @@
     },
     "莫桑比克": {
       "kps": 4,
-      "cases": 52
+      "cases": 55
     },
     "所罗门群岛": {
       "kps": 4,
-      "cases": 49
+      "cases": 53
     },
     "马绍尔群岛": {
       "kps": 1,
@@ -10812,7 +10812,7 @@
     },
     "中东": {
       "kps": 32,
-      "cases": 413
+      "cases": 410
     },
     "安道尔": {
       "kps": 1,
@@ -10824,11 +10824,11 @@
     },
     "几内亚比绍": {
       "kps": 1,
-      "cases": 10
+      "cases": 14
     },
     "安哥拉": {
       "kps": 3,
-      "cases": 39
+      "cases": 43
     },
     "中亚": {
       "kps": 2,
@@ -10844,11 +10844,11 @@
     },
     "乌兹别克斯坦": {
       "kps": 32,
-      "cases": 430
+      "cases": 433
     },
     "东南亚": {
       "kps": 10,
-      "cases": 117
+      "cases": 120
     },
     "法罗群岛": {
       "kps": 1,
@@ -10876,7 +10876,7 @@
     },
     "苏里南": {
       "kps": 2,
-      "cases": 25
+      "cases": 29
     },
     "白俄罗斯": {
       "kps": 3,
@@ -10884,7 +10884,7 @@
     },
     "突尼斯": {
       "kps": 14,
-      "cases": 168
+      "cases": 169
     },
     "汤加": {
       "kps": 9,
@@ -10912,7 +10912,7 @@
     },
     "多哥": {
       "kps": 3,
-      "cases": 37
+      "cases": 40
     },
     "马提尼克": {
       "kps": 1,
@@ -10928,7 +10928,7 @@
     },
     "马约特": {
       "kps": 2,
-      "cases": 24
+      "cases": 25
     },
     "留尼汪": {
       "kps": 1,
@@ -10944,7 +10944,7 @@
     },
     "塞浦路斯": {
       "kps": 11,
-      "cases": 133
+      "cases": 139
     },
     "圣皮埃尔和密克隆": {
       "kps": 1,
@@ -10984,11 +10984,11 @@
     },
     "哥斯达黎加": {
       "kps": 12,
-      "cases": 155
+      "cases": 153
     },
     "多米尼加": {
       "kps": 5,
-      "cases": 60
+      "cases": 59
     },
     "北马其顿": {
       "kps": 5,
@@ -11012,7 +11012,7 @@
     },
     "非洲": {
       "kps": 8,
-      "cases": 96
+      "cases": 101
     },
     "北欧": {
       "kps": 7,
@@ -12211,21 +12211,21 @@
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
-          "case_id": "case_7611664c684574e8",
+          "case_id": "case_f272bad4a959e9ec",
           "kp_id": "reczz28kUYO4amqU",
           "polarity": "negative",
           "case_category": "负向-公关灾难",
-          "case_title": "Groupon日本因促销图文与实际御节料理严重不符爆发全网公关危机",
-          "brand_or_entity": "Groupon Japan",
-          "event_year": "2011",
-          "source_market": "美国",
+          "case_title": "Cookpad以滑动导航替换直接入口后遭大量一星评价",
+          "brand_or_entity": "Cookpad",
+          "event_year": "2013",
+          "source_market": "日本",
           "target_market": "日本",
-          "what_happened": "美国团购网站Groupon在进入日本后推行高折扣促销页面，但2011年新年上线合作的Bird Cafe御节料理礼盒在配送延迟且实物分量寒酸、与页面精修大图落差巨大后引爆日本舆论哗然，迫使创始人出面录制视频致歉。",
-          "business_impact": "品牌在日本市场陷入信任危机并长期业绩承压，最终逐步退出日本本土团购市场。",
-          "localization_lesson": "日本用户将商品详情页视为具有契约效力的精确承诺，图文展示与履约细节任何偏差都会彻底摧毁品牌信任。",
-          "source_url": "https://japantoday.com/category/national/groupon-ceo-apologizes-to-japanese-customers-for-osechi-mess-up",
-          "source_domain": "japantoday.com",
-          "source_lang": "英语",
+          "what_happened": "日本食谱平台Cookpad重构苹果手机应用，将原来直接可见的搜索、收藏夹等底部按钮改为标签与左右滑动导航，同时撤销部分旧功能。大量老用户对操作习惯被打乱表示不满，在应用商店集中提交低分评价。",
+          "business_impact": "截至当年3月底，应用累计评价仍以一星为主，技术负责人公开承诺持续改善。",
+          "localization_lesson": "将常用文字入口改为隐藏手势前，应验证日本老用户能否在无教程情况下快速完成原有任务。",
+          "source_url": "https://www.itmedia.co.jp/news/article/1304/02/1130402033/",
+          "source_domain": "www.itmedia.co.jp",
+          "source_lang": "日语",
           "evidence_tier": "T2 权威媒体/具名词条学术"
         },
         {
