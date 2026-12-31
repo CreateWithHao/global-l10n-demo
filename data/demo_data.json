@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-31 01:25 UTC",
+    "generated_at": "2026-12-31 11:12 UTC",
     "brand": "CreateWithHao · Global Business Expansion Pre-Flight & Strategy Engine",
     "master_db_stats": {
       "total_knowledge_points": 17474,
       "s_tier_knowledge_points": 12312,
-      "unique_canonical_cases": 208143,
-      "unique_canonical_urls": 199583,
-      "kp_case_links": 233707,
-      "total_cases_in_local_db": 208143,
-      "real_case_rows": 233707,
+      "unique_canonical_cases": 209574,
+      "unique_canonical_urls": 201016,
+      "kp_case_links": 235398,
+      "total_cases_in_local_db": 209574,
+      "real_case_rows": 235398,
       "kps_with_non_seed_cases": 17474,
-      "kps_with_all_four_quadrants": 16172,
-      "canonical_cases_with_t1_evidence": 89623,
-      "crawled_4quad_cases_in_local_db": 216233,
-      "unique_commercial_brands": 140717,
-      "unique_authoritative_domains": 61776,
-      "total_executable_rules": 40212,
+      "kps_with_all_four_quadrants": 16192,
+      "canonical_cases_with_t1_evidence": 90606,
+      "crawled_4quad_cases_in_local_db": 217924,
+      "unique_commercial_brands": 141947,
+      "unique_authoritative_domains": 62274,
+      "total_executable_rules": 40812,
       "canonical_regions": 224,
       "canonical_languages_incl_zh": 63,
       "commercial_verticals": 12
@@ -27,7 +27,7 @@
       "flagship_cases": 324,
       "flagship_rules": 104,
       "exposure_ratio_pct": 0.31,
-      "case_exposure_ratio_pct": 0.16
+      "case_exposure_ratio_pct": 0.15
     }
   },
   "carriers": [
@@ -720,7 +720,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 1465,
-        "master_matched_cases": 18410,
+        "master_matched_cases": 18548,
         "active_work_orders": 13
       },
       "verdict": {
@@ -2609,7 +2609,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 6258,
-        "master_matched_cases": 77426,
+        "master_matched_cases": 78168,
         "active_work_orders": 13
       },
       "verdict": {
@@ -4505,7 +4505,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 1995,
-        "master_matched_cases": 24787,
+        "master_matched_cases": 24991,
         "active_work_orders": 13
       },
       "verdict": {
@@ -6003,24 +6003,24 @@
           "test_step": "1. 切换至日韩语言与站点视图，检查首屏及首屏下方一屏内是否直接暴露核心参数、退款时限（如韩国法定3日内退款）与本地资质/资金托管标志；2. 核查会员涨价、自动续费与退订入口是否采用显性二次确认，排除暗黑模式。",
           "acceptance_criteria": "东亚区电商及订阅制SaaS页面必须在首屏可视区域或一键锚点内完整展示商品关键参数、退换退款期限与费用说明、本地监管要求的安全托管与商户资质标识，严禁利用折叠隐藏或诱导性弹窗弱化核心契约条款。",
           "execution_routing": "内部产研/运营参数开关配置（预计 1–3 人天）",
-          "meeting_line": "周会定调：美国联邦贸易委员会（FTC）（2022-2024）已因同类问题遭遇法律判例；建议参考 乐天市场（Rakuten Ichiba）与日本富士通研究院（Fujitsu） 的做法，按【配置化适配】派单闭环，验收达标后放行。",
+          "meeting_line": "周会定调：TicketNetwork与Ticket Galaxy（2019）已因同类问题遭遇法律判例；建议参考 乐天市场（Rakuten Ichiba）与日本富士通研究院（Fujitsu） 的做法，按【配置化适配】派单闭环，验收达标后放行。",
           "default_status": "排期采纳",
           "cases": [
             {
-              "case_id": "case_d1eefb678e254d62",
+              "case_id": "case_91bcf40d58f09582",
               "kp_id": "reczz28kUYO4amVZ",
               "polarity": "negative",
               "case_category": "负向-法律判例",
-              "case_title": "美国联邦贸易委员会打击折叠提示与隐藏收费暗黑模式",
-              "brand_or_entity": "美国联邦贸易委员会（FTC）",
-              "event_year": "2022-2024",
+              "case_title": "TicketNetwork未显著披露票券尚未持有引发155万美元和解",
+              "brand_or_entity": "TicketNetwork与Ticket Galaxy",
+              "event_year": "2019",
               "source_market": "美国",
               "target_market": "美国",
-              "what_happened": "美国联邦贸易委员会依据《联邦贸易委员会法》第五条及《恢复在线购物者信心法》，针对在结账前隐藏强制手续费、把关键条款埋入超链接或微弱灰字提示框、以及设置单步开通却多步阻碍退订的电商与订阅软件展开执法打击。",
-              "business_impact": "涉案企业遭遇高额民事罚款、消费者退款赔偿及强制修改结账与退订流程的合规禁令。",
-              "localization_lesson": "即使在偏好极简界面的欧美市场，以折叠或悬停提示隐藏收费及退订细则也已触及监管红线。",
-              "source_url": "https://www.ftc.gov/news-events/news/press-releases/2022/09/ftc-report-shows-rise-sophisticated-dark-patterns-designed-trick-trap-consumers",
-              "source_domain": "www.ftc.gov",
+              "what_happened": "纽约州检察长指控两家票务转售企业出售尚未实际持有的演出票，消费者下单后经纪人才尝试采购。部分买家未获得承诺的座位或票券。双方公布和解方案，要求显著说明票券持有及代购状态。",
+              "business_impact": "公布的和解金额为155万美元，并要求改革信息披露方式，公告发布时仍待法院批准。",
+              "localization_lesson": "商品页须显著区分现货、预售及代购状态，购买按钮附近明确陈列履约条件与交付风险。",
+              "source_url": "https://ag.ny.gov/press-release/2019/attorney-general-james-announces-settlement-ticket-resale-companies-selling",
+              "source_domain": "ag.ny.gov",
               "source_lang": "英语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
@@ -6043,21 +6043,21 @@
               "evidence_tier": "T2 权威媒体/具名词条学术"
             },
             {
-              "case_id": "case_59c7521e7d024bcd",
+              "case_id": "case_313865ad8bc3c57d",
               "kp_id": "reczz28kUYO4amVZ",
               "polarity": "positive",
               "case_category": "正向-营销成功",
-              "case_title": "韩国护肤品牌按购物车金额解释优惠权益使购买转化率达到原来的4倍",
-              "brand_or_entity": "TROIAREUKE（트로이아르케）",
-              "event_year": "2020",
-              "source_market": "韩国",
-              "target_market": "韩国",
-              "what_happened": "韩国护肤品牌TROIAREUKE通过Channel Talk对放弃购物车的消费者进行分组，根据购物车金额发送对应优惠信息。针对未达到五万韩元免运门槛的消费者，品牌提供免运券，直接回应其对额外配送成本的顾虑。",
-              "business_impact": "服务商公布的客户案例显示，该购物车召回营销活动的购买转化率达到此前的4倍。",
-              "localization_lesson": "韩国电商营销页面应明确免运门槛、当前差额和优惠适用条件，针对不同购物金额提供对应信息。",
-              "source_url": "https://channel.io/kr/blog/articles/marketing-strategy-e522476c",
-              "source_domain": "channel.io",
-              "source_lang": "韩语",
+              "case_title": "Airbnb在美国推出含费用总价展示并获得数百万访客启用",
+              "brand_or_entity": "Airbnb",
+              "event_year": "2023",
+              "source_market": "美国",
+              "target_market": "美国",
+              "what_happened": "Airbnb于2022年12月在美国及其他尚无相应价格展示要求的市场推出总价显示选项，允许访客在应用内查看包含各项费用的税前总价。平台随后公开推广该功能，强调预算比较和房东定价透明度。",
+              "business_impact": "截至2023年6月，平台披露已有超过800万访客启用总价开关，未单列美国用户数量。",
+              "localization_lesson": "在搜索及商品详情环节提供统一的总价展示，并分别监测功能启用率、预订率与价格投诉。",
+              "source_url": "https://news.airbnb.com/airbnb-joins-white-house-to-highlight-total-price-display",
+              "source_domain": "news.airbnb.com",
+              "source_lang": "英语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
@@ -6097,20 +6097,20 @@
               "evidence_tier": "T2 权威媒体/具名词条学术"
             },
             {
-              "case_id": "case_a80078859f64a38f",
+              "case_id": "case_281682bf67c90cb4",
               "kp_id": "reczz28kUYO4amVZ",
               "polarity": "positive",
               "case_category": "正向-产品成功",
-              "case_title": "日本服装电商同步展示尺码库存与替代商品使购买率达到原来的1.3倍",
-              "brand_or_entity": "Makip（株式会社メイキップ）",
-              "event_year": "2025",
+              "case_title": "日本店研创意将隐藏的颜色尺寸选项改为全部常显",
+              "brand_or_entity": "株式会社店研創意",
+              "event_year": "2024",
               "source_market": "日本",
               "target_market": "日本",
-              "what_happened": "日本电商技术企业Makip推出aunn库存及类似商品推荐功能，将消费者体型数据与商家的尺码、颜色库存数据连接。当原商品缺货时，页面自动展示符合消费者体型、款式相似且仍有库存的替代商品。",
-              "business_impact": "多家电商网站同期开展的AB测试显示，展示该功能时的购买率约为未展示时的1.3倍。",
-              "localization_lesson": "进入日本服装市场时，将尺码适配、实时库存及替代商品放在同一决策区域，减少反复核对。",
-              "source_url": "https://prtimes.jp/main/html/rd/p/000000067.000017358.html",
-              "source_domain": "prtimes.jp",
+              "what_happened": "日本零售设备电商ストエキオンライン原本要求用户点击查看其他商品按钮，才能看到更多颜色及尺寸。运营团队通过十余次A/B测试，将全部商品规格改为常显，同时调整推荐商品位置和购物按钮设计。",
+              "business_impact": "2024年6月18日至24日的综合改版测试中，商品页转化率及销售额均较原版提高34%。",
+              "localization_lesson": "将影响购买决策的规格从二级入口移至商品页常显区域，并单独测试各项改动的贡献。",
+              "source_url": "https://mieru-ca.com/case/tenkensoui/",
+              "source_domain": "mieru-ca.com",
               "source_lang": "日语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             }
@@ -6238,21 +6238,21 @@
               "evidence_tier": "T2 权威媒体/具名词条学术"
             },
             {
-              "case_id": "case_2e983e02794a3f7c",
+              "case_id": "case_93c3ee90e1a67cfd",
               "kp_id": "reczz28kUYO4amqU",
               "polarity": "positive",
               "case_category": "正向-产品成功",
-              "case_title": "亚马逊美国首页通过分组和横向滚动增加商品发现入口",
-              "brand_or_entity": "Amazon",
+              "case_title": "Store Express取消商品规格折叠，直接展示全部选项",
+              "brand_or_entity": "店研創意 / Store Express",
               "event_year": "2024",
-              "source_market": "美国",
-              "target_market": "美国",
-              "what_happened": "亚马逊于2024年10月宣布向美国数百万购物应用用户测试新版首页，通过顶部个性化商品橱窗、改进商品分组和横向滚动展示更多相关商品，让消费者能够直接浏览推荐内容并继续此前的购物任务。",
-              "business_impact": "新版首页进入数百万美国用户参与的实际产品测试，扩展了商品展示和购物续接入口。",
-              "localization_lesson": "面向美国消费者也应测试高密度商品发现方式，通过分组和横向浏览控制信息负担。",
-              "source_url": "https://www.aboutamazon.com/news/retail/amazon-homepage-redesign-features",
-              "source_domain": "www.aboutamazon.com",
-              "source_lang": "英语",
+              "source_market": "日本",
+              "target_market": "日本",
+              "what_happened": "日本商业用品电商Store Express原本要求顾客点击按钮才能查看其他颜色和尺寸。运营团队通过A/B测试，将全部商品规格改为常驻展示，同时测试推荐商品位置和购买按钮设计，最终将规格展开方案推广至全部商品页。",
+              "business_impact": "规格常驻展示改善了转化率，商品页综合优化测试期间转化率与销售额均较原版增长34%。",
+              "localization_lesson": "日本电商应测试将颜色、尺寸等决策信息直接展开，分别衡量减少点击与增加页面密度带来的影响。",
+              "source_url": "https://mieru-ca.com/case/tenkensoui/",
+              "source_domain": "mieru-ca.com",
+              "source_lang": "日语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             }
           ]
@@ -6392,7 +6392,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 4469,
-        "master_matched_cases": 55071,
+        "master_matched_cases": 55626,
         "active_work_orders": 13
       },
       "verdict": {
@@ -6969,24 +6969,6 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_cf711fd4246fa11b",
-              "kp_id": "reczz28kfYp14nV3",
-              "polarity": "negative",
-              "case_category": "负向-公关灾难",
-              "case_title": "Discord全球年龄验证计划引发隐私争议并推迟部署",
-              "brand_or_entity": "Discord",
-              "event_year": "2026",
-              "source_market": "美国",
-              "target_market": "美国及全球市场",
-              "what_happened": "Discord公布全球年龄保障方案后，大量用户误以为所有账户均须提交身份证件或接受面部扫描才能继续使用。面对隐私和身份安全争议，公司公开承认沟通失误，并重新解释成年人验证机制。",
-              "business_impact": "公司于2月宣布将全球部署推迟至2026年下半年，同时保留已有法定义务地区的实施安排。",
-              "localization_lesson": "年龄验证上线前公布触发范围、替代验证方式和数据处理规则，分别说明各地区强制要求。",
-              "source_url": "https://discord.com/blog/getting-global-age-assurance-right-what-we-got-wrong-and-whats-changing?ICID=ref_fark",
-              "source_domain": "discord.com",
-              "source_lang": "英语",
-              "evidence_tier": "T1 一手法规/判例/官方公告"
-            },
-            {
               "case_id": "case_44f490262b2c42d0",
               "kp_id": "reczz28kfYp14nV3",
               "polarity": "negative",
@@ -7021,6 +7003,24 @@
               "source_domain": "about.fb.com",
               "source_lang": "韩语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
+            },
+            {
+              "case_id": "case_c6042fb0a78ccfc0",
+              "kp_id": "reczz28kfYp14nV3",
+              "polarity": "positive",
+              "case_category": "正向-产品成功",
+              "case_title": "Roblox面向韩国及全球推进分级账号与人脸年龄核验适配",
+              "brand_or_entity": "Roblox（罗布乐思）",
+              "event_year": "2025",
+              "source_market": "美国",
+              "target_market": "韩国 全球",
+              "what_happened": "Roblox为应对多国未成年人保护压力，推出基于人脸分析或证件的年龄估算核验工具，并按5至8岁与9至15岁划分分级产品体验；在韩国市场同步对接当地14岁独立数字同意线与19岁成人分级界线，同时借合规改版拓展20岁以上成年用户群体。",
+              "business_impact": "在满足韩国及多国儿童安全合规要求的同时，稳住未成年人留存并开拓韩国成年玩家增量市场。",
+              "localization_lesson": "全球统一安全架构须预留各国法定同意年龄与分级阈值接口，避免一刀切封锁误伤本地增长。",
+              "source_url": "https://www.mk.co.kr/en/world/12185728",
+              "source_domain": "www.mk.co.kr",
+              "source_lang": "韩语",
+              "evidence_tier": "T2 权威媒体/具名词条学术"
             }
           ]
         },
@@ -7656,75 +7656,75 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_204b344a9841a788",
+              "case_id": "case_73161bd520488e4c",
               "kp_id": "reczz28kfZ1xjs31",
               "polarity": "positive",
-              "case_category": "正向-产品成功",
-              "case_title": "Getty Images携手NVIDIA Edify仅用授权正版库训练并提供无上限IP赔付",
-              "brand_or_entity": "Getty Images / NVIDIA (Edify)",
-              "event_year": "2024",
-              "source_market": "美国",
-              "target_market": "全球",
-              "what_happened": "为消除企业客户使用AI绘图的版权侵权顾虑，Getty Images联合NVIDIA基于Edify架构推出商用安全图像工具。该模型仅采用自有正版授权图库训练并向供稿人分成，且承诺为商用客户兜底无上限知识产权赔付，精准避开知名IP侵权泥潭。",
-              "business_impact": "干净的版权溯源与无上限赔付条款打动大批跨国广告主与大型企业采购，在通用大模型版权诉讼潮中开辟高溢价B端赛道。",
-              "localization_lesson": "面对各国对经典IP与训练语料日趋严厉的司法追责，全正版授权训练加商业赔付承诺是AI工具赢得大型企业的有效路径。",
-              "source_url": "https://investors.gettyimages.com/news-releases/news-release-details/getty-images-launches-commercially-safe-generative-ai-offering",
-              "source_domain": "investors.gettyimages.com",
-              "source_lang": "英语",
+              "case_category": "正向-营销成功",
+              "case_title": "CoeFont名人AI视频生成器首周生成超过1090万次",
+              "brand_or_entity": "CoeFont / おしゃべりひろゆきメーカー",
+              "event_year": "2022",
+              "source_market": "日本",
+              "target_market": "日本",
+              "what_happened": "日本AI语音平台CoeFont推出以网络名人西村博之为核心的视频生成器，用户输入文字即可生成由其AI声音朗读的模拟视频。公司公布首周使用数据，并在公告中刊载西村博之本人回应。",
+              "business_impact": "上线一周累计生成视频超过1090万次，AI语音输出文本超过4亿字符。",
+              "localization_lesson": "名人形象生成营销应事先核验声音与肖像授权范围，并将用户生成次数和实际付费转化分开统计。",
+              "source_url": "https://prtimes.jp/main/html/rd/p/000000031.000078329.html",
+              "source_domain": "prtimes.jp",
+              "source_lang": "日语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_ae7990bfd37aaabf",
+              "case_id": "case_c6b2069edfdb30ac",
+              "kp_id": "reczz28kfZ1xjs31",
+              "polarity": "negative",
+              "case_category": "负向-公关灾难",
+              "case_title": "Sora 2生成近似日本既有作品引发版权行业组织正式交涉",
+              "brand_or_entity": "OpenAI / Sora 2",
+              "event_year": "2025",
+              "source_market": "美国",
+              "target_market": "日本",
+              "what_happened": "日本内容海外流通促进机构CODA称发现Sora 2生成大量日本既有内容或高度近似视频，于10月27日向OpenAI提交正式要求书，要求停止未经许可使用会员作品训练，并妥善处理相关生成物侵权投诉。",
+              "business_impact": "平台遭遇日本版权行业组织公开交涉，训练素材及侵权投诉处理机制受到质疑，尚非司法侵权认定。",
+              "localization_lesson": "进入日本市场前应建立本地动漫IP相似性测试集，并提供权利人可直接提交训练异议与生成投诉的渠道。",
+              "source_url": "https://www.coda-cj.jp/news/2577/",
+              "source_domain": "www.coda-cj.jp",
+              "source_lang": "日语",
+              "evidence_tier": "T1 一手法规/判例/官方公告"
+            },
+            {
+              "case_id": "case_040724bb618371f9",
+              "kp_id": "reczz28kfZ1xjs31",
+              "polarity": "negative",
+              "case_category": "负向-商业受挫",
+              "case_title": "韩国AI聊天平台应日本彩虹社要求清理未授权角色内容",
+              "brand_or_entity": "Scatter Lab / zeta",
+              "event_year": "2026",
+              "source_market": "韩国",
+              "target_market": "日本",
+              "what_happened": "韩国Scatter Lab运营的AI聊天平台zeta允许用户创建互动角色及剧情。日本虚拟主播团体彩虹社运营企业ANYCOLOR发现相关内容未经许可使用其拥有权利的素材，要求全面删除，平台随后公布清理行动。",
+              "business_impact": "平台启动相关用户生成剧情的删除工作，具体下架数量及完成时间尚未公布。",
+              "localization_lesson": "向日本开放用户自建AI角色时，应将虚拟主播姓名、头像和角色设定纳入发布前审核及批量下架机制。",
+              "source_url": "https://kai-you.net/article/96808",
+              "source_domain": "kai-you.net",
+              "source_lang": "日语",
+              "evidence_tier": "T2 权威媒体/具名词条学术"
+            },
+            {
+              "case_id": "case_bf9d080cd717ebed",
               "kp_id": "reczz28kfZ1xjs31",
               "polarity": "negative",
               "case_category": "负向-法律判例",
-              "case_title": "杭州互联网法院裁定开放LoRA微调奥特曼模型的AI平台构成帮助侵权",
-              "brand_or_entity": "杭州互联网法院 / 某AI模型广场平台",
+              "case_title": "商业AI换脸小程序使用他人视频被判赔7500元",
+              "brand_or_entity": "上海易某网络科技有限公司 / 某颜小程序",
               "event_year": "2024",
               "source_market": "中国",
               "target_market": "中国",
-              "what_happened": "2024年9月一审及12月二审维持原判中，杭州互联网法院审理了用户微调奥特曼LoRA模型并在AI广场展示营利案。法院认定AI平台不能机械套用避风港或技术中立原则免责，须对未尽过滤注意义务承担帮助侵权责任并赔偿3万元。",
-              "business_impact": "判例将平台合规义务从单纯文生图延伸至模型广场与微调生态，促使国内开源模型社区大幅收紧二创角色模型上架审核。",
-              "localization_lesson": "运营支持用户自定义微调与模型分享的AI社区时，必须在模型广场上架前实施版权IP图像检测与下架申诉闭环。",
-              "source_url": "https://ipc.court.gov.cn/zh-cn/news/view-4513.html",
-              "source_domain": "ipc.court.gov.cn",
+              "what_happened": "上海易某网络科技有限公司通过换脸小程序提供他人拍摄的视频素材和AI合成功能。上海市嘉定区人民法院认定局部替换后的视频与原作实质性相似，平台商业性提供素材与技术的行为侵犯信息网络传播权。",
+              "business_impact": "法院判赔经济损失及合理开支7500元，企业删除相关视频并办理算法备案等整改手续，双方均未上诉。",
+              "localization_lesson": "中国市场上线AI换脸模板前，应逐项核验底片著作权及生成合成用途授权，不能仅凭局部替换主张合理使用。",
+              "source_url": "https://www.court.gov.cn/zixun/xiangqing/462881.html",
+              "source_domain": "www.court.gov.cn",
               "source_lang": "中文",
-              "evidence_tier": "T1 一手法规/判例/官方公告"
-            },
-            {
-              "case_id": "case_968984fd329df252",
-              "kp_id": "reczz28kfZ1xjs31",
-              "polarity": "positive",
-              "case_category": "正向-产品成功",
-              "case_title": "狮门影业授权Runway定制AI视频模型并战略入股联合开发IP短剧",
-              "brand_or_entity": "Lionsgate / Runway",
-              "event_year": "2024",
-              "source_market": "美国",
-              "target_market": "美国 / 全球",
-              "what_happened": "好莱坞片厂狮门影业与AI视频公司Runway达成先授权后协作商业协议，开放部分影视片库训练专属定制视频模型用于前期分镜与概念开发，随后升级为战略股权合作与联合开发协议，用AI制作《疾速追杀》等IP衍生短剧。",
-              "business_impact": "验证了传统IP版权方通过定制模型授权与联合制片入股AI赛道的双赢路径，大幅压缩前期视觉研发成本。",
-              "localization_lesson": "相比在灰色地带抓取经典IP引发诉讼，直接与头部版权方签订定制训练授权与利益捆绑协议才是AI视频商业化正道。",
-              "source_url": "https://runway.com/news/runway-partners-with-lionsgate",
-              "source_domain": "runway.com",
-              "source_lang": "英语",
-              "evidence_tier": "T1 一手法规/判例/官方公告"
-            },
-            {
-              "case_id": "case_2f0ebee492fcccef",
-              "kp_id": "reczz28kfZ1xjs31",
-              "polarity": "positive",
-              "case_category": "正向-产品成功",
-              "case_title": "日本插画平台Pixiv通过AI作品强制打标与FANBOX禁入保住画师生态",
-              "brand_or_entity": "Pixiv（ピクシブ）",
-              "event_year": "2023-2024",
-              "source_market": "日本",
-              "target_market": "日本 / 全球",
-              "what_happened": "面对AI绘图井喷冲击，日本最大插画社区Pixiv上线AI生成内容强制标签、搜索隐藏开关与独立AI榜单，明令禁止未经许可模仿在世画师个人画风，并在创作者订阅变现平台pixiv FANBOX全面禁止AI生成作品上架。",
-              "business_impact": "既保留了AI工具尝鲜用户流量，又守住了人类画师的核心订阅收入与社区信任，避免了核心创作者大规模出走。",
-              "localization_lesson": "日本二次元与同人生态高度重视画师人格与社群契约，平台必须在产品分层与变现隔离上给出明确制度边界。",
-              "source_url": "https://fanbox.pixiv.help/hc/en-us/articles/20299395982489-What-is-AI-generated-content",
-              "source_domain": "fanbox.pixiv.help",
-              "source_lang": "英语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             }
           ]
@@ -8287,7 +8287,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 2487,
-        "master_matched_cases": 31105,
+        "master_matched_cases": 31302,
         "active_work_orders": 13
       },
       "verdict": {
@@ -8946,24 +8946,24 @@
           "test_step": "1. 切换至日韩语言与站点视图，检查首屏及首屏下方一屏内是否直接暴露核心参数、退款时限（如韩国法定3日内退款）与本地资质/资金托管标志；2. 核查会员涨价、自动续费与退订入口是否采用显性二次确认，排除暗黑模式。",
           "acceptance_criteria": "东亚区电商及订阅制SaaS页面必须在首屏可视区域或一键锚点内完整展示商品关键参数、退换退款期限与费用说明、本地监管要求的安全托管与商户资质标识，严禁利用折叠隐藏或诱导性弹窗弱化核心契约条款。",
           "execution_routing": "内部产研/运营参数开关配置（预计 1–3 人天）",
-          "meeting_line": "周会定调：美国联邦贸易委员会（FTC）（2022-2024）已因同类问题遭遇法律判例；建议参考 乐天市场（Rakuten Ichiba）与日本富士通研究院（Fujitsu） 的做法，按【配置化适配】派单闭环，验收达标后放行。",
+          "meeting_line": "周会定调：TicketNetwork与Ticket Galaxy（2019）已因同类问题遭遇法律判例；建议参考 乐天市场（Rakuten Ichiba）与日本富士通研究院（Fujitsu） 的做法，按【配置化适配】派单闭环，验收达标后放行。",
           "default_status": "排期采纳",
           "cases": [
             {
-              "case_id": "case_d1eefb678e254d62",
+              "case_id": "case_91bcf40d58f09582",
               "kp_id": "reczz28kUYO4amVZ",
               "polarity": "negative",
               "case_category": "负向-法律判例",
-              "case_title": "美国联邦贸易委员会打击折叠提示与隐藏收费暗黑模式",
-              "brand_or_entity": "美国联邦贸易委员会（FTC）",
-              "event_year": "2022-2024",
+              "case_title": "TicketNetwork未显著披露票券尚未持有引发155万美元和解",
+              "brand_or_entity": "TicketNetwork与Ticket Galaxy",
+              "event_year": "2019",
               "source_market": "美国",
               "target_market": "美国",
-              "what_happened": "美国联邦贸易委员会依据《联邦贸易委员会法》第五条及《恢复在线购物者信心法》，针对在结账前隐藏强制手续费、把关键条款埋入超链接或微弱灰字提示框、以及设置单步开通却多步阻碍退订的电商与订阅软件展开执法打击。",
-              "business_impact": "涉案企业遭遇高额民事罚款、消费者退款赔偿及强制修改结账与退订流程的合规禁令。",
-              "localization_lesson": "即使在偏好极简界面的欧美市场，以折叠或悬停提示隐藏收费及退订细则也已触及监管红线。",
-              "source_url": "https://www.ftc.gov/news-events/news/press-releases/2022/09/ftc-report-shows-rise-sophisticated-dark-patterns-designed-trick-trap-consumers",
-              "source_domain": "www.ftc.gov",
+              "what_happened": "纽约州检察长指控两家票务转售企业出售尚未实际持有的演出票，消费者下单后经纪人才尝试采购。部分买家未获得承诺的座位或票券。双方公布和解方案，要求显著说明票券持有及代购状态。",
+              "business_impact": "公布的和解金额为155万美元，并要求改革信息披露方式，公告发布时仍待法院批准。",
+              "localization_lesson": "商品页须显著区分现货、预售及代购状态，购买按钮附近明确陈列履约条件与交付风险。",
+              "source_url": "https://ag.ny.gov/press-release/2019/attorney-general-james-announces-settlement-ticket-resale-companies-selling",
+              "source_domain": "ag.ny.gov",
               "source_lang": "英语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
@@ -8986,21 +8986,21 @@
               "evidence_tier": "T2 权威媒体/具名词条学术"
             },
             {
-              "case_id": "case_59c7521e7d024bcd",
+              "case_id": "case_313865ad8bc3c57d",
               "kp_id": "reczz28kUYO4amVZ",
               "polarity": "positive",
               "case_category": "正向-营销成功",
-              "case_title": "韩国护肤品牌按购物车金额解释优惠权益使购买转化率达到原来的4倍",
-              "brand_or_entity": "TROIAREUKE（트로이아르케）",
-              "event_year": "2020",
-              "source_market": "韩国",
-              "target_market": "韩国",
-              "what_happened": "韩国护肤品牌TROIAREUKE通过Channel Talk对放弃购物车的消费者进行分组，根据购物车金额发送对应优惠信息。针对未达到五万韩元免运门槛的消费者，品牌提供免运券，直接回应其对额外配送成本的顾虑。",
-              "business_impact": "服务商公布的客户案例显示，该购物车召回营销活动的购买转化率达到此前的4倍。",
-              "localization_lesson": "韩国电商营销页面应明确免运门槛、当前差额和优惠适用条件，针对不同购物金额提供对应信息。",
-              "source_url": "https://channel.io/kr/blog/articles/marketing-strategy-e522476c",
-              "source_domain": "channel.io",
-              "source_lang": "韩语",
+              "case_title": "Airbnb在美国推出含费用总价展示并获得数百万访客启用",
+              "brand_or_entity": "Airbnb",
+              "event_year": "2023",
+              "source_market": "美国",
+              "target_market": "美国",
+              "what_happened": "Airbnb于2022年12月在美国及其他尚无相应价格展示要求的市场推出总价显示选项，允许访客在应用内查看包含各项费用的税前总价。平台随后公开推广该功能，强调预算比较和房东定价透明度。",
+              "business_impact": "截至2023年6月，平台披露已有超过800万访客启用总价开关，未单列美国用户数量。",
+              "localization_lesson": "在搜索及商品详情环节提供统一的总价展示，并分别监测功能启用率、预订率与价格投诉。",
+              "source_url": "https://news.airbnb.com/airbnb-joins-white-house-to-highlight-total-price-display",
+              "source_domain": "news.airbnb.com",
+              "source_lang": "英语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
@@ -9040,20 +9040,20 @@
               "evidence_tier": "T2 权威媒体/具名词条学术"
             },
             {
-              "case_id": "case_a80078859f64a38f",
+              "case_id": "case_281682bf67c90cb4",
               "kp_id": "reczz28kUYO4amVZ",
               "polarity": "positive",
               "case_category": "正向-产品成功",
-              "case_title": "日本服装电商同步展示尺码库存与替代商品使购买率达到原来的1.3倍",
-              "brand_or_entity": "Makip（株式会社メイキップ）",
-              "event_year": "2025",
+              "case_title": "日本店研创意将隐藏的颜色尺寸选项改为全部常显",
+              "brand_or_entity": "株式会社店研創意",
+              "event_year": "2024",
               "source_market": "日本",
               "target_market": "日本",
-              "what_happened": "日本电商技术企业Makip推出aunn库存及类似商品推荐功能，将消费者体型数据与商家的尺码、颜色库存数据连接。当原商品缺货时，页面自动展示符合消费者体型、款式相似且仍有库存的替代商品。",
-              "business_impact": "多家电商网站同期开展的AB测试显示，展示该功能时的购买率约为未展示时的1.3倍。",
-              "localization_lesson": "进入日本服装市场时，将尺码适配、实时库存及替代商品放在同一决策区域，减少反复核对。",
-              "source_url": "https://prtimes.jp/main/html/rd/p/000000067.000017358.html",
-              "source_domain": "prtimes.jp",
+              "what_happened": "日本零售设备电商ストエキオンライン原本要求用户点击查看其他商品按钮，才能看到更多颜色及尺寸。运营团队通过十余次A/B测试，将全部商品规格改为常显，同时调整推荐商品位置和购物按钮设计。",
+              "business_impact": "2024年6月18日至24日的综合改版测试中，商品页转化率及销售额均较原版提高34%。",
+              "localization_lesson": "将影响购买决策的规格从二级入口移至商品页常显区域，并单独测试各项改动的贡献。",
+              "source_url": "https://mieru-ca.com/case/tenkensoui/",
+              "source_domain": "mieru-ca.com",
               "source_lang": "日语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             }
@@ -9323,21 +9323,21 @@
               "evidence_tier": "T2 权威媒体/具名词条学术"
             },
             {
-              "case_id": "case_2e983e02794a3f7c",
+              "case_id": "case_93c3ee90e1a67cfd",
               "kp_id": "reczz28kUYO4amqU",
               "polarity": "positive",
               "case_category": "正向-产品成功",
-              "case_title": "亚马逊美国首页通过分组和横向滚动增加商品发现入口",
-              "brand_or_entity": "Amazon",
+              "case_title": "Store Express取消商品规格折叠，直接展示全部选项",
+              "brand_or_entity": "店研創意 / Store Express",
               "event_year": "2024",
-              "source_market": "美国",
-              "target_market": "美国",
-              "what_happened": "亚马逊于2024年10月宣布向美国数百万购物应用用户测试新版首页，通过顶部个性化商品橱窗、改进商品分组和横向滚动展示更多相关商品，让消费者能够直接浏览推荐内容并继续此前的购物任务。",
-              "business_impact": "新版首页进入数百万美国用户参与的实际产品测试，扩展了商品展示和购物续接入口。",
-              "localization_lesson": "面向美国消费者也应测试高密度商品发现方式，通过分组和横向浏览控制信息负担。",
-              "source_url": "https://www.aboutamazon.com/news/retail/amazon-homepage-redesign-features",
-              "source_domain": "www.aboutamazon.com",
-              "source_lang": "英语",
+              "source_market": "日本",
+              "target_market": "日本",
+              "what_happened": "日本商业用品电商Store Express原本要求顾客点击按钮才能查看其他颜色和尺寸。运营团队通过A/B测试，将全部商品规格改为常驻展示，同时测试推荐商品位置和购买按钮设计，最终将规格展开方案推广至全部商品页。",
+              "business_impact": "规格常驻展示改善了转化率，商品页综合优化测试期间转化率与销售额均较原版增长34%。",
+              "localization_lesson": "日本电商应测试将颜色、尺寸等决策信息直接展开，分别衡量减少点击与增加页面密度带来的影响。",
+              "source_url": "https://mieru-ca.com/case/tenkensoui/",
+              "source_domain": "mieru-ca.com",
+              "source_lang": "日语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             }
           ]
@@ -10077,20 +10077,20 @@
           "default_status": "排期采纳",
           "cases": [
             {
-              "case_id": "case_d1eefb678e254d62",
+              "case_id": "case_91bcf40d58f09582",
               "kp_id": "reczz28kUYO4amVZ",
               "polarity": "negative",
               "case_category": "负向-法律判例",
-              "case_title": "美国联邦贸易委员会打击折叠提示与隐藏收费暗黑模式",
-              "brand_or_entity": "美国联邦贸易委员会（FTC）",
-              "event_year": "2022-2024",
+              "case_title": "TicketNetwork未显著披露票券尚未持有引发155万美元和解",
+              "brand_or_entity": "TicketNetwork与Ticket Galaxy",
+              "event_year": "2019",
               "source_market": "美国",
               "target_market": "美国",
-              "what_happened": "美国联邦贸易委员会依据《联邦贸易委员会法》第五条及《恢复在线购物者信心法》，针对在结账前隐藏强制手续费、把关键条款埋入超链接或微弱灰字提示框、以及设置单步开通却多步阻碍退订的电商与订阅软件展开执法打击。",
-              "business_impact": "涉案企业遭遇高额民事罚款、消费者退款赔偿及强制修改结账与退订流程的合规禁令。",
-              "localization_lesson": "即使在偏好极简界面的欧美市场，以折叠或悬停提示隐藏收费及退订细则也已触及监管红线。",
-              "source_url": "https://www.ftc.gov/news-events/news/press-releases/2022/09/ftc-report-shows-rise-sophisticated-dark-patterns-designed-trick-trap-consumers",
-              "source_domain": "www.ftc.gov",
+              "what_happened": "纽约州检察长指控两家票务转售企业出售尚未实际持有的演出票，消费者下单后经纪人才尝试采购。部分买家未获得承诺的座位或票券。双方公布和解方案，要求显著说明票券持有及代购状态。",
+              "business_impact": "公布的和解金额为155万美元，并要求改革信息披露方式，公告发布时仍待法院批准。",
+              "localization_lesson": "商品页须显著区分现货、预售及代购状态，购买按钮附近明确陈列履约条件与交付风险。",
+              "source_url": "https://ag.ny.gov/press-release/2019/attorney-general-james-announces-settlement-ticket-resale-companies-selling",
+              "source_domain": "ag.ny.gov",
               "source_lang": "英语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
@@ -10113,21 +10113,21 @@
               "evidence_tier": "T2 权威媒体/具名词条学术"
             },
             {
-              "case_id": "case_59c7521e7d024bcd",
+              "case_id": "case_313865ad8bc3c57d",
               "kp_id": "reczz28kUYO4amVZ",
               "polarity": "positive",
               "case_category": "正向-营销成功",
-              "case_title": "韩国护肤品牌按购物车金额解释优惠权益使购买转化率达到原来的4倍",
-              "brand_or_entity": "TROIAREUKE（트로이아르케）",
-              "event_year": "2020",
-              "source_market": "韩国",
-              "target_market": "韩国",
-              "what_happened": "韩国护肤品牌TROIAREUKE通过Channel Talk对放弃购物车的消费者进行分组，根据购物车金额发送对应优惠信息。针对未达到五万韩元免运门槛的消费者，品牌提供免运券，直接回应其对额外配送成本的顾虑。",
-              "business_impact": "服务商公布的客户案例显示，该购物车召回营销活动的购买转化率达到此前的4倍。",
-              "localization_lesson": "韩国电商营销页面应明确免运门槛、当前差额和优惠适用条件，针对不同购物金额提供对应信息。",
-              "source_url": "https://channel.io/kr/blog/articles/marketing-strategy-e522476c",
-              "source_domain": "channel.io",
-              "source_lang": "韩语",
+              "case_title": "Airbnb在美国推出含费用总价展示并获得数百万访客启用",
+              "brand_or_entity": "Airbnb",
+              "event_year": "2023",
+              "source_market": "美国",
+              "target_market": "美国",
+              "what_happened": "Airbnb于2022年12月在美国及其他尚无相应价格展示要求的市场推出总价显示选项，允许访客在应用内查看包含各项费用的税前总价。平台随后公开推广该功能，强调预算比较和房东定价透明度。",
+              "business_impact": "截至2023年6月，平台披露已有超过800万访客启用总价开关，未单列美国用户数量。",
+              "localization_lesson": "在搜索及商品详情环节提供统一的总价展示，并分别监测功能启用率、预订率与价格投诉。",
+              "source_url": "https://news.airbnb.com/airbnb-joins-white-house-to-highlight-total-price-display",
+              "source_domain": "news.airbnb.com",
+              "source_lang": "英语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
@@ -10156,55 +10156,55 @@
   "region_vertical_counts": {
     "马来西亚": {
       "kps": 237,
-      "cases": 3015
+      "cases": 3009
     },
     "沙特阿拉伯": {
       "kps": 485,
-      "cases": 6295
+      "cases": 6345
     },
     "瑞典": {
       "kps": 329,
-      "cases": 4346
+      "cases": 4377
     },
     "澳大利亚": {
       "kps": 612,
-      "cases": 8259
+      "cases": 8316
     },
     "中国": {
       "kps": 2264,
-      "cases": 30468
+      "cases": 30720
     },
     "美国": {
       "kps": 6946,
-      "cases": 93603
+      "cases": 94404
     },
     "法国": {
       "kps": 1441,
-      "cases": 19238
+      "cases": 19382
     },
     "德国": {
       "kps": 1807,
-      "cases": 24173
+      "cases": 24357
     },
     "印度尼西亚": {
       "kps": 370,
-      "cases": 4861
+      "cases": 4879
     },
     "埃及": {
       "kps": 146,
-      "cases": 1879
+      "cases": 1897
     },
     "利比亚": {
       "kps": 3,
-      "cases": 36
+      "cases": 35
     },
     "尼泊尔": {
       "kps": 36,
-      "cases": 465
+      "cases": 466
     },
     "埃塞俄比亚": {
       "kps": 35,
-      "cases": 457
+      "cases": 459
     },
     "苏丹": {
       "kps": 2,
@@ -10216,43 +10216,43 @@
     },
     "日本": {
       "kps": 2573,
-      "cases": 34569
+      "cases": 34841
     },
     "尼日利亚": {
       "kps": 109,
-      "cases": 1470
+      "cases": 1485
     },
     "英国": {
       "kps": 2611,
-      "cases": 35293
+      "cases": 35614
     },
     "俄罗斯": {
       "kps": 160,
-      "cases": 2098
+      "cases": 2125
     },
     "萨摩亚": {
       "kps": 21,
-      "cases": 244
+      "cases": 247
     },
     "新西兰": {
       "kps": 160,
-      "cases": 2063
+      "cases": 2075
     },
     "丹麦": {
       "kps": 159,
-      "cases": 2008
+      "cases": 2024
     },
     "巴拿马": {
       "kps": 13,
-      "cases": 156
+      "cases": 164
     },
     "波多黎各": {
       "kps": 5,
-      "cases": 55
+      "cases": 57
     },
     "哥伦比亚": {
       "kps": 89,
-      "cases": 1151
+      "cases": 1158
     },
     "奥斯曼帝国": {
       "kps": 1,
@@ -10260,7 +10260,7 @@
     },
     "瑞士": {
       "kps": 292,
-      "cases": 3849
+      "cases": 3912
     },
     "俄罗斯帝国": {
       "kps": 1,
@@ -10272,31 +10272,31 @@
     },
     "以色列": {
       "kps": 130,
-      "cases": 1688
+      "cases": 1710
     },
     "巴勒斯坦": {
       "kps": 15,
-      "cases": 170
+      "cases": 176
     },
     "韩国": {
       "kps": 967,
-      "cases": 13004
+      "cases": 13119
     },
     "南非": {
       "kps": 118,
-      "cases": 1568
+      "cases": 1573
     },
     "芬兰": {
       "kps": 104,
-      "cases": 1375
+      "cases": 1378
     },
     "挪威": {
       "kps": 150,
-      "cases": 1940
+      "cases": 1943
     },
     "葡萄牙": {
       "kps": 119,
-      "cases": 1510
+      "cases": 1534
     },
     "北爱尔兰": {
       "kps": 6,
@@ -10304,39 +10304,39 @@
     },
     "印度": {
       "kps": 756,
-      "cases": 10114
+      "cases": 10171
     },
     "巴基斯坦": {
       "kps": 64,
-      "cases": 803
+      "cases": 809
     },
     "墨西哥": {
       "kps": 401,
-      "cases": 5215
+      "cases": 5231
     },
     "约旦": {
       "kps": 37,
-      "cases": 463
+      "cases": 469
     },
     "黎巴嫩": {
       "kps": 32,
-      "cases": 389
+      "cases": 396
     },
     "叙利亚": {
       "kps": 23,
-      "cases": 298
+      "cases": 299
     },
     "伊拉克": {
       "kps": 28,
-      "cases": 353
+      "cases": 360
     },
     "孟加拉国": {
       "kps": 55,
-      "cases": 695
+      "cases": 697
     },
     "加拿大": {
       "kps": 376,
-      "cases": 4998
+      "cases": 5035
     },
     "格陵兰": {
       "kps": 6,
@@ -10352,7 +10352,7 @@
     },
     "泰国": {
       "kps": 249,
-      "cases": 3296
+      "cases": 3315
     },
     "菲律宾": {
       "kps": 122,
@@ -10360,23 +10360,23 @@
     },
     "比利时": {
       "kps": 161,
-      "cases": 2094
+      "cases": 2114
     },
     "阿尔及利亚": {
       "kps": 23,
-      "cases": 267
+      "cases": 277
     },
     "科特迪瓦": {
       "kps": 23,
-      "cases": 295
+      "cases": 296
     },
     "伊朗": {
       "kps": 74,
-      "cases": 920
+      "cases": 933
     },
     "摩洛哥": {
       "kps": 85,
-      "cases": 1107
+      "cases": 1106
     },
     "东帝汶": {
       "kps": 2,
@@ -10384,11 +10384,11 @@
     },
     "意大利": {
       "kps": 531,
-      "cases": 7062
+      "cases": 7115
     },
     "西班牙": {
       "kps": 526,
-      "cases": 6914
+      "cases": 6940
     },
     "缅甸": {
       "kps": 22,
@@ -10408,35 +10408,35 @@
     },
     "新加坡": {
       "kps": 296,
-      "cases": 4027
+      "cases": 4061
     },
     "中国台湾": {
       "kps": 105,
-      "cases": 1395
+      "cases": 1398
     },
     "阿联酋": {
       "kps": 456,
-      "cases": 6036
+      "cases": 6102
     },
     "爱尔兰": {
       "kps": 150,
-      "cases": 1967
+      "cases": 1972
     },
     "肯尼亚": {
       "kps": 84,
-      "cases": 1131
+      "cases": 1136
     },
     "奥地利": {
       "kps": 128,
-      "cases": 1650
+      "cases": 1663
     },
     "波兰": {
       "kps": 127,
-      "cases": 1685
+      "cases": 1686
     },
     "荷兰": {
       "kps": 365,
-      "cases": 4794
+      "cases": 4824
     },
     "立陶宛": {
       "kps": 16,
@@ -10444,7 +10444,7 @@
     },
     "阿根廷": {
       "kps": 155,
-      "cases": 2070
+      "cases": 2077
     },
     "苏格兰": {
       "kps": 14,
@@ -10452,7 +10452,7 @@
     },
     "赞比亚": {
       "kps": 7,
-      "cases": 85
+      "cases": 84
     },
     "吉尔吉斯斯坦": {
       "kps": 13,
@@ -10464,11 +10464,11 @@
     },
     "乌克兰": {
       "kps": 53,
-      "cases": 682
+      "cases": 683
     },
     "老挝": {
       "kps": 15,
-      "cases": 194
+      "cases": 192
     },
     "布隆迪": {
       "kps": 2,
@@ -10488,7 +10488,7 @@
     },
     "佛得角": {
       "kps": 7,
-      "cases": 83
+      "cases": 82
     },
     "梵蒂冈": {
       "kps": 6,
@@ -10496,7 +10496,7 @@
     },
     "克罗地亚": {
       "kps": 21,
-      "cases": 274
+      "cases": 276
     },
     "塞内加尔": {
       "kps": 24,
@@ -10508,23 +10508,23 @@
     },
     "希腊": {
       "kps": 70,
-      "cases": 934
+      "cases": 944
     },
     "欧盟": {
       "kps": 910,
-      "cases": 12774
+      "cases": 12883
     },
     "文莱": {
       "kps": 7,
-      "cases": 92
+      "cases": 93
     },
     "科威特": {
       "kps": 38,
-      "cases": 501
+      "cases": 515
     },
     "阿曼": {
       "kps": 18,
-      "cases": 221
+      "cases": 227
     },
     "根西岛": {
       "kps": 1,
@@ -10536,7 +10536,7 @@
     },
     "加纳": {
       "kps": 47,
-      "cases": 606
+      "cases": 611
     },
     "北美": {
       "kps": 3,
@@ -10544,7 +10544,7 @@
     },
     "巴西": {
       "kps": 474,
-      "cases": 6432
+      "cases": 6458
     },
     "贝宁": {
       "kps": 9,
@@ -10552,11 +10552,11 @@
     },
     "特立尼达和多巴哥": {
       "kps": 8,
-      "cases": 82
+      "cases": 80
     },
     "中国香港": {
       "kps": 104,
-      "cases": 1392
+      "cases": 1399
     },
     "英格兰": {
       "kps": 26,
@@ -10564,7 +10564,7 @@
     },
     "阿富汗": {
       "kps": 22,
-      "cases": 255
+      "cases": 260
     },
     "南斯拉夫": {
       "kps": 2,
@@ -10572,15 +10572,15 @@
     },
     "欧洲": {
       "kps": 331,
-      "cases": 4420
+      "cases": 4451
     },
     "卡塔尔": {
       "kps": 66,
-      "cases": 852
+      "cases": 851
     },
     "越南": {
       "kps": 173,
-      "cases": 2304
+      "cases": 2317
     },
     "百慕大": {
       "kps": 1,
@@ -10620,7 +10620,7 @@
     },
     "巴拉圭": {
       "kps": 7,
-      "cases": 90
+      "cases": 94
     },
     "牙买加": {
       "kps": 17,
@@ -10632,11 +10632,11 @@
     },
     "玻利维亚": {
       "kps": 9,
-      "cases": 112
+      "cases": 111
     },
     "柬埔寨": {
       "kps": 19,
-      "cases": 261
+      "cases": 267
     },
     "美属萨摩亚": {
       "kps": 1,
@@ -10648,23 +10648,23 @@
     },
     "捷克": {
       "kps": 60,
-      "cases": 779
+      "cases": 787
     },
     "智利": {
       "kps": 75,
-      "cases": 992
+      "cases": 997
     },
     "秘鲁": {
       "kps": 54,
-      "cases": 713
+      "cases": 712
     },
     "匈牙利": {
       "kps": 60,
-      "cases": 806
+      "cases": 809
     },
     "全球": {
       "kps": 706,
-      "cases": 9429
+      "cases": 9589
     },
     "危地马拉": {
       "kps": 12,
@@ -10688,7 +10688,7 @@
     },
     "巴布亚新几内亚": {
       "kps": 4,
-      "cases": 49
+      "cases": 52
     },
     "阿尔巴尼亚": {
       "kps": 8,
@@ -10696,7 +10696,7 @@
     },
     "马尔代夫": {
       "kps": 7,
-      "cases": 88
+      "cases": 90
     },
     "津巴布韦": {
       "kps": 7,
@@ -10736,7 +10736,7 @@
     },
     "爱沙尼亚": {
       "kps": 29,
-      "cases": 386
+      "cases": 385
     },
     "拉脱维亚": {
       "kps": 13,
@@ -10748,7 +10748,7 @@
     },
     "塞尔维亚": {
       "kps": 28,
-      "cases": 364
+      "cases": 371
     },
     "科索沃": {
       "kps": 3,
@@ -10760,15 +10760,15 @@
     },
     "塔吉克斯坦": {
       "kps": 12,
-      "cases": 140
+      "cases": 139
     },
     "巴林": {
       "kps": 21,
-      "cases": 258
+      "cases": 270
     },
     "魁北克": {
       "kps": 3,
-      "cases": 32
+      "cases": 33
     },
     "阿塞拜疆": {
       "kps": 25,
@@ -10780,19 +10780,19 @@
     },
     "哈萨克斯坦": {
       "kps": 44,
-      "cases": 597
+      "cases": 602
     },
     "博茨瓦纳": {
       "kps": 6,
-      "cases": 70
+      "cases": 72
     },
     "委内瑞拉": {
       "kps": 11,
-      "cases": 127
+      "cases": 126
     },
     "泽西岛": {
       "kps": 2,
-      "cases": 22
+      "cases": 21
     },
     "马拉维": {
       "kps": 3,
@@ -10812,7 +10812,7 @@
     },
     "中东": {
       "kps": 32,
-      "cases": 410
+      "cases": 412
     },
     "安道尔": {
       "kps": 1,
@@ -10824,11 +10824,11 @@
     },
     "几内亚比绍": {
       "kps": 1,
-      "cases": 14
+      "cases": 13
     },
     "安哥拉": {
       "kps": 3,
-      "cases": 43
+      "cases": 42
     },
     "中亚": {
       "kps": 2,
@@ -10844,7 +10844,7 @@
     },
     "乌兹别克斯坦": {
       "kps": 32,
-      "cases": 433
+      "cases": 436
     },
     "东南亚": {
       "kps": 10,
@@ -10860,11 +10860,11 @@
     },
     "马达加斯加": {
       "kps": 4,
-      "cases": 48
+      "cases": 50
     },
     "不丹": {
       "kps": 7,
-      "cases": 85
+      "cases": 86
     },
     "几内亚": {
       "kps": 2,
@@ -10884,11 +10884,11 @@
     },
     "突尼斯": {
       "kps": 14,
-      "cases": 169
+      "cases": 180
     },
     "汤加": {
       "kps": 9,
-      "cases": 116
+      "cases": 115
     },
     "法属波利尼西亚": {
       "kps": 2,
@@ -10944,7 +10944,7 @@
     },
     "塞浦路斯": {
       "kps": 11,
-      "cases": 139
+      "cases": 147
     },
     "圣皮埃尔和密克隆": {
       "kps": 1,
@@ -11012,7 +11012,7 @@
     },
     "非洲": {
       "kps": 8,
-      "cases": 101
+      "cases": 105
     },
     "北欧": {
       "kps": 7,
@@ -11020,11 +11020,11 @@
     },
     "斯洛伐克": {
       "kps": 13,
-      "cases": 169
+      "cases": 170
     },
     "东亚文化圈": {
       "kps": 6,
-      "cases": 76
+      "cases": 80
     },
     "帕劳": {
       "kps": 3,
@@ -11044,7 +11044,7 @@
     },
     "土库曼斯坦": {
       "kps": 1,
-      "cases": 11
+      "cases": 10
     },
     "拉美": {
       "kps": 4,
@@ -12001,20 +12001,20 @@
       "primary_url": "https://www.ijdesign.org/index.php/IJDesign/article/view/267/163",
       "cases": [
         {
-          "case_id": "case_d1eefb678e254d62",
+          "case_id": "case_91bcf40d58f09582",
           "kp_id": "reczz28kUYO4amVZ",
           "polarity": "negative",
           "case_category": "负向-法律判例",
-          "case_title": "美国联邦贸易委员会打击折叠提示与隐藏收费暗黑模式",
-          "brand_or_entity": "美国联邦贸易委员会（FTC）",
-          "event_year": "2022-2024",
+          "case_title": "TicketNetwork未显著披露票券尚未持有引发155万美元和解",
+          "brand_or_entity": "TicketNetwork与Ticket Galaxy",
+          "event_year": "2019",
           "source_market": "美国",
           "target_market": "美国",
-          "what_happened": "美国联邦贸易委员会依据《联邦贸易委员会法》第五条及《恢复在线购物者信心法》，针对在结账前隐藏强制手续费、把关键条款埋入超链接或微弱灰字提示框、以及设置单步开通却多步阻碍退订的电商与订阅软件展开执法打击。",
-          "business_impact": "涉案企业遭遇高额民事罚款、消费者退款赔偿及强制修改结账与退订流程的合规禁令。",
-          "localization_lesson": "即使在偏好极简界面的欧美市场，以折叠或悬停提示隐藏收费及退订细则也已触及监管红线。",
-          "source_url": "https://www.ftc.gov/news-events/news/press-releases/2022/09/ftc-report-shows-rise-sophisticated-dark-patterns-designed-trick-trap-consumers",
-          "source_domain": "www.ftc.gov",
+          "what_happened": "纽约州检察长指控两家票务转售企业出售尚未实际持有的演出票，消费者下单后经纪人才尝试采购。部分买家未获得承诺的座位或票券。双方公布和解方案，要求显著说明票券持有及代购状态。",
+          "business_impact": "公布的和解金额为155万美元，并要求改革信息披露方式，公告发布时仍待法院批准。",
+          "localization_lesson": "商品页须显著区分现货、预售及代购状态，购买按钮附近明确陈列履约条件与交付风险。",
+          "source_url": "https://ag.ny.gov/press-release/2019/attorney-general-james-announces-settlement-ticket-resale-companies-selling",
+          "source_domain": "ag.ny.gov",
           "source_lang": "英语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
@@ -12037,21 +12037,21 @@
           "evidence_tier": "T2 权威媒体/具名词条学术"
         },
         {
-          "case_id": "case_59c7521e7d024bcd",
+          "case_id": "case_313865ad8bc3c57d",
           "kp_id": "reczz28kUYO4amVZ",
           "polarity": "positive",
           "case_category": "正向-营销成功",
-          "case_title": "韩国护肤品牌按购物车金额解释优惠权益使购买转化率达到原来的4倍",
-          "brand_or_entity": "TROIAREUKE（트로이아르케）",
-          "event_year": "2020",
-          "source_market": "韩国",
-          "target_market": "韩国",
-          "what_happened": "韩国护肤品牌TROIAREUKE通过Channel Talk对放弃购物车的消费者进行分组，根据购物车金额发送对应优惠信息。针对未达到五万韩元免运门槛的消费者，品牌提供免运券，直接回应其对额外配送成本的顾虑。",
-          "business_impact": "服务商公布的客户案例显示，该购物车召回营销活动的购买转化率达到此前的4倍。",
-          "localization_lesson": "韩国电商营销页面应明确免运门槛、当前差额和优惠适用条件，针对不同购物金额提供对应信息。",
-          "source_url": "https://channel.io/kr/blog/articles/marketing-strategy-e522476c",
-          "source_domain": "channel.io",
-          "source_lang": "韩语",
+          "case_title": "Airbnb在美国推出含费用总价展示并获得数百万访客启用",
+          "brand_or_entity": "Airbnb",
+          "event_year": "2023",
+          "source_market": "美国",
+          "target_market": "美国",
+          "what_happened": "Airbnb于2022年12月在美国及其他尚无相应价格展示要求的市场推出总价显示选项，允许访客在应用内查看包含各项费用的税前总价。平台随后公开推广该功能，强调预算比较和房东定价透明度。",
+          "business_impact": "截至2023年6月，平台披露已有超过800万访客启用总价开关，未单列美国用户数量。",
+          "localization_lesson": "在搜索及商品详情环节提供统一的总价展示，并分别监测功能启用率、预订率与价格投诉。",
+          "source_url": "https://news.airbnb.com/airbnb-joins-white-house-to-highlight-total-price-display",
+          "source_domain": "news.airbnb.com",
+          "source_lang": "英语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
@@ -12091,20 +12091,20 @@
           "evidence_tier": "T2 权威媒体/具名词条学术"
         },
         {
-          "case_id": "case_a80078859f64a38f",
+          "case_id": "case_281682bf67c90cb4",
           "kp_id": "reczz28kUYO4amVZ",
           "polarity": "positive",
           "case_category": "正向-产品成功",
-          "case_title": "日本服装电商同步展示尺码库存与替代商品使购买率达到原来的1.3倍",
-          "brand_or_entity": "Makip（株式会社メイキップ）",
-          "event_year": "2025",
+          "case_title": "日本店研创意将隐藏的颜色尺寸选项改为全部常显",
+          "brand_or_entity": "株式会社店研創意",
+          "event_year": "2024",
           "source_market": "日本",
           "target_market": "日本",
-          "what_happened": "日本电商技术企业Makip推出aunn库存及类似商品推荐功能，将消费者体型数据与商家的尺码、颜色库存数据连接。当原商品缺货时，页面自动展示符合消费者体型、款式相似且仍有库存的替代商品。",
-          "business_impact": "多家电商网站同期开展的AB测试显示，展示该功能时的购买率约为未展示时的1.3倍。",
-          "localization_lesson": "进入日本服装市场时，将尺码适配、实时库存及替代商品放在同一决策区域，减少反复核对。",
-          "source_url": "https://prtimes.jp/main/html/rd/p/000000067.000017358.html",
-          "source_domain": "prtimes.jp",
+          "what_happened": "日本零售设备电商ストエキオンライン原本要求用户点击查看其他商品按钮，才能看到更多颜色及尺寸。运营团队通过十余次A/B测试，将全部商品规格改为常显，同时调整推荐商品位置和购物按钮设计。",
+          "business_impact": "2024年6月18日至24日的综合改版测试中，商品页转化率及销售额均较原版提高34%。",
+          "localization_lesson": "将影响购买决策的规格从二级入口移至商品页常显区域，并单独测试各项改动的贡献。",
+          "source_url": "https://mieru-ca.com/case/tenkensoui/",
+          "source_domain": "mieru-ca.com",
           "source_lang": "日语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         }
@@ -12247,21 +12247,21 @@
           "evidence_tier": "T2 权威媒体/具名词条学术"
         },
         {
-          "case_id": "case_2e983e02794a3f7c",
+          "case_id": "case_93c3ee90e1a67cfd",
           "kp_id": "reczz28kUYO4amqU",
           "polarity": "positive",
           "case_category": "正向-产品成功",
-          "case_title": "亚马逊美国首页通过分组和横向滚动增加商品发现入口",
-          "brand_or_entity": "Amazon",
+          "case_title": "Store Express取消商品规格折叠，直接展示全部选项",
+          "brand_or_entity": "店研創意 / Store Express",
           "event_year": "2024",
-          "source_market": "美国",
-          "target_market": "美国",
-          "what_happened": "亚马逊于2024年10月宣布向美国数百万购物应用用户测试新版首页，通过顶部个性化商品橱窗、改进商品分组和横向滚动展示更多相关商品，让消费者能够直接浏览推荐内容并继续此前的购物任务。",
-          "business_impact": "新版首页进入数百万美国用户参与的实际产品测试，扩展了商品展示和购物续接入口。",
-          "localization_lesson": "面向美国消费者也应测试高密度商品发现方式，通过分组和横向浏览控制信息负担。",
-          "source_url": "https://www.aboutamazon.com/news/retail/amazon-homepage-redesign-features",
-          "source_domain": "www.aboutamazon.com",
-          "source_lang": "英语",
+          "source_market": "日本",
+          "target_market": "日本",
+          "what_happened": "日本商业用品电商Store Express原本要求顾客点击按钮才能查看其他颜色和尺寸。运营团队通过A/B测试，将全部商品规格改为常驻展示，同时测试推荐商品位置和购买按钮设计，最终将规格展开方案推广至全部商品页。",
+          "business_impact": "规格常驻展示改善了转化率，商品页综合优化测试期间转化率与销售额均较原版增长34%。",
+          "localization_lesson": "日本电商应测试将颜色、尺寸等决策信息直接展开，分别衡量减少点击与增加页面密度带来的影响。",
+          "source_url": "https://mieru-ca.com/case/tenkensoui/",
+          "source_domain": "mieru-ca.com",
+          "source_lang": "日语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         }
       ],
@@ -13615,24 +13615,6 @@
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
-          "case_id": "case_cf711fd4246fa11b",
-          "kp_id": "reczz28kfYp14nV3",
-          "polarity": "negative",
-          "case_category": "负向-公关灾难",
-          "case_title": "Discord全球年龄验证计划引发隐私争议并推迟部署",
-          "brand_or_entity": "Discord",
-          "event_year": "2026",
-          "source_market": "美国",
-          "target_market": "美国及全球市场",
-          "what_happened": "Discord公布全球年龄保障方案后，大量用户误以为所有账户均须提交身份证件或接受面部扫描才能继续使用。面对隐私和身份安全争议，公司公开承认沟通失误，并重新解释成年人验证机制。",
-          "business_impact": "公司于2月宣布将全球部署推迟至2026年下半年，同时保留已有法定义务地区的实施安排。",
-          "localization_lesson": "年龄验证上线前公布触发范围、替代验证方式和数据处理规则，分别说明各地区强制要求。",
-          "source_url": "https://discord.com/blog/getting-global-age-assurance-right-what-we-got-wrong-and-whats-changing?ICID=ref_fark",
-          "source_domain": "discord.com",
-          "source_lang": "英语",
-          "evidence_tier": "T1 一手法规/判例/官方公告"
-        },
-        {
           "case_id": "case_44f490262b2c42d0",
           "kp_id": "reczz28kfYp14nV3",
           "polarity": "negative",
@@ -13667,6 +13649,24 @@
           "source_domain": "about.fb.com",
           "source_lang": "韩语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
+        },
+        {
+          "case_id": "case_c6042fb0a78ccfc0",
+          "kp_id": "reczz28kfYp14nV3",
+          "polarity": "positive",
+          "case_category": "正向-产品成功",
+          "case_title": "Roblox面向韩国及全球推进分级账号与人脸年龄核验适配",
+          "brand_or_entity": "Roblox（罗布乐思）",
+          "event_year": "2025",
+          "source_market": "美国",
+          "target_market": "韩国 全球",
+          "what_happened": "Roblox为应对多国未成年人保护压力，推出基于人脸分析或证件的年龄估算核验工具，并按5至8岁与9至15岁划分分级产品体验；在韩国市场同步对接当地14岁独立数字同意线与19岁成人分级界线，同时借合规改版拓展20岁以上成年用户群体。",
+          "business_impact": "在满足韩国及多国儿童安全合规要求的同时，稳住未成年人留存并开拓韩国成年玩家增量市场。",
+          "localization_lesson": "全球统一安全架构须预留各国法定同意年龄与分级阈值接口，避免一刀切封锁误伤本地增长。",
+          "source_url": "https://www.mk.co.kr/en/world/12185728",
+          "source_domain": "www.mk.co.kr",
+          "source_lang": "韩语",
+          "evidence_tier": "T2 权威媒体/具名词条学术"
         }
       ],
       "rules": [
@@ -13909,75 +13909,75 @@
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
-          "case_id": "case_204b344a9841a788",
+          "case_id": "case_73161bd520488e4c",
           "kp_id": "reczz28kfZ1xjs31",
           "polarity": "positive",
-          "case_category": "正向-产品成功",
-          "case_title": "Getty Images携手NVIDIA Edify仅用授权正版库训练并提供无上限IP赔付",
-          "brand_or_entity": "Getty Images / NVIDIA (Edify)",
-          "event_year": "2024",
-          "source_market": "美国",
-          "target_market": "全球",
-          "what_happened": "为消除企业客户使用AI绘图的版权侵权顾虑，Getty Images联合NVIDIA基于Edify架构推出商用安全图像工具。该模型仅采用自有正版授权图库训练并向供稿人分成，且承诺为商用客户兜底无上限知识产权赔付，精准避开知名IP侵权泥潭。",
-          "business_impact": "干净的版权溯源与无上限赔付条款打动大批跨国广告主与大型企业采购，在通用大模型版权诉讼潮中开辟高溢价B端赛道。",
-          "localization_lesson": "面对各国对经典IP与训练语料日趋严厉的司法追责，全正版授权训练加商业赔付承诺是AI工具赢得大型企业的有效路径。",
-          "source_url": "https://investors.gettyimages.com/news-releases/news-release-details/getty-images-launches-commercially-safe-generative-ai-offering",
-          "source_domain": "investors.gettyimages.com",
-          "source_lang": "英语",
+          "case_category": "正向-营销成功",
+          "case_title": "CoeFont名人AI视频生成器首周生成超过1090万次",
+          "brand_or_entity": "CoeFont / おしゃべりひろゆきメーカー",
+          "event_year": "2022",
+          "source_market": "日本",
+          "target_market": "日本",
+          "what_happened": "日本AI语音平台CoeFont推出以网络名人西村博之为核心的视频生成器，用户输入文字即可生成由其AI声音朗读的模拟视频。公司公布首周使用数据，并在公告中刊载西村博之本人回应。",
+          "business_impact": "上线一周累计生成视频超过1090万次，AI语音输出文本超过4亿字符。",
+          "localization_lesson": "名人形象生成营销应事先核验声音与肖像授权范围，并将用户生成次数和实际付费转化分开统计。",
+          "source_url": "https://prtimes.jp/main/html/rd/p/000000031.000078329.html",
+          "source_domain": "prtimes.jp",
+          "source_lang": "日语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
-          "case_id": "case_ae7990bfd37aaabf",
+          "case_id": "case_c6b2069edfdb30ac",
+          "kp_id": "reczz28kfZ1xjs31",
+          "polarity": "negative",
+          "case_category": "负向-公关灾难",
+          "case_title": "Sora 2生成近似日本既有作品引发版权行业组织正式交涉",
+          "brand_or_entity": "OpenAI / Sora 2",
+          "event_year": "2025",
+          "source_market": "美国",
+          "target_market": "日本",
+          "what_happened": "日本内容海外流通促进机构CODA称发现Sora 2生成大量日本既有内容或高度近似视频，于10月27日向OpenAI提交正式要求书，要求停止未经许可使用会员作品训练，并妥善处理相关生成物侵权投诉。",
+          "business_impact": "平台遭遇日本版权行业组织公开交涉，训练素材及侵权投诉处理机制受到质疑，尚非司法侵权认定。",
+          "localization_lesson": "进入日本市场前应建立本地动漫IP相似性测试集，并提供权利人可直接提交训练异议与生成投诉的渠道。",
+          "source_url": "https://www.coda-cj.jp/news/2577/",
+          "source_domain": "www.coda-cj.jp",
+          "source_lang": "日语",
+          "evidence_tier": "T1 一手法规/判例/官方公告"
+        },
+        {
+          "case_id": "case_040724bb618371f9",
+          "kp_id": "reczz28kfZ1xjs31",
+          "polarity": "negative",
+          "case_category": "负向-商业受挫",
+          "case_title": "韩国AI聊天平台应日本彩虹社要求清理未授权角色内容",
+          "brand_or_entity": "Scatter Lab / zeta",
+          "event_year": "2026",
+          "source_market": "韩国",
+          "target_market": "日本",
+          "what_happened": "韩国Scatter Lab运营的AI聊天平台zeta允许用户创建互动角色及剧情。日本虚拟主播团体彩虹社运营企业ANYCOLOR发现相关内容未经许可使用其拥有权利的素材，要求全面删除，平台随后公布清理行动。",
+          "business_impact": "平台启动相关用户生成剧情的删除工作，具体下架数量及完成时间尚未公布。",
+          "localization_lesson": "向日本开放用户自建AI角色时，应将虚拟主播姓名、头像和角色设定纳入发布前审核及批量下架机制。",
+          "source_url": "https://kai-you.net/article/96808",
+          "source_domain": "kai-you.net",
+          "source_lang": "日语",
+          "evidence_tier": "T2 权威媒体/具名词条学术"
+        },
+        {
+          "case_id": "case_bf9d080cd717ebed",
           "kp_id": "reczz28kfZ1xjs31",
           "polarity": "negative",
           "case_category": "负向-法律判例",
-          "case_title": "杭州互联网法院裁定开放LoRA微调奥特曼模型的AI平台构成帮助侵权",
-          "brand_or_entity": "杭州互联网法院 / 某AI模型广场平台",
+          "case_title": "商业AI换脸小程序使用他人视频被判赔7500元",
+          "brand_or_entity": "上海易某网络科技有限公司 / 某颜小程序",
           "event_year": "2024",
           "source_market": "中国",
           "target_market": "中国",
-          "what_happened": "2024年9月一审及12月二审维持原判中，杭州互联网法院审理了用户微调奥特曼LoRA模型并在AI广场展示营利案。法院认定AI平台不能机械套用避风港或技术中立原则免责，须对未尽过滤注意义务承担帮助侵权责任并赔偿3万元。",
-          "business_impact": "判例将平台合规义务从单纯文生图延伸至模型广场与微调生态，促使国内开源模型社区大幅收紧二创角色模型上架审核。",
-          "localization_lesson": "运营支持用户自定义微调与模型分享的AI社区时，必须在模型广场上架前实施版权IP图像检测与下架申诉闭环。",
-          "source_url": "https://ipc.court.gov.cn/zh-cn/news/view-4513.html",
-          "source_domain": "ipc.court.gov.cn",
+          "what_happened": "上海易某网络科技有限公司通过换脸小程序提供他人拍摄的视频素材和AI合成功能。上海市嘉定区人民法院认定局部替换后的视频与原作实质性相似，平台商业性提供素材与技术的行为侵犯信息网络传播权。",
+          "business_impact": "法院判赔经济损失及合理开支7500元，企业删除相关视频并办理算法备案等整改手续，双方均未上诉。",
+          "localization_lesson": "中国市场上线AI换脸模板前，应逐项核验底片著作权及生成合成用途授权，不能仅凭局部替换主张合理使用。",
+          "source_url": "https://www.court.gov.cn/zixun/xiangqing/462881.html",
+          "source_domain": "www.court.gov.cn",
           "source_lang": "中文",
-          "evidence_tier": "T1 一手法规/判例/官方公告"
-        },
-        {
-          "case_id": "case_968984fd329df252",
-          "kp_id": "reczz28kfZ1xjs31",
-          "polarity": "positive",
-          "case_category": "正向-产品成功",
-          "case_title": "狮门影业授权Runway定制AI视频模型并战略入股联合开发IP短剧",
-          "brand_or_entity": "Lionsgate / Runway",
-          "event_year": "2024",
-          "source_market": "美国",
-          "target_market": "美国 / 全球",
-          "what_happened": "好莱坞片厂狮门影业与AI视频公司Runway达成先授权后协作商业协议，开放部分影视片库训练专属定制视频模型用于前期分镜与概念开发，随后升级为战略股权合作与联合开发协议，用AI制作《疾速追杀》等IP衍生短剧。",
-          "business_impact": "验证了传统IP版权方通过定制模型授权与联合制片入股AI赛道的双赢路径，大幅压缩前期视觉研发成本。",
-          "localization_lesson": "相比在灰色地带抓取经典IP引发诉讼，直接与头部版权方签订定制训练授权与利益捆绑协议才是AI视频商业化正道。",
-          "source_url": "https://runway.com/news/runway-partners-with-lionsgate",
-          "source_domain": "runway.com",
-          "source_lang": "英语",
-          "evidence_tier": "T1 一手法规/判例/官方公告"
-        },
-        {
-          "case_id": "case_2f0ebee492fcccef",
-          "kp_id": "reczz28kfZ1xjs31",
-          "polarity": "positive",
-          "case_category": "正向-产品成功",
-          "case_title": "日本插画平台Pixiv通过AI作品强制打标与FANBOX禁入保住画师生态",
-          "brand_or_entity": "Pixiv（ピクシブ）",
-          "event_year": "2023-2024",
-          "source_market": "日本",
-          "target_market": "日本 / 全球",
-          "what_happened": "面对AI绘图井喷冲击，日本最大插画社区Pixiv上线AI生成内容强制标签、搜索隐藏开关与独立AI榜单，明令禁止未经许可模仿在世画师个人画风，并在创作者订阅变现平台pixiv FANBOX全面禁止AI生成作品上架。",
-          "business_impact": "既保留了AI工具尝鲜用户流量，又守住了人类画师的核心订阅收入与社区信任，避免了核心创作者大规模出走。",
-          "localization_lesson": "日本二次元与同人生态高度重视画师人格与社群契约，平台必须在产品分层与变现隔离上给出明确制度边界。",
-          "source_url": "https://fanbox.pixiv.help/hc/en-us/articles/20299395982489-What-is-AI-generated-content",
-          "source_domain": "fanbox.pixiv.help",
-          "source_lang": "英语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
         }
       ],
