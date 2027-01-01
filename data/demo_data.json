@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-31 11:12 UTC",
+    "generated_at": "2027-01-01 02:41 UTC",
     "brand": "CreateWithHao · Global Business Expansion Pre-Flight & Strategy Engine",
     "master_db_stats": {
       "total_knowledge_points": 17474,
       "s_tier_knowledge_points": 12312,
-      "unique_canonical_cases": 209574,
-      "unique_canonical_urls": 201016,
-      "kp_case_links": 235398,
-      "total_cases_in_local_db": 209574,
-      "real_case_rows": 235398,
+      "unique_canonical_cases": 210947,
+      "unique_canonical_urls": 202392,
+      "kp_case_links": 237018,
+      "total_cases_in_local_db": 210947,
+      "real_case_rows": 237018,
       "kps_with_non_seed_cases": 17474,
-      "kps_with_all_four_quadrants": 16192,
-      "canonical_cases_with_t1_evidence": 90606,
-      "crawled_4quad_cases_in_local_db": 217924,
-      "unique_commercial_brands": 141947,
-      "unique_authoritative_domains": 62274,
-      "total_executable_rules": 40812,
+      "kps_with_all_four_quadrants": 16215,
+      "canonical_cases_with_t1_evidence": 91632,
+      "crawled_4quad_cases_in_local_db": 219544,
+      "unique_commercial_brands": 143228,
+      "unique_authoritative_domains": 62887,
+      "total_executable_rules": 41406,
       "canonical_regions": 224,
       "canonical_languages_incl_zh": 63,
       "commercial_verticals": 12
@@ -720,7 +720,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 1465,
-        "master_matched_cases": 18548,
+        "master_matched_cases": 18632,
         "active_work_orders": 13
       },
       "verdict": {
@@ -2609,7 +2609,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 6258,
-        "master_matched_cases": 78168,
+        "master_matched_cases": 78922,
         "active_work_orders": 13
       },
       "verdict": {
@@ -3270,7 +3270,7 @@
           "test_step": "依据卡塔尔刑法第267条阿拉伯语原文https://www.almeezan.qa/PrintArticle.aspx?LawArticleID=859&language=ar核对适用主体、公共场所、禁食时段及处罚。分别模拟穆斯林与非穆斯林游客在白天公共区域、私人空间、获准营业餐厅及日落后使用服务，检查定位、当地斋月日历、营业状态、广告素材及风险提示。切换至其他海湾市场复测当地独立规定。",
           "acceptance_criteria": "卡塔尔斋月白天不得向任何信仰的用户推荐在公共场所公开进食或饮水。准确说明最高三个月监禁及三千卡塔尔里亚尔罚金可单处或并处。吸烟须依据当地明确执法指引单独核验，不将其写成第267条逐字列举的行为。私人空间、餐厅营业和广告展示分别依据当地规则处理，各市场不得共用未经核验的统一禁令。",
           "execution_routing": "内部产研/运营参数开关配置（预计 1–3 人天）",
-          "meeting_line": "周会定调：Sindh High Court（2019）已因同类问题遭遇法律判例；建议参考 IKEA 的做法，按【配置化适配】派单闭环，验收达标后放行。",
+          "meeting_line": "周会定调：Sindh High Court（2019）已因同类问题遭遇法律判例；建议参考 Four Seasons Hotel Doha 的做法，按【配置化适配】派单闭环，验收达标后放行。",
           "default_status": "待裁决",
           "cases": [
             {
@@ -3292,22 +3292,22 @@
               "evidence_tier": "T2 权威媒体/具名词条学术"
             },
             {
-              "case_id": "case_d72d1e0af9def9ca",
+              "case_id": "case_6d0fab9cfe7deb8b",
               "kp_id": "reczz28kUYpw19oU",
               "polarity": "positive",
               "case_category": "正向-产品成功",
-              "case_title": "宜家在中东推出斋月客厅增强现实功能抢占节前家居焕新",
-              "brand_or_entity": "IKEA",
-              "event_year": "2024",
-              "source_market": "瑞典",
-              "target_market": "阿联酋 沙特阿拉伯",
-              "what_happened": "宜家针对阿联酋与沙特家庭在斋月及开斋节前集中宴请亲友、翻新客厅与餐厅的传统，推出限定的中东客厅系列及灯笼餐具，并在客户端上线斋月客厅增强现实预览功能，让消费者在手机端直接模拟大聚会空间与桌椅摆放效果。",
-              "business_impact": "线上工具与节日限定陈列共同推动中东门店及电商流量双双走高，成为支撑宜家海湾地区年度零售目标的关键销售窗口。",
-              "localization_lesson": "家居零售在斋月不能只卖单品，围绕大家庭夜晚聚会和节前焕新场景开发数字化预览与成套产品，才能最大化客单价。",
-              "source_url": "https://www.marketingsociety.com/think-piece/preparing-ramadan-precision-purpose-and-presence",
-              "source_domain": "www.marketingsociety.com",
+              "case_title": "多哈四季酒店斋月保留指定餐厅早午餐",
+              "brand_or_entity": "Four Seasons Hotel Doha",
+              "event_year": "2025",
+              "source_market": "加拿大",
+              "target_market": "卡塔尔",
+              "what_happened": "2025年斋月，多哈四季酒店公布分餐厅营业安排。Elements餐厅在早晨6时30分至11时供应早餐，中午12时30分至下午3时供应午餐，晚餐暂停，其他部分餐厅则在开斋后营业。",
+              "business_impact": "酒店实际保留两个日间供餐时段，同时将部分餐饮服务调整至夜间。",
+              "localization_lesson": "逐店配置斋月营业时间，明确日间供餐场所及可售餐别，避免全酒店统一停餐。",
+              "source_url": "https://press.fourseasons.com/doha/hotel-news/2025/ramadan/",
+              "source_domain": "press.fourseasons.com",
               "source_lang": "英语",
-              "evidence_tier": "T2 权威媒体/具名词条学术"
+              "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
               "case_id": "case_5c4a628ee140c532",
@@ -4505,7 +4505,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 1995,
-        "master_matched_cases": 24991,
+        "master_matched_cases": 25156,
         "active_work_orders": 13
       },
       "verdict": {
@@ -6392,7 +6392,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 4469,
-        "master_matched_cases": 55626,
+        "master_matched_cases": 56131,
         "active_work_orders": 13
       },
       "verdict": {
@@ -6969,22 +6969,22 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_44f490262b2c42d0",
+              "case_id": "case_23556bb679890b9d",
               "kp_id": "reczz28kfYp14nV3",
               "polarity": "negative",
               "case_category": "负向-商业受挫",
-              "case_title": "Twitch因韩国高额网络费用与监管摩擦宣布关停韩国业务",
-              "brand_or_entity": "Twitch（亚马逊旗下直播平台）",
-              "event_year": "2023–2024",
-              "source_market": "美国",
+              "case_title": "《Atlantica》未完成身份认证的成年玩家同样遭遇午夜断线",
+              "brand_or_entity": "Atlantica Online",
+              "event_year": "2016",
+              "source_market": "韩国",
               "target_market": "韩国",
-              "what_happened": "美国直播平台Twitch长期受困于韩国特有的高昂网络使用费以及本地严苛监管合规要求，在当地运营成本持续高企且全球统一流媒体架构难以兼顾本地盈利模式的情况下，最终宣布全面关闭韩国区运营业务。",
-              "business_impact": "被迫彻底退出韩国这一重要电竞与直播市场，前期本地创作者生态与商业投入悉数沉没。",
-              "localization_lesson": "进入韩国前须提前测算本地网络结算与合规改造成本，避免全球商业模型水土不服被迫退场。",
-              "source_url": "https://www.youtube.com/watch?v=M7qh6ETogZY",
-              "source_domain": "www.youtube.com",
-              "source_lang": "英语",
-              "evidence_tier": "T2 权威媒体/具名词条学术"
+              "what_happened": "《Atlantica》韩国运营方在2016年11月25日的账号帮助公告中确认，午夜前已经在线的未满16岁玩家也会被自动断开连接。即使玩家年满19岁，只要注册后尚未完成独立身份认证，同样会遭遇自动断线。",
+              "business_impact": "未完成身份认证的成年人无法正常使用深夜游戏服务，必须进入个人资料页面补办认证。",
+              "localization_lesson": "年龄未知与确认未成年应分别处理，为成年用户提供清晰的认证入口及即时恢复机制。",
+              "source_url": "https://at.hangame.com/board/view?board_idx=3&idx=1484&page=",
+              "source_domain": "at.hangame.com",
+              "source_lang": "韩语",
+              "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
               "case_id": "case_64727573dfa16390",
@@ -8287,7 +8287,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 2487,
-        "master_matched_cases": 31302,
+        "master_matched_cases": 31532,
         "active_work_orders": 13
       },
       "verdict": {
@@ -10156,43 +10156,43 @@
   "region_vertical_counts": {
     "马来西亚": {
       "kps": 237,
-      "cases": 3009
+      "cases": 3062
     },
     "沙特阿拉伯": {
       "kps": 485,
-      "cases": 6345
+      "cases": 6417
     },
     "瑞典": {
       "kps": 329,
-      "cases": 4377
+      "cases": 4404
     },
     "澳大利亚": {
       "kps": 612,
-      "cases": 8316
+      "cases": 8367
     },
     "中国": {
       "kps": 2264,
-      "cases": 30720
+      "cases": 30847
     },
     "美国": {
       "kps": 6946,
-      "cases": 94404
+      "cases": 95187
     },
     "法国": {
       "kps": 1441,
-      "cases": 19382
+      "cases": 19519
     },
     "德国": {
       "kps": 1807,
-      "cases": 24357
+      "cases": 24472
     },
     "印度尼西亚": {
       "kps": 370,
-      "cases": 4879
+      "cases": 4920
     },
     "埃及": {
       "kps": 146,
-      "cases": 1897
+      "cases": 1918
     },
     "利比亚": {
       "kps": 3,
@@ -10204,7 +10204,7 @@
     },
     "埃塞俄比亚": {
       "kps": 35,
-      "cases": 459
+      "cases": 468
     },
     "苏丹": {
       "kps": 2,
@@ -10216,19 +10216,19 @@
     },
     "日本": {
       "kps": 2573,
-      "cases": 34841
+      "cases": 35088
     },
     "尼日利亚": {
       "kps": 109,
-      "cases": 1485
+      "cases": 1499
     },
     "英国": {
       "kps": 2611,
-      "cases": 35614
+      "cases": 35942
     },
     "俄罗斯": {
       "kps": 160,
-      "cases": 2125
+      "cases": 2145
     },
     "萨摩亚": {
       "kps": 21,
@@ -10236,15 +10236,15 @@
     },
     "新西兰": {
       "kps": 160,
-      "cases": 2075
+      "cases": 2080
     },
     "丹麦": {
       "kps": 159,
-      "cases": 2024
+      "cases": 2028
     },
     "巴拿马": {
       "kps": 13,
-      "cases": 164
+      "cases": 165
     },
     "波多黎各": {
       "kps": 5,
@@ -10252,51 +10252,51 @@
     },
     "哥伦比亚": {
       "kps": 89,
-      "cases": 1158
+      "cases": 1164
     },
     "奥斯曼帝国": {
       "kps": 1,
-      "cases": 11
+      "cases": 13
     },
     "瑞士": {
       "kps": 292,
-      "cases": 3912
+      "cases": 3926
     },
     "俄罗斯帝国": {
       "kps": 1,
-      "cases": 11
+      "cases": 13
     },
     "奥匈帝国": {
       "kps": 1,
-      "cases": 11
+      "cases": 13
     },
     "以色列": {
       "kps": 130,
-      "cases": 1710
+      "cases": 1725
     },
     "巴勒斯坦": {
       "kps": 15,
-      "cases": 176
+      "cases": 177
     },
     "韩国": {
       "kps": 967,
-      "cases": 13119
+      "cases": 13180
     },
     "南非": {
       "kps": 118,
-      "cases": 1573
+      "cases": 1585
     },
     "芬兰": {
       "kps": 104,
-      "cases": 1378
+      "cases": 1389
     },
     "挪威": {
       "kps": 150,
-      "cases": 1943
+      "cases": 1962
     },
     "葡萄牙": {
       "kps": 119,
-      "cases": 1534
+      "cases": 1539
     },
     "北爱尔兰": {
       "kps": 6,
@@ -10304,15 +10304,15 @@
     },
     "印度": {
       "kps": 756,
-      "cases": 10171
+      "cases": 10293
     },
     "巴基斯坦": {
       "kps": 64,
-      "cases": 809
+      "cases": 811
     },
     "墨西哥": {
       "kps": 401,
-      "cases": 5231
+      "cases": 5254
     },
     "约旦": {
       "kps": 37,
@@ -10336,7 +10336,7 @@
     },
     "加拿大": {
       "kps": 376,
-      "cases": 5035
+      "cases": 5073
     },
     "格陵兰": {
       "kps": 6,
@@ -10348,19 +10348,19 @@
     },
     "土耳其": {
       "kps": 156,
-      "cases": 2028
+      "cases": 2047
     },
     "泰国": {
       "kps": 249,
-      "cases": 3315
+      "cases": 3326
     },
     "菲律宾": {
       "kps": 122,
-      "cases": 1632
+      "cases": 1630
     },
     "比利时": {
       "kps": 161,
-      "cases": 2114
+      "cases": 2121
     },
     "阿尔及利亚": {
       "kps": 23,
@@ -10372,11 +10372,11 @@
     },
     "伊朗": {
       "kps": 74,
-      "cases": 933
+      "cases": 934
     },
     "摩洛哥": {
       "kps": 85,
-      "cases": 1106
+      "cases": 1113
     },
     "东帝汶": {
       "kps": 2,
@@ -10384,19 +10384,19 @@
     },
     "意大利": {
       "kps": 531,
-      "cases": 7115
+      "cases": 7155
     },
     "西班牙": {
       "kps": 526,
-      "cases": 6940
+      "cases": 7002
     },
     "缅甸": {
       "kps": 22,
-      "cases": 275
+      "cases": 274
     },
     "古巴": {
       "kps": 21,
-      "cases": 262
+      "cases": 268
     },
     "保加利亚": {
       "kps": 20,
@@ -10408,35 +10408,35 @@
     },
     "新加坡": {
       "kps": 296,
-      "cases": 4061
+      "cases": 4096
     },
     "中国台湾": {
       "kps": 105,
-      "cases": 1398
+      "cases": 1406
     },
     "阿联酋": {
       "kps": 456,
-      "cases": 6102
+      "cases": 6151
     },
     "爱尔兰": {
       "kps": 150,
-      "cases": 1972
+      "cases": 1984
     },
     "肯尼亚": {
       "kps": 84,
-      "cases": 1136
+      "cases": 1142
     },
     "奥地利": {
       "kps": 128,
-      "cases": 1663
+      "cases": 1674
     },
     "波兰": {
       "kps": 127,
-      "cases": 1686
+      "cases": 1694
     },
     "荷兰": {
       "kps": 365,
-      "cases": 4824
+      "cases": 4844
     },
     "立陶宛": {
       "kps": 16,
@@ -10444,7 +10444,7 @@
     },
     "阿根廷": {
       "kps": 155,
-      "cases": 2077
+      "cases": 2095
     },
     "苏格兰": {
       "kps": 14,
@@ -10452,7 +10452,7 @@
     },
     "赞比亚": {
       "kps": 7,
-      "cases": 84
+      "cases": 90
     },
     "吉尔吉斯斯坦": {
       "kps": 13,
@@ -10468,7 +10468,7 @@
     },
     "老挝": {
       "kps": 15,
-      "cases": 192
+      "cases": 194
     },
     "布隆迪": {
       "kps": 2,
@@ -10508,11 +10508,11 @@
     },
     "希腊": {
       "kps": 70,
-      "cases": 944
+      "cases": 953
     },
     "欧盟": {
       "kps": 910,
-      "cases": 12883
+      "cases": 12985
     },
     "文莱": {
       "kps": 7,
@@ -10520,7 +10520,7 @@
     },
     "科威特": {
       "kps": 38,
-      "cases": 515
+      "cases": 516
     },
     "阿曼": {
       "kps": 18,
@@ -10536,7 +10536,7 @@
     },
     "加纳": {
       "kps": 47,
-      "cases": 611
+      "cases": 618
     },
     "北美": {
       "kps": 3,
@@ -10544,7 +10544,7 @@
     },
     "巴西": {
       "kps": 474,
-      "cases": 6458
+      "cases": 6483
     },
     "贝宁": {
       "kps": 9,
@@ -10552,11 +10552,11 @@
     },
     "特立尼达和多巴哥": {
       "kps": 8,
-      "cases": 80
+      "cases": 84
     },
     "中国香港": {
       "kps": 104,
-      "cases": 1399
+      "cases": 1401
     },
     "英格兰": {
       "kps": 26,
@@ -10572,15 +10572,15 @@
     },
     "欧洲": {
       "kps": 331,
-      "cases": 4451
+      "cases": 4474
     },
     "卡塔尔": {
       "kps": 66,
-      "cases": 851
+      "cases": 858
     },
     "越南": {
       "kps": 173,
-      "cases": 2317
+      "cases": 2330
     },
     "百慕大": {
       "kps": 1,
@@ -10604,7 +10604,7 @@
     },
     "冰岛": {
       "kps": 33,
-      "cases": 419
+      "cases": 425
     },
     "索马里": {
       "kps": 14,
@@ -10612,7 +10612,7 @@
     },
     "乌干达": {
       "kps": 16,
-      "cases": 214
+      "cases": 219
     },
     "坦桑尼亚": {
       "kps": 21,
@@ -10624,7 +10624,7 @@
     },
     "牙买加": {
       "kps": 17,
-      "cases": 212
+      "cases": 222
     },
     "尼加拉瓜": {
       "kps": 1,
@@ -10648,11 +10648,11 @@
     },
     "捷克": {
       "kps": 60,
-      "cases": 787
+      "cases": 800
     },
     "智利": {
       "kps": 75,
-      "cases": 997
+      "cases": 996
     },
     "秘鲁": {
       "kps": 54,
@@ -10660,11 +10660,11 @@
     },
     "匈牙利": {
       "kps": 60,
-      "cases": 809
+      "cases": 815
     },
     "全球": {
       "kps": 706,
-      "cases": 9589
+      "cases": 9735
     },
     "危地马拉": {
       "kps": 12,
@@ -10676,7 +10676,7 @@
     },
     "喀麦隆": {
       "kps": 14,
-      "cases": 170
+      "cases": 169
     },
     "马里": {
       "kps": 4,
@@ -10700,7 +10700,7 @@
     },
     "津巴布韦": {
       "kps": 7,
-      "cases": 82
+      "cases": 88
     },
     "朝鲜": {
       "kps": 7,
@@ -10708,7 +10708,7 @@
     },
     "斯里兰卡": {
       "kps": 31,
-      "cases": 387
+      "cases": 386
     },
     "蒙古": {
       "kps": 14,
@@ -10732,11 +10732,11 @@
     },
     "刚果（金）": {
       "kps": 12,
-      "cases": 143
+      "cases": 149
     },
     "爱沙尼亚": {
       "kps": 29,
-      "cases": 385
+      "cases": 392
     },
     "拉脱维亚": {
       "kps": 13,
@@ -10748,7 +10748,7 @@
     },
     "塞尔维亚": {
       "kps": 28,
-      "cases": 371
+      "cases": 378
     },
     "科索沃": {
       "kps": 3,
@@ -10764,7 +10764,7 @@
     },
     "巴林": {
       "kps": 21,
-      "cases": 270
+      "cases": 275
     },
     "魁北克": {
       "kps": 3,
@@ -10772,7 +10772,7 @@
     },
     "阿塞拜疆": {
       "kps": 25,
-      "cases": 311
+      "cases": 317
     },
     "亚美尼亚": {
       "kps": 6,
@@ -10792,7 +10792,7 @@
     },
     "泽西岛": {
       "kps": 2,
-      "cases": 21
+      "cases": 25
     },
     "马拉维": {
       "kps": 3,
@@ -10864,7 +10864,7 @@
     },
     "不丹": {
       "kps": 7,
-      "cases": 86
+      "cases": 87
     },
     "几内亚": {
       "kps": 2,
@@ -10880,7 +10880,7 @@
     },
     "白俄罗斯": {
       "kps": 3,
-      "cases": 37
+      "cases": 43
     },
     "突尼斯": {
       "kps": 14,
@@ -10888,7 +10888,7 @@
     },
     "汤加": {
       "kps": 9,
-      "cases": 115
+      "cases": 114
     },
     "法属波利尼西亚": {
       "kps": 2,
@@ -10944,7 +10944,7 @@
     },
     "塞浦路斯": {
       "kps": 11,
-      "cases": 147
+      "cases": 148
     },
     "圣皮埃尔和密克隆": {
       "kps": 1,
@@ -10996,7 +10996,7 @@
     },
     "乌拉圭": {
       "kps": 21,
-      "cases": 272
+      "cases": 274
     },
     "巴哈马": {
       "kps": 1,
@@ -11012,7 +11012,7 @@
     },
     "非洲": {
       "kps": 8,
-      "cases": 105
+      "cases": 104
     },
     "北欧": {
       "kps": 7,
@@ -11048,7 +11048,7 @@
     },
     "拉美": {
       "kps": 4,
-      "cases": 53
+      "cases": 57
     }
   },
   "items": [
@@ -12487,22 +12487,22 @@
           "evidence_tier": "T2 权威媒体/具名词条学术"
         },
         {
-          "case_id": "case_d72d1e0af9def9ca",
+          "case_id": "case_6d0fab9cfe7deb8b",
           "kp_id": "reczz28kUYpw19oU",
           "polarity": "positive",
           "case_category": "正向-产品成功",
-          "case_title": "宜家在中东推出斋月客厅增强现实功能抢占节前家居焕新",
-          "brand_or_entity": "IKEA",
-          "event_year": "2024",
-          "source_market": "瑞典",
-          "target_market": "阿联酋 沙特阿拉伯",
-          "what_happened": "宜家针对阿联酋与沙特家庭在斋月及开斋节前集中宴请亲友、翻新客厅与餐厅的传统，推出限定的中东客厅系列及灯笼餐具，并在客户端上线斋月客厅增强现实预览功能，让消费者在手机端直接模拟大聚会空间与桌椅摆放效果。",
-          "business_impact": "线上工具与节日限定陈列共同推动中东门店及电商流量双双走高，成为支撑宜家海湾地区年度零售目标的关键销售窗口。",
-          "localization_lesson": "家居零售在斋月不能只卖单品，围绕大家庭夜晚聚会和节前焕新场景开发数字化预览与成套产品，才能最大化客单价。",
-          "source_url": "https://www.marketingsociety.com/think-piece/preparing-ramadan-precision-purpose-and-presence",
-          "source_domain": "www.marketingsociety.com",
+          "case_title": "多哈四季酒店斋月保留指定餐厅早午餐",
+          "brand_or_entity": "Four Seasons Hotel Doha",
+          "event_year": "2025",
+          "source_market": "加拿大",
+          "target_market": "卡塔尔",
+          "what_happened": "2025年斋月，多哈四季酒店公布分餐厅营业安排。Elements餐厅在早晨6时30分至11时供应早餐，中午12时30分至下午3时供应午餐，晚餐暂停，其他部分餐厅则在开斋后营业。",
+          "business_impact": "酒店实际保留两个日间供餐时段，同时将部分餐饮服务调整至夜间。",
+          "localization_lesson": "逐店配置斋月营业时间，明确日间供餐场所及可售餐别，避免全酒店统一停餐。",
+          "source_url": "https://press.fourseasons.com/doha/hotel-news/2025/ramadan/",
+          "source_domain": "press.fourseasons.com",
           "source_lang": "英语",
-          "evidence_tier": "T2 权威媒体/具名词条学术"
+          "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
           "case_id": "case_5c4a628ee140c532",
@@ -13615,22 +13615,22 @@
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
-          "case_id": "case_44f490262b2c42d0",
+          "case_id": "case_23556bb679890b9d",
           "kp_id": "reczz28kfYp14nV3",
           "polarity": "negative",
           "case_category": "负向-商业受挫",
-          "case_title": "Twitch因韩国高额网络费用与监管摩擦宣布关停韩国业务",
-          "brand_or_entity": "Twitch（亚马逊旗下直播平台）",
-          "event_year": "2023–2024",
-          "source_market": "美国",
+          "case_title": "《Atlantica》未完成身份认证的成年玩家同样遭遇午夜断线",
+          "brand_or_entity": "Atlantica Online",
+          "event_year": "2016",
+          "source_market": "韩国",
           "target_market": "韩国",
-          "what_happened": "美国直播平台Twitch长期受困于韩国特有的高昂网络使用费以及本地严苛监管合规要求，在当地运营成本持续高企且全球统一流媒体架构难以兼顾本地盈利模式的情况下，最终宣布全面关闭韩国区运营业务。",
-          "business_impact": "被迫彻底退出韩国这一重要电竞与直播市场，前期本地创作者生态与商业投入悉数沉没。",
-          "localization_lesson": "进入韩国前须提前测算本地网络结算与合规改造成本，避免全球商业模型水土不服被迫退场。",
-          "source_url": "https://www.youtube.com/watch?v=M7qh6ETogZY",
-          "source_domain": "www.youtube.com",
-          "source_lang": "英语",
-          "evidence_tier": "T2 权威媒体/具名词条学术"
+          "what_happened": "《Atlantica》韩国运营方在2016年11月25日的账号帮助公告中确认，午夜前已经在线的未满16岁玩家也会被自动断开连接。即使玩家年满19岁，只要注册后尚未完成独立身份认证，同样会遭遇自动断线。",
+          "business_impact": "未完成身份认证的成年人无法正常使用深夜游戏服务，必须进入个人资料页面补办认证。",
+          "localization_lesson": "年龄未知与确认未成年应分别处理，为成年用户提供清晰的认证入口及即时恢复机制。",
+          "source_url": "https://at.hangame.com/board/view?board_idx=3&idx=1484&page=",
+          "source_domain": "at.hangame.com",
+          "source_lang": "韩语",
+          "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
           "case_id": "case_64727573dfa16390",
