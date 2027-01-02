@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2027-01-01 21:09 UTC",
+    "generated_at": "2027-01-02 00:54 UTC",
     "brand": "CreateWithHao · Global Business Expansion Pre-Flight & Strategy Engine",
     "master_db_stats": {
       "total_knowledge_points": 17920,
       "s_tier_knowledge_points": 12495,
-      "unique_canonical_cases": 214000,
-      "unique_canonical_urls": 205448,
-      "kp_case_links": 239187,
-      "total_cases_in_local_db": 214000,
-      "real_case_rows": 239187,
+      "unique_canonical_cases": 213257,
+      "unique_canonical_urls": 204757,
+      "kp_case_links": 239856,
+      "total_cases_in_local_db": 213257,
+      "real_case_rows": 239856,
       "kps_with_non_seed_cases": 17920,
-      "kps_with_all_four_quadrants": 16218,
-      "canonical_cases_with_t1_evidence": 93444,
-      "crawled_4quad_cases_in_local_db": 221713,
-      "unique_commercial_brands": 144437,
-      "unique_authoritative_domains": 63598,
-      "total_executable_rules": 42270,
+      "kps_with_all_four_quadrants": 16215,
+      "canonical_cases_with_t1_evidence": 93473,
+      "crawled_4quad_cases_in_local_db": 222382,
+      "unique_commercial_brands": 145091,
+      "unique_authoritative_domains": 63983,
+      "total_executable_rules": 42600,
       "canonical_regions": 229,
       "canonical_languages_incl_zh": 64,
       "commercial_verticals": 12
@@ -720,7 +720,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 1523,
-        "master_matched_cases": 18873,
+        "master_matched_cases": 18952,
         "active_work_orders": 13
       },
       "verdict": {
@@ -2610,7 +2610,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 6350,
-        "master_matched_cases": 79820,
+        "master_matched_cases": 80058,
         "active_work_orders": 13
       },
       "verdict": {
@@ -4505,7 +4505,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 2064,
-        "master_matched_cases": 25491,
+        "master_matched_cases": 25549,
         "active_work_orders": 13
       },
       "verdict": {
@@ -5235,24 +5235,6 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_65fcaebab319b5fa",
-              "kp_id": "reczz28iBjjHl2ZZ",
-              "polarity": "negative",
-              "case_category": "负向-法律判例",
-              "case_title": "Yahoo以停服话术阻挠撤回授权在法维持千万欧罚款",
-              "brand_or_entity": "Yahoo EMEA Limited",
-              "event_year": "2025",
-              "source_market": "爱尔兰",
-              "target_market": "法国",
-              "what_happened": "法国监管机构查明Yahoo向试图撤回Cookie授权的用户弹窗提示此举将导致无法访问相关产品与服务；2025年10月7日法国最高行政法院驳回Yahoo撤销请求，认定原罚金并未失衡。",
-              "business_impact": "法国最高行政法院维持2023年作出的1000万欧元罚款，Yahoo未能通过诉讼撤销处罚。",
-              "localization_lesson": "欧洲站点撤回授权流程应避免夸大服务损失的威慑文案，并逐项核验撤回后真正受影响的产品功能。",
-              "source_url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2025-10-07/494300",
-              "source_domain": "www.conseil-etat.fr",
-              "source_lang": "法语",
-              "evidence_tier": "T1 一手法规/判例/官方公告"
-            },
-            {
               "case_id": "case_6c6a8c7397a721b4",
               "kp_id": "reczz28iBjjHl2ZZ",
               "polarity": "negative",
@@ -5266,6 +5248,24 @@
               "business_impact": "法国监管机构对SHEIN运营实体开出1.5亿欧元罚款，造成巨额直接跨境合规损失。",
               "localization_lesson": "欧洲站点上线前须同时审计弹窗UI与真实网络请求，确保用户拒绝或撤回同意后立即停止广告追踪。",
               "source_url": "https://www.cnil.fr/fr/cookies-deposes-sans-consentement-la-cnil-sanctionne-shein-dune-amende-de-150-millions-deuros",
+              "source_domain": "www.cnil.fr",
+              "source_lang": "法语",
+              "evidence_tier": "T1 一手法规/判例/官方公告"
+            },
+            {
+              "case_id": "case_9315a14c71ba3058",
+              "kp_id": "reczz28iBjjHl2ZZ",
+              "polarity": "negative",
+              "case_category": "负向-法律判例",
+              "case_title": "康泰纳仕旗下站点Cookie假拒绝被法方罚75万欧",
+              "brand_or_entity": "Les Publications Condé Nast",
+              "event_year": "2025",
+              "source_market": "美国",
+              "target_market": "法国",
+              "what_happened": "隐私组织noyb于2019年底投诉Vanity Fair等网站在用户拒绝Cookie后，后台仍向375家追踪商发送虚假同意信号。2025年11月法国CNIL裁定康泰纳仕未获同意即植码且拒绝机制无效。",
+              "business_impact": "康泰纳仕遭CNIL罚款75万欧元，假拒绝代码被公开曝光并引发欧洲市场信任危机。",
+              "localization_lesson": "出海欧盟不可只做前端弹窗表面合规，后台追踪信号须与用户拒绝选择严格一致以防抓包举证。",
+              "source_url": "https://www.cnil.fr/fr/cookies-deposes-sans-consentement-la-cnil-sanctionne-la-societe-editrice-du-site-vanityfairfr",
               "source_domain": "www.cnil.fr",
               "source_lang": "法语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
@@ -6392,7 +6392,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 4542,
-        "master_matched_cases": 56785,
+        "master_matched_cases": 56931,
         "active_work_orders": 13
       },
       "verdict": {
@@ -8286,7 +8286,7 @@
       },
       "scope_telemetry": {
         "master_matched_kps": 2554,
-        "master_matched_cases": 31942,
+        "master_matched_cases": 32076,
         "active_work_orders": 13
       },
       "verdict": {
@@ -9586,24 +9586,6 @@
               "evidence_tier": "T1 一手法规/判例/官方公告"
             },
             {
-              "case_id": "case_65fcaebab319b5fa",
-              "kp_id": "reczz28iBjjHl2ZZ",
-              "polarity": "negative",
-              "case_category": "负向-法律判例",
-              "case_title": "Yahoo以停服话术阻挠撤回授权在法维持千万欧罚款",
-              "brand_or_entity": "Yahoo EMEA Limited",
-              "event_year": "2025",
-              "source_market": "爱尔兰",
-              "target_market": "法国",
-              "what_happened": "法国监管机构查明Yahoo向试图撤回Cookie授权的用户弹窗提示此举将导致无法访问相关产品与服务；2025年10月7日法国最高行政法院驳回Yahoo撤销请求，认定原罚金并未失衡。",
-              "business_impact": "法国最高行政法院维持2023年作出的1000万欧元罚款，Yahoo未能通过诉讼撤销处罚。",
-              "localization_lesson": "欧洲站点撤回授权流程应避免夸大服务损失的威慑文案，并逐项核验撤回后真正受影响的产品功能。",
-              "source_url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2025-10-07/494300",
-              "source_domain": "www.conseil-etat.fr",
-              "source_lang": "法语",
-              "evidence_tier": "T1 一手法规/判例/官方公告"
-            },
-            {
               "case_id": "case_6c6a8c7397a721b4",
               "kp_id": "reczz28iBjjHl2ZZ",
               "polarity": "negative",
@@ -9617,6 +9599,24 @@
               "business_impact": "法国监管机构对SHEIN运营实体开出1.5亿欧元罚款，造成巨额直接跨境合规损失。",
               "localization_lesson": "欧洲站点上线前须同时审计弹窗UI与真实网络请求，确保用户拒绝或撤回同意后立即停止广告追踪。",
               "source_url": "https://www.cnil.fr/fr/cookies-deposes-sans-consentement-la-cnil-sanctionne-shein-dune-amende-de-150-millions-deuros",
+              "source_domain": "www.cnil.fr",
+              "source_lang": "法语",
+              "evidence_tier": "T1 一手法规/判例/官方公告"
+            },
+            {
+              "case_id": "case_9315a14c71ba3058",
+              "kp_id": "reczz28iBjjHl2ZZ",
+              "polarity": "negative",
+              "case_category": "负向-法律判例",
+              "case_title": "康泰纳仕旗下站点Cookie假拒绝被法方罚75万欧",
+              "brand_or_entity": "Les Publications Condé Nast",
+              "event_year": "2025",
+              "source_market": "美国",
+              "target_market": "法国",
+              "what_happened": "隐私组织noyb于2019年底投诉Vanity Fair等网站在用户拒绝Cookie后，后台仍向375家追踪商发送虚假同意信号。2025年11月法国CNIL裁定康泰纳仕未获同意即植码且拒绝机制无效。",
+              "business_impact": "康泰纳仕遭CNIL罚款75万欧元，假拒绝代码被公开曝光并引发欧洲市场信任危机。",
+              "localization_lesson": "出海欧盟不可只做前端弹窗表面合规，后台追踪信号须与用户拒绝选择严格一致以防抓包举证。",
+              "source_url": "https://www.cnil.fr/fr/cookies-deposes-sans-consentement-la-cnil-sanctionne-la-societe-editrice-du-site-vanityfairfr",
               "source_domain": "www.cnil.fr",
               "source_lang": "法语",
               "evidence_tier": "T1 一手法规/判例/官方公告"
@@ -10155,43 +10155,43 @@
   "region_vertical_counts": {
     "马来西亚": {
       "kps": 237,
-      "cases": 3098
+      "cases": 3104
     },
     "沙特阿拉伯": {
       "kps": 502,
-      "cases": 6484
+      "cases": 6505
     },
     "瑞典": {
       "kps": 337,
-      "cases": 4421
+      "cases": 4420
     },
     "澳大利亚": {
       "kps": 640,
-      "cases": 8448
+      "cases": 8442
     },
     "中国": {
       "kps": 2273,
-      "cases": 31099
+      "cases": 31229
     },
     "美国": {
       "kps": 7024,
-      "cases": 96210
+      "cases": 96375
     },
     "法国": {
       "kps": 1479,
-      "cases": 19730
+      "cases": 19758
     },
     "德国": {
       "kps": 1839,
-      "cases": 24751
+      "cases": 24815
     },
     "印度尼西亚": {
       "kps": 375,
-      "cases": 5002
+      "cases": 5020
     },
     "埃及": {
       "kps": 146,
-      "cases": 1924
+      "cases": 1936
     },
     "利比亚": {
       "kps": 3,
@@ -10199,11 +10199,11 @@
     },
     "尼泊尔": {
       "kps": 36,
-      "cases": 475
+      "cases": 476
     },
     "埃塞俄比亚": {
       "kps": 36,
-      "cases": 472
+      "cases": 471
     },
     "苏丹": {
       "kps": 3,
@@ -10215,19 +10215,19 @@
     },
     "日本": {
       "kps": 2601,
-      "cases": 35521
+      "cases": 35573
     },
     "尼日利亚": {
       "kps": 110,
-      "cases": 1509
+      "cases": 1505
     },
     "英国": {
       "kps": 2659,
-      "cases": 36304
+      "cases": 36324
     },
     "俄罗斯": {
       "kps": 161,
-      "cases": 2155
+      "cases": 2157
     },
     "萨摩亚": {
       "kps": 21,
@@ -10235,23 +10235,23 @@
     },
     "新西兰": {
       "kps": 165,
-      "cases": 2083
+      "cases": 2087
     },
     "丹麦": {
       "kps": 165,
-      "cases": 2044
+      "cases": 2050
     },
     "巴拿马": {
       "kps": 14,
-      "cases": 169
+      "cases": 168
     },
     "波多黎各": {
       "kps": 6,
-      "cases": 62
+      "cases": 63
     },
     "哥伦比亚": {
       "kps": 90,
-      "cases": 1168
+      "cases": 1183
     },
     "奥斯曼帝国": {
       "kps": 1,
@@ -10259,7 +10259,7 @@
     },
     "瑞士": {
       "kps": 295,
-      "cases": 3966
+      "cases": 3961
     },
     "俄罗斯帝国": {
       "kps": 1,
@@ -10271,39 +10271,39 @@
     },
     "以色列": {
       "kps": 130,
-      "cases": 1746
+      "cases": 1751
     },
     "巴勒斯坦": {
       "kps": 15,
-      "cases": 177
+      "cases": 176
     },
     "韩国": {
       "kps": 976,
-      "cases": 13262
+      "cases": 13296
     },
     "南非": {
       "kps": 118,
-      "cases": 1594
+      "cases": 1595
     },
     "芬兰": {
       "kps": 109,
-      "cases": 1394
+      "cases": 1393
     },
     "挪威": {
       "kps": 151,
-      "cases": 1987
+      "cases": 1988
     },
     "葡萄牙": {
       "kps": 119,
-      "cases": 1574
+      "cases": 1581
     },
     "北爱尔兰": {
       "kps": 7,
-      "cases": 71
+      "cases": 77
     },
     "印度": {
       "kps": 770,
-      "cases": 10362
+      "cases": 10389
     },
     "巴基斯坦": {
       "kps": 66,
@@ -10311,35 +10311,35 @@
     },
     "墨西哥": {
       "kps": 407,
-      "cases": 5350
+      "cases": 5364
     },
     "约旦": {
       "kps": 37,
-      "cases": 468
+      "cases": 476
     },
     "黎巴嫩": {
       "kps": 32,
-      "cases": 396
+      "cases": 402
     },
     "叙利亚": {
       "kps": 23,
-      "cases": 302
+      "cases": 297
     },
     "伊拉克": {
       "kps": 28,
-      "cases": 359
+      "cases": 358
     },
     "孟加拉国": {
       "kps": 57,
-      "cases": 701
+      "cases": 699
     },
     "加拿大": {
       "kps": 383,
-      "cases": 5109
+      "cases": 5117
     },
     "格陵兰": {
       "kps": 6,
-      "cases": 68
+      "cases": 67
     },
     "尼日尔": {
       "kps": 5,
@@ -10347,47 +10347,47 @@
     },
     "土耳其": {
       "kps": 161,
-      "cases": 2073
+      "cases": 2078
     },
     "泰国": {
       "kps": 252,
-      "cases": 3358
+      "cases": 3371
     },
     "菲律宾": {
       "kps": 126,
-      "cases": 1645
+      "cases": 1652
     },
     "比利时": {
       "kps": 161,
-      "cases": 2169
+      "cases": 2151
     },
     "阿尔及利亚": {
       "kps": 23,
-      "cases": 278
+      "cases": 279
     },
     "科特迪瓦": {
       "kps": 24,
-      "cases": 296
+      "cases": 298
     },
     "伊朗": {
       "kps": 74,
-      "cases": 939
+      "cases": 943
     },
     "摩洛哥": {
       "kps": 85,
-      "cases": 1119
+      "cases": 1124
     },
     "东帝汶": {
       "kps": 2,
-      "cases": 25
+      "cases": 24
     },
     "意大利": {
       "kps": 548,
-      "cases": 7216
+      "cases": 7238
     },
     "西班牙": {
       "kps": 538,
-      "cases": 7090
+      "cases": 7113
     },
     "缅甸": {
       "kps": 23,
@@ -10395,11 +10395,11 @@
     },
     "古巴": {
       "kps": 21,
-      "cases": 272
+      "cases": 273
     },
     "保加利亚": {
       "kps": 21,
-      "cases": 239
+      "cases": 236
     },
     "塞拉利昂": {
       "kps": 2,
@@ -10407,47 +10407,47 @@
     },
     "新加坡": {
       "kps": 303,
-      "cases": 4132
+      "cases": 4131
     },
     "中国台湾": {
       "kps": 108,
-      "cases": 1422
+      "cases": 1426
     },
     "阿联酋": {
       "kps": 465,
-      "cases": 6203
+      "cases": 6230
     },
     "爱尔兰": {
       "kps": 152,
-      "cases": 1985
+      "cases": 1988
     },
     "肯尼亚": {
       "kps": 88,
-      "cases": 1153
+      "cases": 1151
     },
     "奥地利": {
       "kps": 130,
-      "cases": 1697
+      "cases": 1698
     },
     "波兰": {
       "kps": 131,
-      "cases": 1702
+      "cases": 1705
     },
     "荷兰": {
       "kps": 372,
-      "cases": 4930
+      "cases": 4929
     },
     "立陶宛": {
       "kps": 16,
-      "cases": 197
+      "cases": 203
     },
     "阿根廷": {
       "kps": 155,
-      "cases": 2119
+      "cases": 2124
     },
     "苏格兰": {
       "kps": 14,
-      "cases": 176
+      "cases": 178
     },
     "赞比亚": {
       "kps": 7,
@@ -10475,7 +10475,7 @@
     },
     "卢旺达": {
       "kps": 15,
-      "cases": 174
+      "cases": 179
     },
     "冈比亚": {
       "kps": 3,
@@ -10499,7 +10499,7 @@
     },
     "塞内加尔": {
       "kps": 24,
-      "cases": 310
+      "cases": 309
     },
     "罗马尼亚": {
       "kps": 21,
@@ -10507,11 +10507,11 @@
     },
     "希腊": {
       "kps": 70,
-      "cases": 952
+      "cases": 950
     },
     "欧盟": {
       "kps": 999,
-      "cases": 13183
+      "cases": 13145
     },
     "文莱": {
       "kps": 7,
@@ -10519,11 +10519,11 @@
     },
     "科威特": {
       "kps": 38,
-      "cases": 521
+      "cases": 520
     },
     "阿曼": {
       "kps": 18,
-      "cases": 228
+      "cases": 231
     },
     "根西岛": {
       "kps": 1,
@@ -10531,11 +10531,11 @@
     },
     "厄瓜多尔": {
       "kps": 14,
-      "cases": 182
+      "cases": 180
     },
     "加纳": {
       "kps": 47,
-      "cases": 625
+      "cases": 624
     },
     "北美": {
       "kps": 4,
@@ -10543,27 +10543,27 @@
     },
     "巴西": {
       "kps": 485,
-      "cases": 6556
+      "cases": 6559
     },
     "贝宁": {
       "kps": 9,
-      "cases": 113
+      "cases": 112
     },
     "特立尼达和多巴哥": {
       "kps": 8,
-      "cases": 85
+      "cases": 84
     },
     "中国香港": {
       "kps": 107,
-      "cases": 1419
+      "cases": 1432
     },
     "英格兰": {
       "kps": 26,
-      "cases": 332
+      "cases": 334
     },
     "阿富汗": {
       "kps": 22,
-      "cases": 265
+      "cases": 270
     },
     "南斯拉夫": {
       "kps": 2,
@@ -10571,15 +10571,15 @@
     },
     "欧洲": {
       "kps": 342,
-      "cases": 4566
+      "cases": 4594
     },
     "卡塔尔": {
       "kps": 66,
-      "cases": 867
+      "cases": 871
     },
     "越南": {
       "kps": 175,
-      "cases": 2339
+      "cases": 2340
     },
     "百慕大": {
       "kps": 1,
@@ -10603,7 +10603,7 @@
     },
     "冰岛": {
       "kps": 33,
-      "cases": 425
+      "cases": 430
     },
     "索马里": {
       "kps": 15,
@@ -10611,15 +10611,15 @@
     },
     "乌干达": {
       "kps": 18,
-      "cases": 221
+      "cases": 220
     },
     "坦桑尼亚": {
       "kps": 23,
-      "cases": 271
+      "cases": 268
     },
     "巴拉圭": {
       "kps": 7,
-      "cases": 94
+      "cases": 93
     },
     "牙买加": {
       "kps": 17,
@@ -10647,11 +10647,11 @@
     },
     "捷克": {
       "kps": 61,
-      "cases": 803
+      "cases": 809
     },
     "智利": {
       "kps": 76,
-      "cases": 1006
+      "cases": 1004
     },
     "秘鲁": {
       "kps": 55,
@@ -10659,15 +10659,15 @@
     },
     "匈牙利": {
       "kps": 61,
-      "cases": 823
+      "cases": 822
     },
     "全球": {
       "kps": 711,
-      "cases": 9799
+      "cases": 9775
     },
     "危地马拉": {
       "kps": 12,
-      "cases": 145
+      "cases": 144
     },
     "布基纳法索": {
       "kps": 5,
@@ -10679,7 +10679,7 @@
     },
     "马里": {
       "kps": 4,
-      "cases": 50
+      "cases": 51
     },
     "科摩罗": {
       "kps": 3,
@@ -10691,15 +10691,15 @@
     },
     "阿尔巴尼亚": {
       "kps": 8,
-      "cases": 103
+      "cases": 105
     },
     "马尔代夫": {
       "kps": 7,
-      "cases": 90
+      "cases": 93
     },
     "津巴布韦": {
       "kps": 7,
-      "cases": 92
+      "cases": 91
     },
     "朝鲜": {
       "kps": 7,
@@ -10707,11 +10707,11 @@
     },
     "斯里兰卡": {
       "kps": 31,
-      "cases": 395
+      "cases": 399
     },
     "蒙古": {
       "kps": 14,
-      "cases": 171
+      "cases": 174
     },
     "中国澳门": {
       "kps": 4,
@@ -10731,15 +10731,15 @@
     },
     "刚果（金）": {
       "kps": 12,
-      "cases": 149
+      "cases": 148
     },
     "爱沙尼亚": {
       "kps": 30,
-      "cases": 398
+      "cases": 401
     },
     "拉脱维亚": {
       "kps": 13,
-      "cases": 164
+      "cases": 170
     },
     "海地": {
       "kps": 10,
@@ -10747,7 +10747,7 @@
     },
     "塞尔维亚": {
       "kps": 28,
-      "cases": 377
+      "cases": 379
     },
     "科索沃": {
       "kps": 3,
@@ -10755,7 +10755,7 @@
     },
     "吉布提": {
       "kps": 3,
-      "cases": 35
+      "cases": 33
     },
     "塔吉克斯坦": {
       "kps": 12,
@@ -10771,23 +10771,23 @@
     },
     "阿塞拜疆": {
       "kps": 25,
-      "cases": 324
+      "cases": 322
     },
     "亚美尼亚": {
       "kps": 6,
-      "cases": 76
+      "cases": 75
     },
     "哈萨克斯坦": {
       "kps": 46,
-      "cases": 606
+      "cases": 603
     },
     "博茨瓦纳": {
       "kps": 6,
-      "cases": 72
+      "cases": 73
     },
     "委内瑞拉": {
       "kps": 11,
-      "cases": 126
+      "cases": 125
     },
     "泽西岛": {
       "kps": 2,
@@ -10811,7 +10811,7 @@
     },
     "中东": {
       "kps": 34,
-      "cases": 423
+      "cases": 428
     },
     "安道尔": {
       "kps": 1,
@@ -10819,7 +10819,7 @@
     },
     "威尔士": {
       "kps": 11,
-      "cases": 144
+      "cases": 143
     },
     "几内亚比绍": {
       "kps": 1,
@@ -10847,7 +10847,7 @@
     },
     "东南亚": {
       "kps": 11,
-      "cases": 124
+      "cases": 128
     },
     "法罗群岛": {
       "kps": 1,
@@ -10883,7 +10883,7 @@
     },
     "突尼斯": {
       "kps": 14,
-      "cases": 185
+      "cases": 183
     },
     "汤加": {
       "kps": 9,
@@ -10899,7 +10899,7 @@
     },
     "波黑": {
       "kps": 7,
-      "cases": 80
+      "cases": 79
     },
     "摩尔多瓦": {
       "kps": 1,
@@ -10943,7 +10943,7 @@
     },
     "塞浦路斯": {
       "kps": 11,
-      "cases": 148
+      "cases": 146
     },
     "圣皮埃尔和密克隆": {
       "kps": 1,
@@ -11019,7 +11019,7 @@
     },
     "斯洛伐克": {
       "kps": 14,
-      "cases": 171
+      "cases": 174
     },
     "东亚文化圈": {
       "kps": 6,
@@ -11166,24 +11166,6 @@
           "evidence_tier": "T1 一手法规/判例/官方公告"
         },
         {
-          "case_id": "case_65fcaebab319b5fa",
-          "kp_id": "reczz28iBjjHl2ZZ",
-          "polarity": "negative",
-          "case_category": "负向-法律判例",
-          "case_title": "Yahoo以停服话术阻挠撤回授权在法维持千万欧罚款",
-          "brand_or_entity": "Yahoo EMEA Limited",
-          "event_year": "2025",
-          "source_market": "爱尔兰",
-          "target_market": "法国",
-          "what_happened": "法国监管机构查明Yahoo向试图撤回Cookie授权的用户弹窗提示此举将导致无法访问相关产品与服务；2025年10月7日法国最高行政法院驳回Yahoo撤销请求，认定原罚金并未失衡。",
-          "business_impact": "法国最高行政法院维持2023年作出的1000万欧元罚款，Yahoo未能通过诉讼撤销处罚。",
-          "localization_lesson": "欧洲站点撤回授权流程应避免夸大服务损失的威慑文案，并逐项核验撤回后真正受影响的产品功能。",
-          "source_url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2025-10-07/494300",
-          "source_domain": "www.conseil-etat.fr",
-          "source_lang": "法语",
-          "evidence_tier": "T1 一手法规/判例/官方公告"
-        },
-        {
           "case_id": "case_6c6a8c7397a721b4",
           "kp_id": "reczz28iBjjHl2ZZ",
           "polarity": "negative",
@@ -11197,6 +11179,24 @@
           "business_impact": "法国监管机构对SHEIN运营实体开出1.5亿欧元罚款，造成巨额直接跨境合规损失。",
           "localization_lesson": "欧洲站点上线前须同时审计弹窗UI与真实网络请求，确保用户拒绝或撤回同意后立即停止广告追踪。",
           "source_url": "https://www.cnil.fr/fr/cookies-deposes-sans-consentement-la-cnil-sanctionne-shein-dune-amende-de-150-millions-deuros",
+          "source_domain": "www.cnil.fr",
+          "source_lang": "法语",
+          "evidence_tier": "T1 一手法规/判例/官方公告"
+        },
+        {
+          "case_id": "case_9315a14c71ba3058",
+          "kp_id": "reczz28iBjjHl2ZZ",
+          "polarity": "negative",
+          "case_category": "负向-法律判例",
+          "case_title": "康泰纳仕旗下站点Cookie假拒绝被法方罚75万欧",
+          "brand_or_entity": "Les Publications Condé Nast",
+          "event_year": "2025",
+          "source_market": "美国",
+          "target_market": "法国",
+          "what_happened": "隐私组织noyb于2019年底投诉Vanity Fair等网站在用户拒绝Cookie后，后台仍向375家追踪商发送虚假同意信号。2025年11月法国CNIL裁定康泰纳仕未获同意即植码且拒绝机制无效。",
+          "business_impact": "康泰纳仕遭CNIL罚款75万欧元，假拒绝代码被公开曝光并引发欧洲市场信任危机。",
+          "localization_lesson": "出海欧盟不可只做前端弹窗表面合规，后台追踪信号须与用户拒绝选择严格一致以防抓包举证。",
+          "source_url": "https://www.cnil.fr/fr/cookies-deposes-sans-consentement-la-cnil-sanctionne-la-societe-editrice-du-site-vanityfairfr",
           "source_domain": "www.cnil.fr",
           "source_lang": "法语",
           "evidence_tier": "T1 一手法规/判例/官方公告"
